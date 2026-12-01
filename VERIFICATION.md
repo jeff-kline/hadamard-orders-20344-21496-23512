@@ -127,7 +127,7 @@ The full `make verify` passed on November 30, 2026, from the text sources alone,
 
 ## Reading copy
 
-`make paper` with pdfTeX 3.141592653-2.6-1.40.22 (TeX Live 2021) builds `paper/main.pdf` twice with identical bytes: 7 pages, all fonts Type 1, text layer checked, pages inspected. SHA-256 of `paper/main.pdf`: `327d7b5564fbc275e083f2f49db48fe16ee6b0a4cb4ba39a1a9756a13322b4c1`. The Makefile sets `SOURCE_DATE_EPOCH` to 2026-11-30 00:00 UTC.
+`make paper` with pdfTeX 3.141592653-2.6-1.40.22 (TeX Live 2021) builds `paper/main.pdf` twice with identical bytes: 7 pages, all fonts Type 1, text layer checked, pages inspected. SHA-256 of `paper/main.pdf`: `3b2b0966ce21ffa37577e37b78b81541dc98192a3e4f300ade5a134ccfece1db`. The Makefile sets `SOURCE_DATE_EPOCH` to 2026-11-30 00:00 UTC.
 
 ## Archive verification
 
