@@ -2,6 +2,12 @@ cff-version: 1.2.0
 message: "Please cite the paper and identify the version used."
 title: "Hadamard matrices of orders 20344, 21496 and 23512 from paired Cooper–Wallis designs"
 version: "0.1.0"
+date-released: 2026-12-01
+doi: "10.5281/zenodo.24704891"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24704890"
+    description: "All versions of this work"
 type: software
 authors:
   - family-names: Kline

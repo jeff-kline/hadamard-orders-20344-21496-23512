@@ -127,8 +127,8 @@ The full `make verify` passed on November 30, 2026, from the text sources alone,
 
 ## Reading copy
 
-`make paper` with pdfTeX 3.141592653-2.6-1.40.22 (TeX Live 2021) builds `paper/main.pdf` twice with identical bytes: 7 pages, all fonts Type 1, text layer checked, pages inspected. SHA-256 of `paper/main.pdf`: `3b2b0966ce21ffa37577e37b78b81541dc98192a3e4f300ade5a134ccfece1db`. The Makefile sets `SOURCE_DATE_EPOCH` to 2026-11-30 00:00 UTC.
+`make paper` with pdfTeX 3.141592653-2.6-1.40.22 (TeX Live 2021) builds `paper/main.pdf` twice with identical bytes: 7 pages, all fonts Type 1, text layer checked, pages inspected. SHA-256 of `paper/main.pdf`: `708ba3cd7102e7a6ce91dfbc43494654e94fc7ee9bcc48be674d294d88616f19`. The Makefile sets `SOURCE_DATE_EPOCH` to 2026-11-30 00:00 UTC.
 
 ## Archive verification
 
-TODO. Record the tag, the Zenodo record, the version DOI, the archive's SHA-256 and MD5, and the manifest check.
+The annotated tag `v0.1.0` (object `774a669e512fc3104a9470de641afe8ad8323b93`) points to commit `6c6396ea707a822595367ee772e16858727e6364`. Two downloads of the GitHub API tag zipball taken before the release matched the public Zenodo file `jeff-kline/hadamard-orders-20344-21496-23512-v0.1.0.zip` (record 24704891, version DOI 10.5281/zenodo.24704891, concept DOI 10.5281/zenodo.24704890) byte for byte. Each contains 379,409 bytes with SHA-256 `fb6a3a1f6a3af882dd95567ba508012245c3ecec8d9fa588a0b22093a7fa4d29`. The downloaded file matched Zenodo's MD5 `b0fa58f8d5ea89070638b33b31b7b609` and passed all 28 internal manifest entries. A local Git archive of the same tag reproduced SHA-256 `7a715577f1a25929a1b8eb714d3247ca74dfa37fdf9ed7072f6e89ef2a2cf6e2` on two builds.

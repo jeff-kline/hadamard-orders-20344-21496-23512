@@ -2,7 +2,9 @@
 
 Jeffery Kline
 
-**Status: draft, not released.** No tag, archive or DOI exists yet.
+**Status: version 0.1.0 admitted December 1, 2026 (UTC).** [Tag v0.1.0](https://github.com/jeff-kline/hadamard-orders-20344-21496-23512/tree/v0.1.0) · [Version DOI](https://doi.org/10.5281/zenodo.24704891) · [All versions](https://doi.org/10.5281/zenodo.24704890) · [Release record](ADMISSION.md)
+
+Admission records the checks completed under Kline's research standard. Independent expert peer review remains outstanding. [Paper](paper/main.pdf) · [TeX source](paper/main.tex)
 
 A Hadamard matrix of order $8m$ can be built from a conference matrix of order $m+1$ and a Hadamard matrix of order $2(m-1)$ whose rows and columns pair into two-by-two Hadamard blocks. We supply such paired matrices from Cooper–Wallis designs. For every binary Golay number $h$, the design of length $t=4h+1$ built from an interleaved Golay pair (we call these designs Golay-tiled) has one pairing of rows and columns that makes every two-by-two cell Hadamard once two of its four variables are set equal. Substituting a Williamson-type quadruple of odd order $w$ with two equal members gives a paired Hadamard matrix of order $4tw$. The quadruples of Turyn, Miyamoto and Seberry–Yamada can be taken with two equal members. We construct Hadamard matrices of orders $20344=8\cdot2543$ and $21496=8\cdot2687$ from the Golay-tiled designs, and of order $23512=8\cdot2939$ from Miyamoto's quadruple of order 113 in the length-13 design of the order-4792 paper, and we verify every pair of rows. Kumar's 2026 frontier table lists all three among the 28 odd parts below 3000 for which no Hadamard matrix of order $8n$ was known. The same designs give 337 further orders between 26168 and 799768 that none of the published tables we checked covers and no classical construction we tested reaches. Below 10000 they give 174 orders, all previously known.
 
