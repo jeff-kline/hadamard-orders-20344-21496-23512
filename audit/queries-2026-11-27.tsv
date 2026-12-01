@@ -1,0 +1,63 @@
+date	service	query	result
+2026-11-27	gh search code --limit 30	Hadamard 20344	0 rows
+2026-11-27	gh search code --limit 30	Hadamard 21496	0 rows
+2026-11-27	gh search code --limit 30	Hadamard "8 x 2543"	0 rows
+2026-11-27	gh search code --limit 30	Hadamard "8 x 2687"	0 rows
+2026-11-27	gh search code --limit 30	Hadamard 2542	0 rows
+2026-11-27	gh search code --limit 30	Hadamard 2686	0 rows
+2026-11-27	gh search repos --limit 30	Hadamard 20344	0 rows
+2026-11-27	gh search repos --limit 30	Hadamard 21496	0 rows
+2026-11-27	gh search repos --limit 30	Hadamard "8 x 2543"	0 rows
+2026-11-27	gh search repos --limit 30	Hadamard "8 x 2687"	0 rows
+2026-11-27	gh search repos --limit 30	Hadamard 2542	0 rows
+2026-11-27	gh search repos --limit 30	Hadamard 2686	0 rows
+2026-11-27	Zenodo REST size=25	hadamard AND 20344	0 records
+2026-11-27	Zenodo REST size=25	hadamard AND 21496	0 records
+2026-11-27	Zenodo REST size=25	hadamard AND "8 x 2543"	0 records
+2026-11-27	Zenodo REST size=25	hadamard AND "8 x 2687"	0 records
+2026-11-27	Zenodo REST size=25	hadamard AND 2542	1 unrelated agricultural transforms paper
+2026-11-27	Zenodo REST size=25	hadamard AND 2686	0 records
+2026-11-27	Zenodo REST	hadamard AND 4792	1, Kline H(4792)
+2026-11-27	Zenodo REST	/api/records/24597897	order-4792 record
+2026-11-27	Zenodo REST	title:hadamard, sort=mostrecent, size=25	179 total; sampled 25 titles; no target construction
+2026-11-27	Zenodo REST	hadamard AND (20344 OR 2543)	0 records
+2026-11-27	Zenodo REST	hadamard AND (21496 OR 2687)	0 records
+2026-11-27	arXiv Atom	(ti:hadamard OR abs:"Hadamard matrices" OR abs:"Hadamard matrix") AND submittedDate:[202611030000 TO 202611272359] max_results=100	19 submissions; no target construction in screened listings
+2026-11-27	arXiv Atom	(ti:hadamard OR abs:"Hadamard matrices" OR abs:"Hadamard matrix") sortBy=lastUpdatedDate descending, max_results=100	40 updated on/after 3 Nov; first page reaches 30 Sep; no target construction found
+2026-11-27	Git remote	git ls-remote vatskishan03/Hadamard HEAD	d885022144ba6bf4efa8315e14871a3736947527
+2026-11-27	Kumar full tree	git grep -Il digit-delimited 20344|21496 at verified HEAD	0 files
+2026-11-27	Kumar documentation	git grep digit-delimited 2542|2686|2543|2687 in *.md; complex-hadamard/README.md	frontier and higher powers, 10180 and 30524 comparisons, search/NOTES §105ff; no target BH certificate
+2026-11-27	Earlier releases by the author	above-10000 README, paper and order-15896 README; compare real/complex orders	six prior orders differ; additional T(3) paper at 15896
+2026-11-27	Math74 HTTPS	/Hadamard/, /Hadamard/unknown.html and www /Hadamard/, /Hadamard/unknown	v63; 79 gaps; frozen list minus 4792,9260
+2026-11-27	Math74 HTTPS	/Hadamard/09/index.html, www /Hadamard/09/index.html; /Hadamard/notation.html	9260 = G(TM(463),W(5)); TM is periodic
+2026-11-27	Math74 HTTPS	/Hadamard/01/index.html and /Hadamard/05/index.html	1852 uses G(A(463)); 5556 uses P2
+2026-11-27	Zaitsev HTTPS	/quaternary.html; 2542,2686,1986,18m, Paley and WT entries	targets beyond scope; 1986 explicitly unknown
+2026-11-27	Seberry–Yamada PDF	175_1992.pdf; Table A.1 pp. 545–546, q=1271,1343	both exponent 3 and key wn
+2026-11-27	arXiv survey	2610.27175v2; Tables 4–5 and BH discussion; find 5752 and Miyamoto I	table written using odd part, bounded by 10000; classical maps
+2026-11-27	web search	Math74 09 index/unknown; Seberry–Yamada PDF find 1271/1343/1999; Miyamoto DOI and Elsevier full page; 4792 DOI	NOT PERFORMED; Math74 and SY recovered by HTTPS, release by REST, Miyamoto via primary page images
+2026-11-27	HTTPS	Seberry–Yamada 175_1992.pdf direct fetch attempt (no network)	NOT PERFORMED on first attempt; later HTTPS PDF download successful
+2026-11-27	Web primary-source discovery	Golay pair complex Hadamard matrix order 2tw Williamson type matrices quaternary orthogonal design complex Golay length odd 2 circulant matrices Seberry signed group Craigen weaving	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	quaternary Hadamard matrices Golay sequences length 2g+1 4g+2 Williamson complex orthogonal designs Craigen Kharaghani construction mutually unbiased Golay algebra	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	"20344" OR "21496" "Hadamard" matrices "2542" "2686" quaternary Hadamard matrix	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	signed group orthogonal design signed groups weaving Hadamard matrices Craigen Golay Cooper Wallis 2 by 2 paired block Williamson designs	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	"Complex Golay Sequences: Structure and Applications" "signed group" order 4(a+b) dihedral SH theorem PDF Craigen Theorem signed group Hadamard matrices	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	"weaving" Craigen 2 by 2 Hadamard blocks block negacyclic generalized quaternion designs Golay Williamson signed group 2-circulant	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	"quaternary" "T-matrices" "Williamson" twice order Hadamard matrix multiplication Kharaghani complex orthogonal design T-matrices Williamson quaternary	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	Hadamard matrix orders "20344" OR "20,344" OR "21496" OR "21,496" construction quaternary "2542" "2686"	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	Hadamard matrices order 4q^2 every odd prime power q regular Hadamard 4p^2 Xia Yamada Menon difference sets for every odd prime power	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	Hadamard matrix order 4p^2 all prime powers q Bush type Muzychuk Xiang all odd integers Hadamard	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	Kharaghani array orthogonal designs Goethals Seidel amicable matrices symmetric construction short Kharaghani orthogonal design	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	Seberry Yamada Hadamard matrices constructions number theory algebra orthogonal designs Cooper Wallis chapter Kharaghani arrays orthogonal designs Golay T matrices	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	"463" "9260" T-matrices Hadamard length 463 Math74 November 2026	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	"359" "718" Williamson type Hadamard quaternary 5752 7180 November 2026 T-matrices 359	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	"Hadamard" "20344" OR "20,344" OR "BH(2542" construction order 2543 Hadamard matrices	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	"Hadamard" "21496" OR "21,496" OR "BH(2686" construction order 2687 Hadamard matrices	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	Hadamard signed group Hadamard matrices direct product signed groups noncommutative Kronecker product Craigen Butson prime power squaring conference Miyamoto signed group Hadamard q squared minus one	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	"Hadamard" "8q²" prime power Hadamard matrices order 8 q squared odd prime doubling 4q² q 7 mod 8	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	"Hadamard" "8q" square prime power order 8q^2 Yamada Hadamard matrices order 8p^2 every odd prime power	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	Hadamard matrices order 8 p squared prime powers all prime powers "8p" Hadamard 4q^2 existence Wagstaff Riesel	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	symmetric Bush type Hadamard matrices order 4 m^4 all odd m Muzychuk Xiang arxiv	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	"446" "conference matrix" 445 symmetric conference matrices order 446 known 445 regular two graph	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	Hadamard "Williamson" "223" "191" "419" "443" Williamson type orders periodic T matrices catalogue 2026	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	symmetric conference matrices orders 446 445 5*89 conference existence 446 Mathon 2026 database conference graphs 445	Combined batch screened; dispositions summarised in PRIOR-ART.md
+2026-11-27	Web primary-source discovery	primary Turyn infinite class Williamson matrices 1972 319 321 Cooper Wallis Hadamard orthogonal design	Combined batch screened; dispositions summarised in PRIOR-ART.md

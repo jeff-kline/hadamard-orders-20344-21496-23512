@@ -1,0 +1,21 @@
+date	service	query	result	relevant
+2026-12-01	GitHub REST search/code	"Cooper-Wallis" pairing	2 hits (JD-Jones-ASES/Hadamard-T, Hadamard-formal: periodic Cooper-Wallis, orders 2060-11948)	no
+2026-12-01	GitHub REST search/code	"Golay" "paired" Hadamard	933 hits; top 10 read	no
+2026-12-01	GitHub REST search/code	"SH(" "SP_2"	40960 hits; not informative	NOT INFORMATIVE
+2026-12-01	GitHub REST search/code	20344 Hadamard	972 hits; numeric noise	no
+2026-12-01	GitHub REST search/code	21496 Hadamard	856 hits; numeric noise	no
+2026-12-01	GitHub REST search/code	23512 Hadamard	1708 hits; numeric noise	no
+2026-12-01	GitHub REST search/code	"Williamson-type" "paired" Hadamard	21 hits (vatskishan03/Hadamard orders 3820-36332; none of the three)	no
+2026-12-01	GitHub REST search/code	"paired-block" Hadamard Golay	0	no
+2026-12-01	GitHub REST search/code	"Cooper–Wallis" Golay tiled	0	no
+2026-12-01	GitHub REST search/code	Williamson-type "two equal" paired Hadamard 8m conference	1 (vatskishan03/Hadamard NOTES.md: the X3=X4 observation, credited)	credited
+2026-12-01	GitHub REST search/code	"H(20344)" OR "H(21496)" OR "H(23512)"	0	no
+2026-12-01	GitHub REST search/code	"order 20344"; "order 23512"	2; 6 (unrelated)	no
+2026-12-01	GitHub REST search/code	repo:vatskishan03/Hadamard 20344 / 21496 / 23512	1 (data noise) / 0 / 0	no
+2026-12-01	GitHub REST search/repositories	Cooper-Wallis pairing; SP_2 signed group Hadamard; 20344/21496/23512 Hadamard	0	no
+2026-12-01	GitHub REST search/repositories	Golay paired Hadamard; Hadamard Golay	1 (author's own); 5 (author's own and unrelated)	no
+2026-12-01	gh search code (command line)	all queries above	empty even for a control query with known hits	NOT PERFORMED (tool unreliable; REST used instead)
+2026-12-01	arXiv API	Hadamard AND Golay / Cooper / Williamson / Miyamoto, submitted 2026-11-25 to 2026-12-01	0 each	no
+2026-12-01	arXiv API	Hadamard AND matrix AND order, same window	2 (unrelated)	no
+2026-12-01	Zenodo API	Hadamard, 2026-11-25 to 2026-12-01	105 records, all read	no (none on these orders)
+2026-12-01	Zenodo API	Hadamard AND (20344 OR 21496 OR 23512)	0	no

@@ -1,0 +1,604 @@
+order	odd_part	status	width_source	routes
+20344	2543	built and verified	Turyn	t=41, w=31 (Turyn q=61), Paley I n=2543
+21496	2687	built and verified	Turyn	t=17, w=79 (Turyn q=157), Paley I n=2687
+23512	2939	built and verified	Miyamoto	t=13 w=113; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=2939
+25624	3203	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with a classical quaternary input	order one	Golay h=400, t=1601, w=1 (trivial quadruple); skew Paley n=3203
+26168	3271	new design, no other route found	Turyn	t=5, w=327 (Turyn q=653), Paley I n=3271
+26392	3299	new design, no other route found	Turyn	t=17, w=97 (Turyn q=193), Paley I n=3299
+26968	3371	new design, no other route found	Turyn	t=5, w=337 (Turyn q=673), Paley I n=3371
+28376	3547	follows from the released order-12 pairing	Turyn	order-12 pairing (T(3)), w=591; Turyn q=1181; C(3548) from Đoković–Seberry skew census; Paley I q=3547
+28568	3571	new design, no other route found	Turyn	t=7, w=255 (Turyn q=509), Paley I n=3571
+29048	3631	new design, no other route found	Turyn	t=33, w=55 (Turyn q=109), Paley I n=3631
+31256	3907	also reachable: Miyamoto Theorem 7 with C(3908) Paley; QH(3906) Zaitsev 18k (page of 2026-11-30), k=217*	Turyn	order-12 pairing (T(3)), w=651; Turyn q=1301; C(3908) from Đoković–Seberry skew census; Paley I q=3907 OR t=7, w=279 (Turyn q=557), Paley I n=3907 OR t=9, w=217 (Turyn q=433), Paley I n=3907
+32152	4019	new design, no other route found	Turyn	t=41, w=49 (Turyn q=97), Paley I n=4019
+32792	4099	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule	order one	Golay h=512, t=2049, w=1 (trivial quadruple); skew Paley n=4099
+34616	4327	new design, no other route found	Turyn	t=7, w=309 (Turyn q=617), Paley I n=4327
+34904	4363	follows from the released order-12 pairing	Turyn	order-12 pairing (T(3)), w=727; Turyn q=1453; C(4364) from Đoković–Seberry skew census; Paley I q=4363
+37528	4691	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule	Turyn	t=5, w=469 (Turyn q=937), Paley I n=4691
+38264	4783	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=797; Miyamoto II q=797 from Paley q=397 C(398); C(4784) from Paley I q=4783; Wallis skew H(92) times amicable pair order 52; skew doubling of H(2392)
+39992	4999	new design, no other route found	Turyn	t=17, w=147 (Turyn q=293), Paley I n=4999 OR t=833, w=3 (Turyn q=5), Paley I n=4999
+40184	5023	earlier route: doubling of a known H(4m); Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=279 (Turyn q=557), Paley I n=5023 OR t=81, w=31 (Turyn q=61), Paley I n=5023
+41368	5171	new design, no other route found	Turyn	t=5, w=517 (Turyn q=1033), Paley I n=5171
+42808	5351	new design, no other route found	Turyn	t=5, w=535 (Turyn q=1069), Paley I n=5351
+43256	5407	new design, no other route found	Turyn	order-12 pairing (T(3)), w=901; Turyn q=1801; C(5408) from Paley I q=5407; Wallis skew H(52) times amicable pair order 104; Wallis skew H(104) times amicable pair order 52; Wallis skew H(676) times amicable pair order 8; Wallis skew H(1352) times amicable pair order 4; skew doubling of H(2704) OR t=17, w=159 (Turyn q=317), Paley I n=5407
+44216	5527	also reachable: Miyamoto Theorem 7 with C(5528) Paley; QH(5526) Zaitsev 18k (page of 2026-11-30), k=307*	Turyn	t=9, w=307 (Turyn q=613), Paley I n=5527
+44504	5563	also reachable: Miyamoto Theorem 7 with C(5564) Paley; QH(5562) Zaitsev 18k (page of 2026-11-30), k=309*	Turyn	t=9, w=309 (Turyn q=617), Paley I n=5563
+44728	5591	new design, no other route found	Turyn	t=5, w=559 (Turyn q=1117), Paley I n=5591
+46232	5779	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=321 (Turyn q=641), Paley I n=5779 OR t=321, w=9 (Turyn q=17), Paley I n=5779
+47384	5923	follows from the released order-12 pairing	Turyn	order-12 pairing (T(3)), w=987; Turyn q=1973; C(5924) from Đoković–Seberry skew census; Paley I q=5923
+47896	5987	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	Golay-tiled t=41 w=73; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=5987
+48536	6067	also reachable: Miyamoto Theorem 7 with C(6068) Paley; QH(6066) Zaitsev 18k (page of 2026-11-30), k=337*	Turyn	t=9, w=337 (Turyn q=673), Paley I n=6067
+50744	6343	follows from the released order-12 pairing	Turyn	order-12 pairing (T(3)), w=1057; Turyn q=2113; C(6344) from Paley I q=6343
+50872	6359	new design, no other route found	Turyn	t=17, w=187 (Turyn q=373), Paley I n=6359
+52856	6607	also reachable: Miyamoto Theorem 7 with C(6608) Paley; QH(6606) Zaitsev 18k (page of 2026-11-30), k=367*	Turyn	t=9, w=367 (Turyn q=733), Paley I n=6607
+53272	6659	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with a classical quaternary input	order one	Golay h=832, t=3329, w=1 (trivial quadruple); skew Paley n=6659
+53432	6679	new design, no other route found	Turyn	t=7, w=477 (Turyn q=953), Paley I n=6679
+54968	6871	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=687 (Turyn q=1373), Paley I n=6871
+55288	6911	new design, no other route found	Turyn	t=5, w=691 (Turyn q=1381), Paley I n=6911
+57080	7135	follows from the released order-12 pairing	Turyn	order-12 pairing (T(3)), w=1189; Turyn q=2377; C(7136) from Wallis skew H(4) times amicable pair order 1784; Wallis skew H(1784) times amicable pair order 4; skew doubling of H(3568)
+58456	7307	new design, no other route found	Miyamoto	t=13 w=281; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=7307
+63416	7927	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=1321; Miyamoto II q=1321 from symmetric H(660); C(7928) from Paley I q=7927
+64088	8011	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=801 (Turyn q=1601), Paley I n=8011 OR t=801, w=5 (Turyn q=9), Paley I n=8011
+66328	8291	new design, no other route found	Turyn	t=5, w=829 (Turyn q=1657), Paley I n=8291
+70232	8779	new design, no other route found	Turyn	t=209, w=21 (Turyn q=41), Paley I n=8779
+72088	9011	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule	Turyn	t=5, w=901 (Turyn q=1801), Paley I n=9011 OR t=17, w=265 (Turyn q=529), Paley I n=9011
+72344	9043	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	Golay-tiled t=33 w=137; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=9043
+75128	9391	new design, no other route found	Turyn	t=5, w=939 (Turyn q=1877), Paley I n=9391
+76088	9511	new design, no other route found	Turyn	order-12 pairing (T(3)), w=1585; Turyn q=3169; C(9512) from Momihara–Xiang Cor. 1.7 q=2377 e=1; Paley I q=9511 OR t=5, w=951 (Turyn q=1901), Paley I n=9511
+76376	9547	new design, no other route found	Turyn	order-12 pairing (T(3)), w=1591; Turyn q=3181; C(9548) from Đoković–Seberry skew census; Paley I q=9547 OR t=129, w=37 (Turyn q=73), Paley I n=9547
+80312	10039	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=717 (Turyn q=1433), Paley I n=10039
+80728	10091	new design, no other route found	Turyn	t=5, w=1009 (Turyn q=2017), Paley I n=10091
+80792	10099	new design, no other route found	Turyn	t=17, w=297 (Turyn q=593), Paley I n=10099
+81208	10151	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule	Turyn	t=5, w=1015 (Turyn q=2029), Paley I n=10151
+82168	10271	new design, no other route found	Turyn	t=5, w=1027 (Turyn q=2053), Paley I n=10271 OR t=65, w=79 (Turyn q=157), Paley I n=10271
+82648	10331	new design, no other route found	Miyamoto	Golay-tiled t=5 w=1033; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=10331
+83416	10427	new design, no other route found	Turyn	t=401, w=13 (Turyn q=25), Paley I n=10427
+83672	10459	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=747 (Turyn q=1493), Paley I n=10459
+85208	10651	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule	Turyn	t=5, w=1065 (Turyn q=2129), Paley I n=10651
+86168	10771	new design, no other route found	Turyn	t=5, w=1077 (Turyn q=2153), Paley I n=10771
+88568	11071	earlier route: doubling of a known H(4m); Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=1107 (Turyn q=2213), Paley I n=11071 OR t=9, w=615 (Turyn q=1229), Paley I n=11071 OR t=41, w=135 (Turyn q=269), Paley I n=11071
+89912	11239	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=1873; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=11239
+90392	11299	new design, no other route found	Turyn	t=7, w=807 (Turyn q=1613), Paley I n=11299
+91192	11399	new design, no other route found	Turyn	t=41, w=139 (Turyn q=277), Paley I n=11399
+91288	11411	new design, no other route found	Turyn	t=5, w=1141 (Turyn q=2281), Paley I n=11411
+91736	11467	new design, no other route found	Turyn	t=7, w=819 (Turyn q=1637), Paley I n=11467
+91768	11471	new design, no other route found	Turyn	t=5, w=1147 (Turyn q=2293), Paley I n=11471
+91928	11491	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=1149 (Turyn q=2297), Paley I n=11491
+93752	11719	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=651 (Turyn q=1301), Paley I n=11719
+94616	11827	new design, no other route found	Miyamoto	Golay-tiled t=81 w=73; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=11827
+94648	11831	new design, no other route found	Turyn	t=65, w=91 (Turyn q=181), Paley I n=11831
+95768	11971	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=1197 (Turyn q=2393), Paley I n=11971 OR t=7, w=855 (Turyn q=1709), Paley I n=11971 OR t=105, w=57 (Turyn q=113), Paley I n=11971
+96568	12071	new design, no other route found	Turyn	t=17, w=355 (Turyn q=709), Paley I n=12071
+99832	12479	new design, no other route found	Turyn	t=17, w=367 (Turyn q=733), Paley I n=12479
+99928	12491	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	Golay-tiled t=5 w=1249; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=12491
+100088	12511	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule	Turyn	t=417, w=15 (Turyn q=29), Paley I n=12511
+101912	12739	new design, no other route found	Miyamoto	Golay-tiled t=33 w=193; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=12739
+102392	12799	new design, no other route found	Turyn	t=81, w=79 (Turyn q=157), Paley I n=12799
+103256	12907	also reachable: Miyamoto Theorem 7 with C(12908) Paley; QH(12906) Zaitsev 18k (page of 2026-11-30), k=717*	Turyn	t=9, w=717 (Turyn q=1433), Paley I n=12907
+103672	12959	new design, no other route found	Turyn	t=209, w=31 (Turyn q=61), Paley I n=12959
+105464	13183	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=2197; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=13183
+106136	13267	new design, no other route found	Turyn	t=33, w=201 (Turyn q=401), Paley I n=13267
+106328	13291	new design, no other route found	Turyn	t=5, w=1329 (Turyn q=2657), Paley I n=13291
+106712	13339	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=741 (Turyn q=1481), Paley I n=13339 OR t=513, w=13 (Turyn q=25), Paley I n=13339
+107192	13399	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=957 (Turyn q=1913), Paley I n=13399
+107608	13451	new design, no other route found	Turyn	t=5, w=1345 (Turyn q=2689), Paley I n=13451
+108536	13567	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=17, w=399 (Turyn q=797), Paley I n=13567
+109528	13691	also reachable: Miyamoto Theorem 7 with C(13692) Paley; QH(13690) C+iI, C(13690) [Turyn power (k-1)^2+1 from C(118)]	Miyamoto	Golay-tiled t=5 w=1369; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=13691
+109688	13711	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=1371 (Turyn q=2741), Paley I n=13711
+110008	13751	new design, no other route found	Turyn	t=5, w=1375 (Turyn q=2749), Paley I n=13751
+110872	13859	new design, no other route found	Turyn	t=41, w=169 (Turyn q=337), Paley I n=13859
+111256	13907	new design, no other route found	Miyamoto	Golay-tiled t=17 w=409; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=13907
+116152	14519	new design, no other route found	Turyn	t=17, w=427 (Turyn q=853), Paley I n=14519
+117784	14723	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	Golay-tiled t=17 w=433; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=14723
+118808	14851	new design, no other route found	Turyn	t=5, w=1485 (Turyn q=2969), Paley I n=14851 OR t=33, w=225 (Turyn q=449), Paley I n=14851
+119128	14891	new design, no other route found	Miyamoto	Golay-tiled t=5 w=1489; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=14891
+119384	14923	also reachable: Miyamoto Theorem 7 with C(14924) Paley; QH(14922) Zaitsev 18k (page of 2026-11-30), k=829*	Turyn	t=9, w=829 (Turyn q=1657), Paley I n=14923
+119608	14951	new design, no other route found	Turyn	t=65, w=115 (Turyn q=229), Paley I n=14951
+121112	15139	earlier route: doubling of a known H(4m); Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=841 (Turyn q=1681), Paley I n=15139
+123608	15451	new design, no other route found	Turyn	t=5, w=1545 (Turyn q=3089), Paley I n=15451
+124408	15551	new design, no other route found	Turyn	t=5, w=1555 (Turyn q=3109), Paley I n=15551
+124856	15607	also reachable: Miyamoto Theorem 7 with C(15608) Paley; QH(15606) Zaitsev 18k (page of 2026-11-30), k=867*	Turyn	t=9, w=867 (Turyn q=1733), Paley I n=15607
+125848	15731	new design, no other route found	Turyn	t=65, w=121 (Turyn q=241), Paley I n=15731
+126872	15859	new design, no other route found	Miyamoto	Golay-tiled t=9 w=881; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=15859
+127256	15907	new design, no other route found	Miyamoto	Golay-tiled t=33 w=241; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=15907
+127352	15919	new design, no other route found	Turyn	t=7, w=1137 (Turyn q=2273), Paley I n=15919
+128728	16091	new design, no other route found	Turyn	t=5, w=1609 (Turyn q=3217), Paley I n=16091
+128888	16111	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=1611 (Turyn q=3221), Paley I n=16111 OR t=9, w=895 (Turyn q=1789), Paley I n=16111
+129848	16231	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=2705, w=3 (Turyn q=5), Paley I n=16231
+130552	16319	new design, no other route found	Turyn	t=41, w=199 (Turyn q=397), Paley I n=16319
+130712	16339	new design, no other route found	Turyn	t=7, w=1167 (Turyn q=2333), Paley I n=16339
+131576	16447	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	order-12 pairing (T(3)), w=2741; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=16447
+134072	16759	also reachable: Miyamoto Theorem 7 with C(16760) Paley; QH(16758) Zaitsev 18k (page of 2026-11-30), k=931*	Turyn	t=7, w=1197 (Turyn q=2393), Paley I n=16759 OR t=9, w=931 (Turyn q=1861), Paley I n=16759
+134648	16831	earlier route: doubling of a known H(4m); Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=33, w=255 (Turyn q=509), Paley I n=16831
+134744	16843	new design, no other route found	Turyn	t=401, w=21 (Turyn q=41), Paley I n=16843
+135224	16903	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=939 (Turyn q=1877), Paley I n=16903
+135704	16963	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	Golay-tiled t=33 w=257; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=16963
+137336	17167	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=2861; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=17167
+138392	17299	new design, no other route found	Miyamoto	Golay-tiled t=9 w=961; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=17299
+139064	17383	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	order-12 pairing (T(3)), w=2897; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=17383
+139448	17431	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Seberry-Yamada	t=105,w=83; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=17431; classical
+139544	17443	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	Golay-tiled t=513 w=17; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=17443
+140632	17579	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule	Turyn	t=17, w=517 (Turyn q=1033), Paley I n=17579
+142808	17851	new design, no other route found	Turyn	t=7, w=1275 (Turyn q=2549), Paley I n=17851 OR t=17, w=525 (Turyn q=1049), Paley I n=17851 OR t=105, w=85 (Turyn q=169), Paley I n=17851
+143768	17971	new design, no other route found	Turyn	t=5, w=1797 (Turyn q=3593), Paley I n=17971
+146456	18307	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule	Miyamoto	Golay-tiled t=81 w=113; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=18307
+149528	18691	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	Golay-tiled t=105 w=89; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=18691
+153464	19183	earlier route: Miyamoto Theorem 7 with a classical quaternary input	width 23	t=417, w=23 (order-4792 release, Prop. 6, from Phi_114), Paley I n=19183
+153656	19207	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=3201, w=3 (Turyn q=5), Paley I n=19207
+153688	19211	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule	Turyn	t=17, w=565 (Turyn q=1129), Paley I n=19211
+155096	19387	also reachable: Miyamoto Theorem 7 with C(19388) Paley; QH(19386) Zaitsev 18k (page of 2026-11-30), k=1077*	Turyn	t=9, w=1077 (Turyn q=2153), Paley I n=19387
+156248	19531	new design, no other route found	Turyn	t=7, w=1395 (Turyn q=2789), Paley I n=19531
+156344	19543	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	order-12 pairing (T(3)), w=3257; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=19543
+158104	19763	new design, no other route found	Miyamoto	Golay-tiled t=41 w=241; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=19763
+159416	19927	also reachable: Miyamoto Theorem 7 with C(19928) Paley; QH(19926) Zaitsev 18k (page of 2026-11-30), k=1107*	Turyn	t=9, w=1107 (Turyn q=2213), Paley I n=19927
+160568	20071	new design, no other route found	Turyn	t=5, w=2007 (Turyn q=4013), Paley I n=20071
+162296	20287	new design, no other route found	Turyn	t=7, w=1449 (Turyn q=2897), Paley I n=20287 OR t=161, w=63 (Turyn q=125), Paley I n=20287
+162584	20323	new design, no other route found	Miyamoto	Golay-tiled t=9 w=1129; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=20323
+163448	20431	also reachable: Miyamoto Theorem 7 with C(20432) Paley; QH(20430) Zaitsev 18k (page of 2026-11-30), k=1135*	Turyn	t=9, w=1135 (Turyn q=2269), Paley I n=20431
+164792	20599	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=3433; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=20599
+165112	20639	new design, no other route found	Turyn	t=17, w=607 (Turyn q=1213), Paley I n=20639
+165944	20743	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=3457; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=20743
+169688	21211	new design, no other route found	Turyn	t=5, w=2121 (Turyn q=4241), Paley I n=21211
+171128	21391	new design, no other route found	Seberry-Yamada	t=5,w=2139; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=21391; classical
+171896	21487	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=3581; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=21487
+172888	21611	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	Golay-tiled t=5 w=2161; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=21611
+174968	21871	new design, no other route found	Turyn	t=5, w=2187 (Turyn q=4373), Paley I n=21871 OR t=81, w=135 (Turyn q=269), Paley I n=21871
+175928	21991	new design, no other route found	Turyn	t=5, w=2199 (Turyn q=4397), Paley I n=21991
+176728	22091	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	Golay-tiled t=5 w=2209; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=22091
+178424	22303	also reachable: Miyamoto Theorem 7 with C(22304) Paley; QH(22302) Zaitsev 18k (page of 2026-11-30), k=1239*	Turyn	t=9, w=1239 (Turyn q=2477), Paley I n=22303
+179864	22483	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power; Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	Golay-tiled t=9 w=1249; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=22483
+180344	22543	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power; Miyamoto Theorem 7 with a classical quaternary input	Seberry-Yamada	t=17,w=663; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=22543; classical
+180536	22567	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	order-12 pairing (T(3)), w=3761; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=22567
+181592	22699	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=1261 (Turyn q=2521), Paley I n=22699
+182008	22751	new design, no other route found	Turyn	t=5, w=2275 (Turyn q=4549), Paley I n=22751 OR t=65, w=175 (Turyn q=349), Paley I n=22751
+183256	22907	new design, no other route found	Miyamoto	t=13 w=881; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=22907
+183704	22963	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	Golay-tiled t=129 w=89; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=22963
+184472	23059	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=1281, w=9 (Turyn q=17), Paley I n=23059
+185336	23167	new design, no other route found	Turyn	t=33, w=351 (Turyn q=701), Paley I n=23167
+185624	23203	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	Golay-tiled t=9 w=1289; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=23203
+186328	23291	new design, no other route found	Turyn	t=5, w=2329 (Turyn q=4657), Paley I n=23291 OR t=17, w=685 (Turyn q=1369), Paley I n=23291
+186968	23371	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=2337 (Turyn q=4673), Paley I n=23371 OR t=41, w=285 (Turyn q=569), Paley I n=23371
+192056	24007	new design, no other route found	Turyn	t=4001, w=3 (Turyn q=5), Paley I n=24007
+192568	24071	new design, no other route found	Turyn	t=5, w=2407 (Turyn q=4813), Paley I n=24071
+192824	24103	also reachable: Miyamoto Theorem 7 with C(24104) Paley; QH(24102) Zaitsev 18k (page of 2026-11-30), k=1339*	Turyn	t=9, w=1339 (Turyn q=2677), Paley I n=24103
+193784	24223	new design, no other route found	Turyn	t=33, w=367 (Turyn q=733), Paley I n=24223
+194872	24359	new design, no other route found	Turyn	t=641, w=19 (Turyn q=37), Paley I n=24359
+196408	24551	new design, no other route found	Turyn	t=5, w=2455 (Turyn q=4909), Paley I n=24551
+197528	24691	new design, no other route found	Turyn	t=5, w=2469 (Turyn q=4937), Paley I n=24691
+198808	24851	new design, no other route found	Turyn	t=5, w=2485 (Turyn q=4969), Paley I n=24851
+199736	24967	new design, no other route found	Turyn	t=4161, w=3 (Turyn q=5), Paley I n=24967
+201752	25219	also reachable: Miyamoto Theorem 7 with C(25220) Paley; QH(25218) Zaitsev 18k (page of 2026-11-30), k=1401*	Turyn	t=9, w=1401 (Turyn q=2801), Paley I n=25219
+202712	25339	new design, no other route found	Turyn	t=41, w=309 (Turyn q=617), Paley I n=25339
+203128	25391	new design, no other route found	Turyn	t=5, w=2539 (Turyn q=5077), Paley I n=25391
+203512	25439	new design, no other route found	Turyn	t=161, w=79 (Turyn q=157), Paley I n=25439
+204824	25603	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with 2m-3 a prime power; Miyamoto Theorem 7 with a classical quaternary input	order one	Golay h=3200, t=12801, w=1 (trivial quadruple); skew Paley n=25603
+205976	25747	new design, no other route found	Turyn	t=7, w=1839 (Turyn q=3677), Paley I n=25747
+210104	26263	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=1459 (Turyn q=2917), Paley I n=26263
+213016	26627	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with a classical quaternary input	order one	Golay h=3328, t=13313, w=1 (trivial quadruple); skew Paley n=26627
+213176	26647	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=4441; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=26647
+214712	26839	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=1917 (Turyn q=3833), Paley I n=26839
+217528	27191	new design, no other route found	Turyn	t=5, w=2719 (Turyn q=5437), Paley I n=27191
+218936	27367	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	order-12 pairing (T(3)), w=4561; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=27367
+219448	27431	new design, no other route found	Turyn	t=65, w=211 (Turyn q=421), Paley I n=27431
+222392	27799	new design, no other route found	Turyn	t=41, w=339 (Turyn q=677), Paley I n=27799
+222808	27851	new design, no other route found	Turyn	t=5, w=2785 (Turyn q=5569), Paley I n=27851
+225464	28183	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=33, w=427 (Turyn q=853), Paley I n=28183
+228568	28571	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	Golay-tiled t=5 w=2857; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=28571
+228632	28579	new design, no other route found	Miyamoto	Golay-tiled t=33 w=433; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=28579
+229304	28663	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Seberry-Yamada	t=17,w=843; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=28663; classical
+229688	28711	new design, no other route found	Turyn	t=5, w=2871 (Turyn q=5741), Paley I n=28711
+230008	28751	new design, no other route found	Turyn	t=5, w=2875 (Turyn q=5749), Paley I n=28751
+230168	28771	new design, no other route found	Miyamoto	Golay-tiled t=105 w=137; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=28771
+234488	29311	new design, no other route found	Turyn	t=5, w=2931 (Turyn q=5861), Paley I n=29311
+238552	29819	new design, no other route found	Turyn	t=17, w=877 (Turyn q=1753), Paley I n=29819
+238904	29863	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Seberry-Yamada	t=9,w=1659; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=29863; classical
+240088	30011	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule	Miyamoto	Golay-tiled t=5 w=3001; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=30011
+242072	30259	also reachable: Miyamoto Theorem 7 with C(30260) Paley; QH(30258) Zaitsev 18k (page of 2026-11-30), k=1681*	Turyn	t=9, w=1681 (Turyn q=3361), Paley I n=30259
+245816	30727	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=1707 (Turyn q=3413), Paley I n=30727 OR t=5121, w=3 (Turyn q=5), Paley I n=30727
+246968	30871	earlier route: doubling of a known H(4m); Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=3087 (Turyn q=6173), Paley I n=30871 OR t=7, w=2205 (Turyn q=4409), Paley I n=30871 OR t=105, w=147 (Turyn q=293), Paley I n=30871
+248632	31079	new design, no other route found	Turyn	t=41, w=379 (Turyn q=757), Paley I n=31079
+248984	31123	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=1729 (Turyn q=3457), Paley I n=31123
+249272	31159	also reachable: Miyamoto Theorem 7 with C(31160) Paley; QH(31158) Zaitsev 18k (page of 2026-11-30), k=1731*	Turyn	t=9, w=1731 (Turyn q=3461), Paley I n=31159
+249752	31219	new design, no other route found	Turyn	t=129, w=121 (Turyn q=241), Paley I n=31219
+251128	31391	new design, no other route found	Turyn	t=5, w=3139 (Turyn q=6277), Paley I n=31391
+252088	31511	new design, no other route found	Turyn	t=5, w=3151 (Turyn q=6301), Paley I n=31511
+253016	31627	new design, no other route found	Turyn	t=7, w=2259 (Turyn q=4517), Paley I n=31627
+253144	31643	new design, no other route found	Miyamoto	t=13 w=1217; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=31643
+253304	31663	also reachable: Miyamoto Theorem 7 with C(31664) Paley; QH(31662) Zaitsev 18k (page of 2026-11-30), k=1759*	Turyn	t=9, w=1759 (Turyn q=3517), Paley I n=31663
+253496	31687	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=5281; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=31687
+254872	31859	new design, no other route found	Turyn	t=17, w=937 (Turyn q=1873), Paley I n=31859
+255928	31991	new design, no other route found	Turyn	t=5, w=3199 (Turyn q=6397), Paley I n=31991
+256024	32003	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with a classical quaternary input	order one	Golay h=4000, t=16001, w=1 (trivial quadruple); skew Paley n=32003
+259736	32467	new design, no other route found	Turyn	t=7, w=2319 (Turyn q=4637), Paley I n=32467
+260888	32611	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=3261 (Turyn q=6521), Paley I n=32611
+262168	32771	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with 2m-3 a prime power	order one	Golay h=4096, t=16385, w=1 (trivial quadruple); skew Paley n=32771
+263768	32971	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=105, w=157 (Turyn q=313), Paley I n=32971
+264184	33023	new design, no other route found	Turyn	t=209, w=79 (Turyn q=157), Paley I n=33023
+265688	33211	new design, no other route found	Turyn	t=41, w=405 (Turyn q=809), Paley I n=33211 OR t=81, w=205 (Turyn q=409), Paley I n=33211
+266488	33311	new design, no other route found	Turyn	t=5, w=3331 (Turyn q=6661), Paley I n=33311
+267128	33391	also reachable: Miyamoto Theorem 7 with C(33392) Paley; QH(33390) Zaitsev 18k (page of 2026-11-30), k=1855*	Turyn	t=9, w=1855 (Turyn q=3709), Paley I n=33391 OR t=105, w=159 (Turyn q=317), Paley I n=33391
+270008	33751	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power; Miyamoto Theorem 7 with a classical quaternary input	Seberry-Yamada	t=9,w=1875; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=33751; classical
+271448	33931	also reachable: Miyamoto Theorem 7 with C(33932) Paley; QH(33930) Zaitsev 18k (page of 2026-11-30), k=1885*	Turyn	t=9, w=1885 (Turyn q=3769), Paley I n=33931 OR t=65, w=261 (Turyn q=521), Paley I n=33931
+273176	34147	also reachable: Miyamoto Theorem 7 with C(34148) Paley; QH(34146) Zaitsev 18k (page of 2026-11-30), k=1897*	Turyn	t=7, w=2439 (Turyn q=4877), Paley I n=34147 OR t=9, w=1897 (Turyn q=3793), Paley I n=34147
+273464	34183	also reachable: Miyamoto Theorem 7 with C(34184) Paley; QH(34182) Zaitsev 18k (page of 2026-11-30), k=1899*	Turyn	t=9, w=1899 (Turyn q=3797), Paley I n=34183 OR t=81, w=211 (Turyn q=421), Paley I n=34183
+273688	34211	new design, no other route found	Turyn	t=5, w=3421 (Turyn q=6841), Paley I n=34211
+273848	34231	new design, no other route found	Turyn	t=7, w=2445 (Turyn q=4889), Paley I n=34231
+276728	34591	earlier route: doubling of a known H(4m); Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=3459 (Turyn q=6917), Paley I n=34591
+277208	34651	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=33, w=525 (Turyn q=1049), Paley I n=34651
+278552	34819	new design, no other route found	Turyn	t=7, w=2487 (Turyn q=4973), Paley I n=34819
+279352	34919	new design, no other route found	Turyn	t=17, w=1027 (Turyn q=2053), Paley I n=34919
+282328	35291	new design, no other route found	Turyn	t=5, w=3529 (Turyn q=7057), Paley I n=35291
+284056	35507	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	Golay-tiled t=41 w=433; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=35507
+286904	35863	new design, no other route found	Turyn	t=129, w=139 (Turyn q=277), Paley I n=35863
+287992	35999	new design, no other route found	Turyn	t=41, w=439 (Turyn q=877), Paley I n=35999
+289208	36151	new design, no other route found	Turyn	t=5, w=3615 (Turyn q=7229), Paley I n=36151
+290744	36343	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Seberry-Yamada	t=9,w=2019; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=36343; classical
+292856	36607	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	order-12 pairing (T(3)), w=6101; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=36607
+295352	36919	new design, no other route found	Turyn	t=7, w=2637 (Turyn q=5273), Paley I n=36919
+296696	37087	new design, no other route found	Turyn	t=7, w=2649 (Turyn q=5297), Paley I n=37087
+297368	37171	also reachable: Miyamoto Theorem 7 with C(37172) Paley; QH(37170) Zaitsev 18k (page of 2026-11-30), k=2065*	Turyn	t=5, w=3717 (Turyn q=7433), Paley I n=37171 OR t=7, w=2655 (Turyn q=5309), Paley I n=37171 OR t=9, w=2065 (Turyn q=4129), Paley I n=37171 OR t=105, w=177 (Turyn q=353), Paley I n=37171
+298712	37339	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=2667 (Turyn q=5333), Paley I n=37339
+299576	37447	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	order-12 pairing (T(3)), w=6241; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=37447
+300568	37571	new design, no other route found	Turyn	t=17, w=1105 (Turyn q=2209), Paley I n=37571 OR t=65, w=289 (Turyn q=577), Paley I n=37571
+301528	37691	new design, no other route found	Turyn	t=5, w=3769 (Turyn q=7537), Paley I n=37691
+303608	37951	new design, no other route found	Turyn	t=5, w=3795 (Turyn q=7589), Paley I n=37951
+304088	38011	new design, no other route found	Turyn	t=105, w=181 (Turyn q=361), Paley I n=38011
+304312	38039	new design, no other route found	Turyn	t=209, w=91 (Turyn q=181), Paley I n=38039
+306296	38287	also reachable: Miyamoto Theorem 7 with C(38288) Paley; QH(38286) Zaitsev 18k (page of 2026-11-30), k=2127*	Turyn	t=9, w=2127 (Turyn q=4253), Paley I n=38287
+306808	38351	new design, no other route found	Turyn	t=5, w=3835 (Turyn q=7669), Paley I n=38351
+306968	38371	new design, no other route found	Turyn	t=5, w=3837 (Turyn q=7673), Paley I n=38371
+307448	38431	new design, no other route found	Turyn	t=1281, w=15 (Turyn q=29), Paley I n=38431
+307672	38459	new design, no other route found	Turyn	t=41, w=469 (Turyn q=937), Paley I n=38459
+310328	38791	new design, no other route found	Turyn	t=5, w=3879 (Turyn q=7757), Paley I n=38791
+311128	38891	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule	Miyamoto	Golay-tiled t=5 w=3889; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=38891
+311768	38971	new design, no other route found	Turyn	t=5, w=3897 (Turyn q=7793), Paley I n=38971
+312152	39019	new design, no other route found	Turyn	t=7, w=2787 (Turyn q=5573), Paley I n=39019
+313304	39163	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=321, w=61 (Turyn q=121), Paley I n=39163
+314936	39367	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=2187 (Turyn q=4373), Paley I n=39367
+316856	39607	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=2829 (Turyn q=5657), Paley I n=39607
+317368	39671	new design, no other route found	Turyn	t=5, w=3967 (Turyn q=7933), Paley I n=39671
+318392	39799	also reachable: Miyamoto Theorem 7 with C(39800) Paley; QH(39798) Zaitsev 18k (page of 2026-11-30), k=2211*	Turyn	t=9, w=2211 (Turyn q=4421), Paley I n=39799
+320504	40063	new design, no other route found	Turyn	t=33, w=607 (Turyn q=1213), Paley I n=40063
+320984	40123	also reachable: Miyamoto Theorem 7 with C(40124) Paley; QH(40122) Zaitsev 18k (page of 2026-11-30), k=2229*	Turyn	t=9, w=2229 (Turyn q=4457), Paley I n=40123
+323416	40427	new design, no other route found	Turyn	t=17, w=1189 (Turyn q=2377), Paley I n=40427
+324248	40531	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	Golay-tiled t=105 w=193; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=40531
+325016	40627	also reachable: Miyamoto Theorem 7 with C(40628) Paley; QH(40626) Zaitsev 18k (page of 2026-11-30), k=2257*	Turyn	t=9, w=2257 (Turyn q=4513), Paley I n=40627
+325592	40699	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=2907 (Turyn q=5813), Paley I n=40699 OR t=17, w=1197 (Turyn q=2393), Paley I n=40699
+326936	40867	new design, no other route found	Turyn	t=417, w=49 (Turyn q=97), Paley I n=40867
+327224	40903	new design, no other route found	Turyn	t=401, w=51 (Turyn q=101), Paley I n=40903
+328184	41023	new design, no other route found	Turyn	t=129, w=159 (Turyn q=317), Paley I n=41023
+328408	41051	new design, no other route found	Turyn	t=5, w=4105 (Turyn q=8209), Paley I n=41051
+331288	41411	new design, no other route found	Turyn	t=41, w=505 (Turyn q=1009), Paley I n=41411
+332824	41603	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with 2m-3 a prime power	order one	Golay h=5200, t=20801, w=1 (trivial quadruple); skew Paley n=41603
+333016	41627	new design, no other route found	Turyn	t=1601, w=13 (Turyn q=25), Paley I n=41627
+334168	41771	new design, no other route found	Turyn	t=5, w=4177 (Turyn q=8353), Paley I n=41771
+338456	42307	new design, no other route found	Miyamoto	Golay-tiled t=33 w=641; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=42307
+339032	42379	new design, no other route found	Turyn	t=7, w=3027 (Turyn q=6053), Paley I n=42379
+339736	42467	new design, no other route found	Miyamoto	Golay-tiled t=17 w=1249; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=42467
+340568	42571	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=4257 (Turyn q=8513), Paley I n=42571 OR t=9, w=2365 (Turyn q=4729), Paley I n=42571 OR t=33, w=645 (Turyn q=1289), Paley I n=42571
+340888	42611	new design, no other route found	Turyn	t=5, w=4261 (Turyn q=8521), Paley I n=42611
+342008	42751	new design, no other route found	Seberry-Yamada	t=5,w=4275; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=42751; classical
+342296	42787	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	Golay-tiled t=9 w=2377; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=42787
+344408	43051	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=4305 (Turyn q=8609), Paley I n=43051 OR t=41, w=525 (Turyn q=1049), Paley I n=43051 OR t=105, w=205 (Turyn q=409), Paley I n=43051 OR t=1025, w=21 (Turyn q=41), Paley I n=43051
+347128	43391	new design, no other route found	Turyn	t=5, w=4339 (Turyn q=8677), Paley I n=43391
+347608	43451	new design, no other route found	Turyn	t=5, w=4345 (Turyn q=8689), Paley I n=43451
+347896	43487	new design, no other route found	Turyn	t=17, w=1279 (Turyn q=2557), Paley I n=43487
+351128	43891	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=3135 (Turyn q=6269), Paley I n=43891
+352568	44071	new design, no other route found	Turyn	t=65, w=339 (Turyn q=677), Paley I n=44071
+352888	44111	new design, no other route found	Turyn	t=5, w=4411 (Turyn q=8821), Paley I n=44111 OR t=401, w=55 (Turyn q=109), Paley I n=44111
+352984	44123	new design, no other route found	Miyamoto	t=13 w=1697; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=44123
+356056	44507	new design, no other route found	Turyn	t=17, w=1309 (Turyn q=2617), Paley I n=44507
+356984	44623	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=2479 (Turyn q=4957), Paley I n=44623
+357688	44711	new design, no other route found	Turyn	t=5, w=4471 (Turyn q=8941), Paley I n=44711
+358808	44851	new design, no other route found	Turyn	t=5, w=4485 (Turyn q=8969), Paley I n=44851
+359096	44887	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=7481; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=44887
+361048	45131	new design, no other route found	Miyamoto	Golay-tiled t=5 w=4513; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=45131
+361976	45247	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	order-12 pairing (T(3)), w=7541; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=45247
+362552	45319	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=3237 (Turyn q=6473), Paley I n=45319
+365048	45631	new design, no other route found	Turyn	t=65, w=351 (Turyn q=701), Paley I n=45631
+368408	46051	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=4605 (Turyn q=9209), Paley I n=46051
+369368	46171	new design, no other route found	Turyn	t=81, w=285 (Turyn q=569), Paley I n=46171 OR t=513, w=45 (Turyn q=89), Paley I n=46171
+374648	46831	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=3345 (Turyn q=6689), Paley I n=46831
+374936	46867	new design, no other route found	Miyamoto	Golay-tiled t=321 w=73; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=46867
+377144	47143	also reachable: Miyamoto Theorem 7 with C(47144) Paley; QH(47142) Zaitsev 18k (page of 2026-11-30), k=2619*	Turyn	t=9, w=2619 (Turyn q=5237), Paley I n=47143
+378008	47251	new design, no other route found	Turyn	t=105, w=225 (Turyn q=449), Paley I n=47251
+379448	47431	new design, no other route found	Turyn	t=17, w=1395 (Turyn q=2789), Paley I n=47431
+380216	47527	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	order-12 pairing (T(3)), w=7921; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=47527
+385432	48179	new design, no other route found	Turyn	t=17, w=1417 (Turyn q=2833), Paley I n=48179
+387704	48463	new design, no other route found	Turyn	t=41, w=591 (Turyn q=1181), Paley I n=48463
+389432	48679	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=1281, w=19 (Turyn q=37), Paley I n=48679
+390776	48847	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=3489 (Turyn q=6977), Paley I n=48847
+393368	49171	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=4917 (Turyn q=9833), Paley I n=49171 OR t=33, w=745 (Turyn q=1489), Paley I n=49171
+399992	49999	new design, no other route found	Seberry-Yamada	t=641,w=39; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=49999; classical
+400408	50051	new design, no other route found	Turyn	t=5, w=5005 (Turyn q=10009), Paley I n=50051 OR t=65, w=385 (Turyn q=769), Paley I n=50051
+401048	50131	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=2785 (Turyn q=5569), Paley I n=50131
+401816	50227	new design, no other route found	Miyamoto	Golay-tiled t=33 w=761; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=50227
+402296	50287	new design, no other route found	Turyn	t=17, w=1479 (Turyn q=2957), Paley I n=50287
+402872	50359	new design, no other route found	Turyn	t=7, w=3597 (Turyn q=7193), Paley I n=50359
+403288	50411	new design, no other route found	Miyamoto	Golay-tiled t=5 w=5041; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=50411
+405016	50627	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	Golay-tiled t=17 w=1489; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=50627
+409048	51131	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	Golay-tiled t=5 w=5113; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=51131
+409624	51203	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with a classical quaternary input	order one	Golay h=6400, t=25601, w=1 (trivial quadruple); skew Paley n=51203
+410744	51343	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=129, w=199 (Turyn q=397), Paley I n=51343
+411416	51427	new design, no other route found	Miyamoto	Golay-tiled t=9 w=2857; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=51427
+412088	51511	new design, no other route found	Turyn	t=5, w=5151 (Turyn q=10301), Paley I n=51511
+414968	51871	earlier route: doubling of a known H(4m); Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=65, w=399 (Turyn q=797), Paley I n=51871
+417176	52147	new design, no other route found	Miyamoto	Golay-tiled t=9 w=2897; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=52147
+420344	52543	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=417, w=63 (Turyn q=125), Paley I n=52543
+421688	52711	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=3765 (Turyn q=7529), Paley I n=52711
+424376	53047	new design, no other route found	Turyn	t=7, w=3789 (Turyn q=7577), Paley I n=53047
+429752	53719	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=3837 (Turyn q=7673), Paley I n=53719
+431608	53951	new design, no other route found	Turyn	t=5, w=5395 (Turyn q=10789), Paley I n=53951 OR t=65, w=415 (Turyn q=829), Paley I n=53951
+432664	54083	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule	order one	Golay h=6760, t=27041, w=1 (trivial quadruple); skew Paley n=54083
+434488	54311	new design, no other route found	Turyn	t=5, w=5431 (Turyn q=10861), Paley I n=54311
+434936	54367	new design, no other route found	Seberry-Yamada	t=41,w=663; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=54367; classical
+435352	54419	new design, no other route found	Turyn	t=161, w=169 (Turyn q=337), Paley I n=54419
+436472	54559	new design, no other route found	Turyn	t=7, w=3897 (Turyn q=7793), Paley I n=54559
+438008	54751	new design, no other route found	Turyn	t=5, w=5475 (Turyn q=10949), Paley I n=54751
+439352	54919	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=3051 (Turyn q=6101), Paley I n=54919 OR t=81, w=339 (Turyn q=677), Paley I n=54919
+439832	54979	new design, no other route found	Turyn	t=7, w=3927 (Turyn q=7853), Paley I n=54979
+441656	55207	also reachable: Miyamoto Theorem 7 with C(55208) Paley; QH(55206) Zaitsev 18k (page of 2026-11-30), k=3067*	Turyn	t=9, w=3067 (Turyn q=6133), Paley I n=55207
+442712	55339	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=401, w=69 (Turyn q=137), Paley I n=55339
+444824	55603	new design, no other route found	Miyamoto	Golay-tiled t=9 w=3089; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=55603
+445112	55639	new design, no other route found	Seberry-Yamada	t=33,w=843; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=55639; classical
+445528	55691	new design, no other route found	Miyamoto	Golay-tiled t=5 w=5569; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=55691
+446744	55843	new design, no other route found	Turyn	t=41, w=681 (Turyn q=1361), Paley I n=55843
+446968	55871	new design, no other route found	Turyn	t=5, w=5587 (Turyn q=11173), Paley I n=55871
+447224	55903	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=33, w=847 (Turyn q=1693), Paley I n=55903
+449432	56179	also reachable: Miyamoto Theorem 7 with C(56180) Paley; QH(56178) Zaitsev 18k (page of 2026-11-30), k=3121*	Turyn	t=9, w=3121 (Turyn q=6241), Paley I n=56179
+451736	56467	new design, no other route found	Miyamoto	Golay-tiled t=9 w=3137; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=56467
+452024	56503	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=3139 (Turyn q=6277), Paley I n=56503
+452728	56591	new design, no other route found	Turyn	t=5, w=5659 (Turyn q=11317), Paley I n=56591
+452792	56599	earlier route: doubling of a known H(4m); Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	order-12 pairing (T(3)), w=9433; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=56599
+452888	56611	new design, no other route found	Turyn	t=5, w=5661 (Turyn q=11321), Paley I n=56611 OR t=17, w=1665 (Turyn q=3329), Paley I n=56611
+453272	56659	new design, no other route found	Turyn	t=7, w=4047 (Turyn q=8093), Paley I n=56659
+453304	56663	new design, no other route found	Turyn	t=41, w=691 (Turyn q=1381), Paley I n=56663
+454136	56767	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=9461; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=56767
+454616	56827	new design, no other route found	Turyn	t=7, w=4059 (Turyn q=8117), Paley I n=56827 OR t=33, w=861 (Turyn q=1721), Paley I n=56827
+455128	56891	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	Golay-tiled t=5 w=5689; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=56891
+457528	57191	new design, no other route found	Turyn	t=5, w=5719 (Turyn q=11437), Paley I n=57191
+457784	57223	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=33, w=867 (Turyn q=1733), Paley I n=57223
+458072	57259	also reachable: Miyamoto Theorem 7 with C(57260) Paley; QH(57258) Zaitsev 18k (page of 2026-11-30), k=3181*	Turyn	t=9, w=3181 (Turyn q=6361), Paley I n=57259
+458936	57367	also reachable: Miyamoto Theorem 7 with C(57368) Paley; QH(57366) Zaitsev 18k (page of 2026-11-30), k=3187*	Turyn	t=9, w=3187 (Turyn q=6373), Paley I n=57367
+463544	57943	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Seberry-Yamada	t=9,w=3219; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=57943; classical
+464888	58111	earlier route: doubling of a known H(4m); Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=5811 (Turyn q=11621), Paley I n=58111
+467032	58379	new design, no other route found	Turyn	t=17, w=1717 (Turyn q=3433), Paley I n=58379
+467128	58391	new design, no other route found	Turyn	t=5, w=5839 (Turyn q=11677), Paley I n=58391
+467608	58451	new design, no other route found	Turyn	t=5, w=5845 (Turyn q=11689), Paley I n=58451
+469592	58699	also reachable: Miyamoto Theorem 7 with C(58700) Paley; QH(58698) Zaitsev 18k (page of 2026-11-30), k=3261*	Turyn	t=9, w=3261 (Turyn q=6521), Paley I n=58699
+472088	59011	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=5901 (Turyn q=11801), Paley I n=59011 OR t=7, w=4215 (Turyn q=8429), Paley I n=59011
+477368	59671	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=5967 (Turyn q=11933), Paley I n=59671
+477944	59743	also reachable: Miyamoto Theorem 7 with C(59744) Paley; QH(59742) Zaitsev 18k (page of 2026-11-30), k=3319*	Turyn	t=9, w=3319 (Turyn q=6637), Paley I n=59743
+478168	59771	new design, no other route found	Turyn	t=5, w=5977 (Turyn q=11953), Paley I n=59771
+482008	60251	new design, no other route found	Turyn	t=5, w=6025 (Turyn q=12049), Paley I n=60251
+484856	60607	also reachable: Miyamoto Theorem 7 with C(60608) Paley; QH(60606) Zaitsev 18k (page of 2026-11-30), k=3367*	Turyn	t=9, w=3367 (Turyn q=6733), Paley I n=60607
+484888	60611	new design, no other route found	Turyn	t=209, w=145 (Turyn q=289), Paley I n=60611
+485048	60631	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Seberry-Yamada	t=129,w=235; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=60631; non-classical input Kumar C(118), checked as data
+486872	60859	also reachable: Miyamoto Theorem 7 with C(60860) Paley; QH(60858) Zaitsev 18k (page of 2026-11-30), k=3381*	Turyn	t=7, w=4347 (Turyn q=8693), Paley I n=60859 OR t=9, w=3381 (Turyn q=6761), Paley I n=60859
+487352	60919	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Seberry-Yamada	t=13,w=2343; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=60919; classical
+488728	61091	new design, no other route found	Turyn	t=41, w=745 (Turyn q=1489), Paley I n=61091
+492056	61507	also reachable: Miyamoto Theorem 7 with C(61508) Paley; QH(61506) Zaitsev 18k (page of 2026-11-30), k=3417*	Turyn	t=9, w=3417 (Turyn q=6833), Paley I n=61507 OR t=17, w=1809 (Turyn q=3617), Paley I n=61507
+492088	61511	new design, no other route found	Turyn	t=5, w=6151 (Turyn q=12301), Paley I n=61511
+493144	61643	new design, no other route found	Turyn	t=833, w=37 (Turyn q=73), Paley I n=61643
+493208	61651	new design, no other route found	Turyn	t=5, w=6165 (Turyn q=12329), Paley I n=61651
+493784	61723	also reachable: Miyamoto Theorem 7 with C(61724) Paley; QH(61722) Zaitsev 18k (page of 2026-11-30), k=3429*	Turyn	t=9, w=3429 (Turyn q=6857), Paley I n=61723 OR t=81, w=381 (Turyn q=761), Paley I n=61723
+494968	61871	new design, no other route found	Turyn	t=5, w=6187 (Turyn q=12373), Paley I n=61871
+497528	62191	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=6219 (Turyn q=12437), Paley I n=62191
+499672	62459	new design, no other route found	Turyn	t=17, w=1837 (Turyn q=3673), Paley I n=62459
+500312	62539	new design, no other route found	Turyn	t=7, w=4467 (Turyn q=8933), Paley I n=62539
+500728	62591	new design, no other route found	Turyn	t=5, w=6259 (Turyn q=12517), Paley I n=62591
+501944	62743	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=10457; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=62743
+502328	62791	new design, no other route found	Turyn	t=7, w=4485 (Turyn q=8969), Paley I n=62791 OR t=161, w=195 (Turyn q=389), Paley I n=62791
+502552	62819	new design, no other route found	Turyn	t=641, w=49 (Turyn q=97), Paley I n=62819
+504472	63059	new design, no other route found	Miyamoto	Golay-tiled t=41 w=769; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=63059
+505016	63127	also reachable: Miyamoto Theorem 7 with C(63128) Paley; QH(63126) Zaitsev 18k (page of 2026-11-30), k=3507*	Turyn	t=9, w=3507 (Turyn q=7013), Paley I n=63127
+514168	64271	new design, no other route found	Turyn	t=5, w=6427 (Turyn q=12853), Paley I n=64271
+515608	64451	new design, no other route found	Turyn	t=5, w=6445 (Turyn q=12889), Paley I n=64451
+515864	64483	new design, no other route found	Miyamoto	Golay-tiled t=33 w=977; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=64483
+515992	64499	new design, no other route found	Turyn	t=17, w=1897 (Turyn q=3793), Paley I n=64499
+516536	64567	new design, no other route found	Turyn	t=17, w=1899 (Turyn q=3797), Paley I n=64567
+518488	64811	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule	Miyamoto	Golay-tiled t=5 w=6481; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=64811
+518968	64871	new design, no other route found	Turyn	t=5, w=6487 (Turyn q=12973), Paley I n=64871 OR t=65, w=499 (Turyn q=997), Paley I n=64871
+519128	64891	new design, no other route found	Turyn	t=105, w=309 (Turyn q=617), Paley I n=64891
+521368	65171	new design, no other route found	Turyn	t=5, w=6517 (Turyn q=13033), Paley I n=65171
+521432	65179	new design, no other route found	Turyn	t=17, w=1917 (Turyn q=3833), Paley I n=65179
+522296	65287	also reachable: Miyamoto Theorem 7 with C(65288) Paley; QH(65286) Zaitsev 18k (page of 2026-11-30), k=3627*	Turyn	t=9, w=3627 (Turyn q=7253), Paley I n=65287
+524152	65519	new design, no other route found	Turyn	t=17, w=1927 (Turyn q=3853), Paley I n=65519 OR t=41, w=799 (Turyn q=1597), Paley I n=65519
+524312	65539	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with a classical quaternary input	order one	Golay h=8192, t=32769, w=1 (trivial quadruple); skew Paley n=65539
+525208	65651	new design, no other route found	Turyn	t=65, w=505 (Turyn q=1009), Paley I n=65651
+525848	65731	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=105, w=313 (Turyn q=625), Paley I n=65731
+527416	65927	new design, no other route found	Turyn	t=17, w=1939 (Turyn q=3877), Paley I n=65927
+528536	66067	new design, no other route found	Turyn	t=7, w=4719 (Turyn q=9437), Paley I n=66067
+531704	66463	new design, no other route found	Turyn	t=209, w=159 (Turyn q=317), Paley I n=66463
+531928	66491	new design, no other route found	Turyn	t=5, w=6649 (Turyn q=13297), Paley I n=66491
+532568	66571	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=6657 (Turyn q=13313), Paley I n=66571 OR t=6657, w=5 (Turyn q=9), Paley I n=66571
+532696	66587	new design, no other route found	Turyn	t=2561, w=13 (Turyn q=25), Paley I n=66587
+533912	66739	new design, no other route found	Turyn	t=7, w=4767 (Turyn q=9533), Paley I n=66739
+534104	66763	also reachable: Miyamoto Theorem 7 with C(66764) Paley; QH(66762) Zaitsev 18k (page of 2026-11-30), k=3709*	Turyn	t=9, w=3709 (Turyn q=7417), Paley I n=66763
+539128	67391	new design, no other route found	Turyn	t=5, w=6739 (Turyn q=13477), Paley I n=67391
+539288	67411	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=4815 (Turyn q=9629), Paley I n=67411 OR t=9, w=3745 (Turyn q=7489), Paley I n=67411 OR t=105, w=321 (Turyn q=641), Paley I n=67411
+541592	67699	new design, no other route found	Miyamoto	Golay-tiled t=9 w=3761; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=67699
+542744	67843	also reachable: Miyamoto Theorem 7 with C(67844) Paley; QH(67842) Zaitsev 18k (page of 2026-11-30), k=3769*	Turyn	t=9, w=3769 (Turyn q=7537), Paley I n=67843
+543416	67927	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power; Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	order-12 pairing (T(3)), w=11321; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=67927
+543832	67979	new design, no other route found	Turyn	t=41, w=829 (Turyn q=1657), Paley I n=67979
+546808	68351	new design, no other route found	Turyn	t=5, w=6835 (Turyn q=13669), Paley I n=68351
+550328	68791	new design, no other route found	Turyn	t=5, w=6879 (Turyn q=13757), Paley I n=68791
+551128	68891	new design, no other route found	Miyamoto	Golay-tiled t=5 w=6889; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=68891
+551704	68963	new design, no other route found	Turyn	t=41, w=841 (Turyn q=1681), Paley I n=68963
+552536	69067	also reachable: Miyamoto Theorem 7 with C(69068) Paley; QH(69066) Zaitsev 18k (page of 2026-11-30), k=3837*	Turyn	t=9, w=3837 (Turyn q=7673), Paley I n=69067
+553016	69127	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Seberry-Yamada	t=41,w=843; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=69127; classical
+555992	69499	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=81, w=429 (Turyn q=857), Paley I n=69499
+558104	69763	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=33, w=1057 (Turyn q=2113), Paley I n=69763
+560408	70051	new design, no other route found	Turyn	t=5, w=7005 (Turyn q=14009), Paley I n=70051
+561656	70207	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	order-12 pairing (T(3)), w=11701; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=70207
+564568	70571	new design, no other route found	Miyamoto	Golay-tiled t=5 w=7057; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=70571
+564952	70619	new design, no other route found	Turyn	t=17, w=2077 (Turyn q=4153), Paley I n=70619
+567128	70891	new design, no other route found	Turyn	t=5, w=7089 (Turyn q=14177), Paley I n=70891 OR t=417, w=85 (Turyn q=169), Paley I n=70891
+567928	70991	new design, no other route found	Turyn	t=5, w=7099 (Turyn q=14197), Paley I n=70991
+570776	71347	new design, no other route found	Turyn	t=33, w=1081 (Turyn q=2161), Paley I n=71347
+570872	71359	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=5097 (Turyn q=10193), Paley I n=71359
+571544	71443	also reachable: Miyamoto Theorem 7 with C(71444) Paley; QH(71442) Zaitsev 18k (page of 2026-11-30), k=3969*	Turyn	t=9, w=3969 (Turyn q=7937), Paley I n=71443 OR t=81, w=441 (Turyn q=881), Paley I n=71443
+571832	71479	conditional: needs Verma's conference matrix of order 86 (unchecked)	Seberry-Yamada	t=209,w=171; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=71479; non-classical input needs Verma C(86), unchecked
+572408	71551	earlier route: doubling of a known H(4m); Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=3975 (Turyn q=7949), Paley I n=71551
+573752	71719	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=11953; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=71719
+574744	71843	new design, no other route found	Miyamoto	Golay-tiled t=17 w=2113; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=71843
+575576	71947	also reachable: Miyamoto Theorem 7 with C(71948) Paley; QH(71946) Zaitsev 18k (page of 2026-11-30), k=3997*	Turyn	t=9, w=3997 (Turyn q=7993), Paley I n=71947
+578008	72251	new design, no other route found	Turyn	t=5, w=7225 (Turyn q=14449), Paley I n=72251
+580376	72547	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	Golay-tiled t=321 w=113; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=72547
+581368	72671	new design, no other route found	Turyn	t=5, w=7267 (Turyn q=14533), Paley I n=72671 OR t=65, w=559 (Turyn q=1117), Paley I n=72671
+581816	72727	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Seberry-Yamada	t=17,w=2139; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=72727; classical
+584504	73063	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=4059 (Turyn q=8117), Paley I n=73063 OR t=33, w=1107 (Turyn q=2213), Paley I n=73063
+586616	73327	new design, no other route found	Turyn	t=33, w=1111 (Turyn q=2221), Paley I n=73327
+591064	73883	new design, no other route found	Turyn	t=41, w=901 (Turyn q=1801), Paley I n=73883
+591608	73951	new design, no other route found	Turyn	t=17, w=2175 (Turyn q=4349), Paley I n=73951
+593048	74131	new design, no other route found	Turyn	t=7, w=5295 (Turyn q=10589), Paley I n=74131
+594584	74323	new design, no other route found	Miyamoto	Golay-tiled t=9 w=4129; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=74323
+599128	74891	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule	Miyamoto	Golay-tiled t=5 w=7489; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=74891
+601784	75223	new design, no other route found	Seberry-Yamada	t=9,w=4179; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=75223; classical
+602584	75323	new design, no other route found	Miyamoto	t=13 w=2897; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=75323
+603224	75403	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=4189 (Turyn q=8377), Paley I n=75403
+604088	75511	also reachable: Miyamoto Theorem 7 with C(75512) Paley; QH(75510) Zaitsev 18k (page of 2026-11-30), k=4195*	Turyn	t=5, w=7551 (Turyn q=15101), Paley I n=75511 OR t=9, w=4195 (Turyn q=8389), Paley I n=75511
+605272	75659	new design, no other route found	Turyn	t=209, w=181 (Turyn q=361), Paley I n=75659
+605624	75703	new design, no other route found	Turyn	t=33, w=1147 (Turyn q=2293), Paley I n=75703
+607832	75979	new design, no other route found	Turyn	t=7, w=5427 (Turyn q=10853), Paley I n=75979 OR t=81, w=469 (Turyn q=937), Paley I n=75979
+609272	76159	earlier route: doubling of a known H(4m); Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=4231 (Turyn q=8461), Paley I n=76159
+610424	76303	new design, no other route found	Turyn	t=81, w=471 (Turyn q=941), Paley I n=76303
+610744	76343	new design, no other route found	Turyn	t=41, w=931 (Turyn q=1861), Paley I n=76343
+612152	76519	also reachable: Miyamoto Theorem 7 with C(76520) Paley; QH(76518) Zaitsev 18k (page of 2026-11-30), k=4251*	Turyn	t=9, w=4251 (Turyn q=8501), Paley I n=76519
+613208	76651	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=7665 (Turyn q=15329), Paley I n=76651 OR t=7, w=5475 (Turyn q=10949), Paley I n=76651 OR t=105, w=365 (Turyn q=729), Paley I n=76651
+614552	76819	new design, no other route found	Turyn	t=7, w=5487 (Turyn q=10973), Paley I n=76819
+614648	76831	earlier route: doubling of a known H(4m); Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=65, w=591 (Turyn q=1181), Paley I n=76831 OR t=2561, w=15 (Turyn q=29), Paley I n=76831
+616376	77047	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=12841; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=77047
+617912	77239	earlier route: doubling of a known H(4m); Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=4291 (Turyn q=8581), Paley I n=77239
+619064	77383	also reachable: Miyamoto Theorem 7 with C(77384) Paley; QH(77382) Zaitsev 18k (page of 2026-11-30), k=4299*	Turyn	t=9, w=4299 (Turyn q=8597), Paley I n=77383
+619768	77471	new design, no other route found	Turyn	t=5, w=7747 (Turyn q=15493), Paley I n=77471
+620408	77551	earlier route: doubling of a known H(4m); Miyamoto Theorem 7 with a classical quaternary input	Seberry-Yamada	t=5,w=7755; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=77551; classical
+621176	77647	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	order-12 pairing (T(3)), w=12941; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=77647
+621688	77711	new design, no other route found	Turyn	t=5, w=7771 (Turyn q=15541), Paley I n=77711
+623864	77983	new design, no other route found	Turyn	t=41, w=951 (Turyn q=1901), Paley I n=77983
+625336	78167	new design, no other route found	Turyn	t=17, w=2299 (Turyn q=4597), Paley I n=78167 OR t=209, w=187 (Turyn q=373), Paley I n=78167
+625624	78203	new design, no other route found	Turyn	t=641, w=61 (Turyn q=121), Paley I n=78203
+627416	78427	also reachable: Miyamoto Theorem 7 with C(78428) Paley; QH(78426) Zaitsev 18k (page of 2026-11-30), k=4357*	Turyn	t=9, w=4357 (Turyn q=8713), Paley I n=78427
+629528	78691	new design, no other route found	Turyn	t=5, w=7869 (Turyn q=15737), Paley I n=78691
+630424	78803	new design, no other route found	Miyamoto	Golay-tiled t=41 w=961; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=78803
+635192	79399	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=4411 (Turyn q=8821), Paley I n=79399 OR t=401, w=99 (Turyn q=197), Paley I n=79399
+635608	79451	new design, no other route found	Turyn	t=5, w=7945 (Turyn q=15889), Paley I n=79451
+637528	79691	new design, no other route found	Turyn	t=5, w=7969 (Turyn q=15937), Paley I n=79691
+640408	80051	new design, no other route found	Turyn	t=1601, w=25 (Turyn q=49), Paley I n=80051
+641528	80191	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Seberry-Yamada	t=33,w=1215; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=80191; classical
+642296	80287	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=13381; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=80287
+643768	80471	new design, no other route found	Turyn	t=65, w=619 (Turyn q=1237), Paley I n=80471
+645208	80651	new design, no other route found	Turyn	t=5, w=8065 (Turyn q=16129), Paley I n=80651
+646552	80819	new design, no other route found	Miyamoto	Golay-tiled t=17 w=2377; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=80819
+648152	81019	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=4501 (Turyn q=9001), Paley I n=81019
+648248	81031	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Seberry-Yamada	t=5,w=8103; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=81031; classical
+649592	81199	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Seberry-Yamada	t=1041,w=39; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=81199; classical
+651512	81439	new design, no other route found	Turyn	t=7, w=5817 (Turyn q=11633), Paley I n=81439
+652888	81611	new design, no other route found	Miyamoto	Golay-tiled t=5 w=8161; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=81611
+653368	81671	new design, no other route found	Turyn	t=5, w=8167 (Turyn q=16333), Paley I n=81671
+653816	81727	new design, no other route found	Turyn	t=257, w=159 (Turyn q=317), Paley I n=81727
+654392	81799	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	order-12 pairing (T(3)), w=13633; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=81799
+654712	81839	new design, no other route found	Turyn	t=17, w=2407 (Turyn q=4813), Paley I n=81839
+657848	82231	new design, no other route found	Seberry-Yamada	t=5,w=8223; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=82231; classical
+659768	82471	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=8247 (Turyn q=16493), Paley I n=82471
+661208	82651	new design, no other route found	Turyn	t=5, w=8265 (Turyn q=16529), Paley I n=82651
+662488	82811	new design, no other route found	Turyn	t=5, w=8281 (Turyn q=16561), Paley I n=82811
+664568	83071	new design, no other route found	Turyn	t=65, w=639 (Turyn q=1277), Paley I n=83071
+665624	83203	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with 2m-3 a prime power	order one	Golay h=10400, t=41601, w=1 (trivial quadruple); skew Paley n=83203
+665816	83227	new design, no other route found	Turyn	t=33, w=1261 (Turyn q=2521), Paley I n=83227 OR t=3201, w=13 (Turyn q=25), Paley I n=83227
+665848	83231	new design, no other route found	Turyn	t=41, w=1015 (Turyn q=2029), Paley I n=83231
+667256	83407	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=13901; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=83407
+667768	83471	new design, no other route found	Turyn	t=5, w=8347 (Turyn q=16693), Paley I n=83471 OR t=17, w=2455 (Turyn q=4909), Paley I n=83471
+670328	83791	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=5985 (Turyn q=11969), Paley I n=83791 OR t=105, w=399 (Turyn q=797), Paley I n=83791
+671864	83983	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=13997; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=83983
+673592	84199	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=14033; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=84199
+673688	84211	new design, no other route found	Miyamoto	Golay-tiled t=105 w=401; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=84211
+676472	84559	new design, no other route found	Turyn	t=17, w=2487 (Turyn q=4973), Paley I n=84559
+677528	84691	also reachable: Miyamoto Theorem 7 with C(84692) Paley; QH(84690) Zaitsev 18k (page of 2026-11-30), k=4705*	Turyn	t=5, w=8469 (Turyn q=16937), Paley I n=84691 OR t=9, w=4705 (Turyn q=9409), Paley I n=84691
+678968	84871	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=41, w=1035 (Turyn q=2069), Paley I n=84871
+682904	85363	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=41, w=1041 (Turyn q=2081), Paley I n=85363 OR t=1041, w=41 (Turyn q=81), Paley I n=85363
+685528	85691	new design, no other route found	Turyn	t=5, w=8569 (Turyn q=17137), Paley I n=85691 OR t=41, w=1045 (Turyn q=2089), Paley I n=85691 OR t=209, w=205 (Turyn q=409), Paley I n=85691
+687448	85931	new design, no other route found	Turyn	t=65, w=661 (Turyn q=1321), Paley I n=85931
+690328	86291	new design, no other route found	Turyn	t=5, w=8629 (Turyn q=17257), Paley I n=86291
+692248	86531	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule; Miyamoto Theorem 7 with 2m-3 a prime power	order one	Golay h=10816, t=43265, w=1 (trivial quadruple); skew Paley n=86531
+693688	86711	new design, no other route found	Turyn	t=5, w=8671 (Turyn q=17341), Paley I n=86711
+695384	86923	new design, no other route found	Turyn	t=33, w=1317 (Turyn q=2633), Paley I n=86923
+695512	86939	new design, no other route found	Turyn	t=17, w=2557 (Turyn q=5113), Paley I n=86939
+695608	86951	new design, no other route found	Turyn	t=5, w=8695 (Turyn q=17389), Paley I n=86951
+697496	87187	new design, no other route found	Miyamoto	Golay-tiled t=33 w=1321; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=87187
+698008	87251	new design, no other route found	Turyn	t=5, w=8725 (Turyn q=17449), Paley I n=87251
+699224	87403	new design, no other route found	Turyn	t=2081, w=21 (Turyn q=41), Paley I n=87403
+703544	87943	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=14657; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=87943
+710488	88811	new design, no other route found	Turyn	t=5, w=8881 (Turyn q=17761), Paley I n=88811
+710936	88867	new design, no other route found	Miyamoto	Golay-tiled t=9 w=4937; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=88867
+711608	88951	new design, no other route found	Turyn	t=5, w=8895 (Turyn q=17789), Paley I n=88951
+712408	89051	new design, no other route found	Turyn	t=65, w=685 (Turyn q=1369), Paley I n=89051
+714968	89371	also reachable: Miyamoto Theorem 7 with C(89372) Paley; QH(89370) Zaitsev 18k (page of 2026-11-30), k=4965*	Turyn	t=9, w=4965 (Turyn q=9929), Paley I n=89371
+716504	89563	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=33, w=1357 (Turyn q=2713), Paley I n=89563
+716888	89611	new design, no other route found	Turyn	t=5, w=8961 (Turyn q=17921), Paley I n=89611
+717368	89671	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=6405 (Turyn q=12809), Paley I n=89671 OR t=105, w=427 (Turyn q=853), Paley I n=89671
+718712	89839	new design, no other route found	Turyn	t=161, w=279 (Turyn q=557), Paley I n=89839
+720536	90067	new design, no other route found	Turyn	t=17, w=2649 (Turyn q=5297), Paley I n=90067
+720568	90071	new design, no other route found	Turyn	t=5, w=9007 (Turyn q=18013), Paley I n=90071
+721304	90163	new design, no other route found	Miyamoto	Golay-tiled t=9 w=5009; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=90163
+723512	90439	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	order-12 pairing (T(3)), w=15073; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=90439
+724184	90523	new design, no other route found	Turyn	t=321, w=141 (Turyn q=281), Paley I n=90523
+725048	90631	also reachable: Miyamoto Theorem 7 with C(90632) Paley; QH(90630) Zaitsev 18k (page of 2026-11-30), k=5035*	Turyn	t=9, w=5035 (Turyn q=10069), Paley I n=90631
+725432	90679	earlier route: doubling of a known H(4m); Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=7, w=6477 (Turyn q=12953), Paley I n=90679 OR t=17, w=2667 (Turyn q=5333), Paley I n=90679
+727288	90911	new design, no other route found	Turyn	t=5, w=9091 (Turyn q=18181), Paley I n=90911
+727448	90931	new design, no other route found	Miyamoto	Golay-tiled t=105 w=433; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=90931
+729208	91151	new design, no other route found	Turyn	t=5, w=9115 (Turyn q=18229), Paley I n=91151
+730424	91303	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	order-12 pairing (T(3)), w=15217; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=91303
+731384	91423	new design, no other route found	Seberry-Yamada	t=9,w=5079; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=91423; classical
+731672	91459	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	Golay-tiled t=9 w=5081; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=91459
+732568	91571	new design, no other route found	Turyn	t=5, w=9157 (Turyn q=18313), Paley I n=91571
+732728	91591	new design, no other route found	Turyn	t=129, w=355 (Turyn q=709), Paley I n=91591
+734168	91771	new design, no other route found	Turyn	t=5, w=9177 (Turyn q=18353), Paley I n=91771 OR t=7, w=6555 (Turyn q=13109), Paley I n=91771 OR t=161, w=285 (Turyn q=569), Paley I n=91771
+737944	92243	new design, no other route found	Miyamoto	Golay-tiled t=17 w=2713; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=92243
+738008	92251	new design, no other route found	Turyn	t=1025, w=45 (Turyn q=89), Paley I n=92251
+739448	92431	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Seberry-Yamada	t=5,w=9243; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=92431; classical
+739736	92467	also reachable: Miyamoto Theorem 7 with C(92468) Paley; QH(92466) Zaitsev 18k (page of 2026-11-30), k=5137*	Turyn	t=9, w=5137 (Turyn q=10273), Paley I n=92467 OR t=33, w=1401 (Turyn q=2801), Paley I n=92467
+743608	92951	new design, no other route found	Turyn	t=65, w=715 (Turyn q=1429), Paley I n=92951
+744472	93059	new design, no other route found	Turyn	t=161, w=289 (Turyn q=577), Paley I n=93059
+745112	93139	new design, no other route found	Miyamoto	Golay-tiled t=129 w=361; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=93139
+746968	93371	new design, no other route found	Miyamoto	Golay-tiled t=5 w=9337; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=93371
+747896	93487	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=15581; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=93487
+748856	93607	earlier route: Miyamoto Theorem 7 with 2m-3 a prime power	Miyamoto	order-12 pairing (T(3)), w=15601; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=93607
+750104	93763	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Miyamoto	Golay-tiled t=9 w=5209; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=93763
+750968	93871	also reachable: Miyamoto Theorem 7 with C(93872) Paley; QH(93870) Zaitsev 18k (page of 2026-11-30), k=5215*	Turyn	t=5, w=9387 (Turyn q=18773), Paley I n=93871 OR t=9, w=5215 (Turyn q=10429), Paley I n=93871
+751768	93971	new design, no other route found	Turyn	t=5, w=9397 (Turyn q=18793), Paley I n=93971
+753656	94207	new design, no other route found	Turyn	t=7, w=6729 (Turyn q=13457), Paley I n=94207
+754648	94331	new design, no other route found	Miyamoto	Golay-tiled t=5 w=9433; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=94331
+756376	94547	new design, no other route found	Miyamoto	Golay-tiled t=41 w=1153; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=94547
+757496	94687	new design, no other route found	Turyn	t=129, w=367 (Turyn q=733), Paley I n=94687
+758168	94771	also reachable: Miyamoto Theorem 7 with C(94772) Paley; QH(94770) Zaitsev 18k (page of 2026-11-30), k=5265*	Turyn	t=9, w=5265 (Turyn q=10529), Paley I n=94771
+761528	95191	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=9519 (Turyn q=19037), Paley I n=95191
+762488	95311	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=9, w=5295 (Turyn q=10589), Paley I n=95311
+764056	95507	new design, no other route found	Miyamoto	Golay-tiled t=17 w=2809; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=95507
+764216	95527	also reachable: Miyamoto Theorem 7 with C(95528) Paley; QH(95526) Zaitsev 18k (page of 2026-11-30), k=5307*	Turyn	t=9, w=5307 (Turyn q=10613), Paley I n=95527
+765784	95723	new design, no other route found	Turyn	t=209, w=229 (Turyn q=457), Paley I n=95723
+767384	95923	also reachable: Miyamoto Theorem 7 with C(95924) Paley; QH(95922) Zaitsev 18k (page of 2026-11-30), k=5329*	Turyn	t=9, w=5329 (Turyn q=10657), Paley I n=95923
+767768	95971	new design, no other route found	Turyn	t=7, w=6855 (Turyn q=13709), Paley I n=95971
+773368	96671	earlier route: Craigen-Holzmann-Kharaghani complex Golay rule	Turyn	t=5, w=9667 (Turyn q=19333), Paley I n=96671
+773848	96731	new design, no other route found	Turyn	t=17, w=2845 (Turyn q=5689), Paley I n=96731
+774776	96847	follows from the released order-12 pairing	Miyamoto	order-12 pairing (T(3)), w=16141; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=96847
+775288	96911	new design, no other route found	Turyn	t=5, w=9691 (Turyn q=19381), Paley I n=96911
+776312	97039	also reachable: Miyamoto Theorem 7 with C(97040) Paley; QH(97038) Zaitsev 18k (page of 2026-11-30), k=5391*	Turyn	t=9, w=5391 (Turyn q=10781), Paley I n=97039
+777208	97151	new design, no other route found	Turyn	t=5, w=9715 (Turyn q=19429), Paley I n=97151
+777368	97171	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=9717 (Turyn q=19433), Paley I n=97171
+777848	97231	new design, no other route found	Seberry-Yamada	t=5,w=9723; WT(w) by Seberry-Yamada Cor 8.7/8.9 with X3=X4; Paley n=97231; classical
+779992	97499	new design, no other route found	Turyn	t=41, w=1189 (Turyn q=2377), Paley I n=97499
+780376	97547	new design, no other route found	Turyn	t=17, w=2869 (Turyn q=5737), Paley I n=97547
+781208	97651	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=105, w=465 (Turyn q=929), Paley I n=97651
+781496	97687	also reachable: Miyamoto Theorem 7 with C(97688) Paley; QH(97686) Zaitsev 18k (page of 2026-11-30), k=5427*	Turyn	t=9, w=5427 (Turyn q=10853), Paley I n=97687
+781688	97711	new design, no other route found	Turyn	t=5, w=9771 (Turyn q=19541), Paley I n=97711
+782296	97787	new design, no other route found	Miyamoto	t=13 w=3761; WT(w) by Miyamoto (Seberry-Yamada Cor. 8.8(ii)); Paley n=97787
+787256	98407	new design, no other route found	Turyn	t=7, w=7029 (Turyn q=14057), Paley I n=98407
+787288	98411	new design, no other route found	Turyn	t=5, w=9841 (Turyn q=19681), Paley I n=98411
+787544	98443	also reachable: Miyamoto Theorem 7 with C(98444) Paley; QH(98442) Zaitsev 18k (page of 2026-11-30), k=5469*	Turyn	t=9, w=5469 (Turyn q=10937), Paley I n=98443
+787928	98491	new design, no other route found	Turyn	t=5, w=9849 (Turyn q=19697), Paley I n=98491 OR t=105, w=469 (Turyn q=937), Paley I n=98491
+791288	98911	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=105, w=471 (Turyn q=941), Paley I n=98911
+792632	99079	new design, no other route found	Turyn	t=7, w=7077 (Turyn q=14153), Paley I n=99079
+796184	99523	also reachable: Miyamoto Theorem 7 with C(99524) Paley; QH(99522) Zaitsev 18k (page of 2026-11-30), k=5529*	Turyn	t=9, w=5529 (Turyn q=11057), Paley I n=99523 OR t=513, w=97 (Turyn q=193), Paley I n=99523
+799768	99971	new design, no other route found	Turyn	t=5, w=9997 (Turyn q=19993), Paley I n=99971
+799928	99991	earlier route: Miyamoto Theorem 7 with a classical quaternary input	Turyn	t=5, w=9999 (Turyn q=19997), Paley I n=99991

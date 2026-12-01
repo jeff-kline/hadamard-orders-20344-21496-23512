@@ -1,0 +1,175 @@
+order	reached_by	math74_v64_status
+24	length 1, 7 or 13	covered
+56	length 1, 7 or 13; order-12 pairing	covered
+88	Golay-tiled; length 1, 7 or 13	covered
+120	length 1, 7 or 13	covered
+152	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+216	length 1, 7 or 13	covered
+248	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+280	Golay-tiled	covered
+312	length 1, 7 or 13	covered
+344	length 1, 7 or 13; order-12 pairing	covered
+376	length 1, 7 or 13	covered
+408	Golay-tiled; length 1, 7 or 13	covered
+440	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+504	length 1, 7 or 13	covered
+536	Golay-tiled; order-12 pairing	covered
+568	Golay-tiled; length 1, 7 or 13	covered
+600	length 1, 7 or 13	covered
+632	length 1, 7 or 13; order-12 pairing	covered
+664	Golay-tiled; length 1, 7 or 13	covered
+728	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+792	length 1, 7 or 13	covered
+824	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+888	length 1, 7 or 13	covered
+920	length 1, 7 or 13; order-12 pairing	covered
+984	length 1, 7 or 13	covered
+1016	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+1048	Golay-tiled; length 1, 7 or 13	covered
+1112	length 1, 7 or 13; order-12 pairing	covered
+1208	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+1272	length 1, 7 or 13	covered
+1304	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+1368	Golay-tiled; length 1, 7 or 13	covered
+1400	length 1, 7 or 13; order-12 pairing	covered
+1464	length 1, 7 or 13	covered
+1496	order-12 pairing	covered
+1528	Golay-tiled	covered
+1560	length 1, 7 or 13	covered
+1592	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+1688	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+1784	order-12 pairing	covered
+1848	Golay-tiled; length 1, 7 or 13	covered
+1880	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+1912	Golay-tiled	covered
+1944	length 1, 7 or 13	covered
+1976	Golay-tiled; order-12 pairing	covered
+2008	Golay-tiled	covered
+2072	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+2136	length 1, 7 or 13	covered
+2168	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+2232	length 1, 7 or 13	covered
+2264	length 1, 7 or 13; order-12 pairing	covered
+2328	length 1, 7 or 13	covered
+2360	length 1, 7 or 13; order-12 pairing	covered
+2456	Golay-tiled; order-12 pairing	covered
+2488	Golay-tiled	covered
+2520	length 1, 7 or 13	covered
+2552	length 1, 7 or 13; order-12 pairing	covered
+2584	Golay-tiled; length 1, 7 or 13	covered
+2648	Golay-tiled; order-12 pairing	covered
+2712	length 1, 7 or 13	covered
+2744	Golay-tiled; order-12 pairing	covered
+2808	length 1, 7 or 13	covered
+2904	length 1, 7 or 13	covered
+2936	order-12 pairing	covered
+2968	Golay-tiled	covered
+3000	length 1, 7 or 13	covered
+3032	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+3128	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+3192	length 1, 7 or 13	covered
+3288	Golay-tiled; length 1, 7 or 13	covered
+3320	Golay-tiled; order-12 pairing	covered
+3352	Golay-tiled	covered
+3384	length 1, 7 or 13	covered
+3480	length 1, 7 or 13	covered
+3512	order-12 pairing	covered
+3544	Golay-tiled	covered
+3608	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+3672	length 1, 7 or 13	covered
+3704	Golay-tiled; length 1, 7 or 13	covered
+3800	order-12 pairing	covered
+3896	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+3928	Golay-tiled	covered
+3960	length 1, 7 or 13	covered
+3992	order-12 pairing	covered
+4088	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+4120	Golay-tiled	covered
+4152	length 1, 7 or 13	covered
+4184	length 1, 7 or 13; order-12 pairing	covered
+4248	length 1, 7 or 13	covered
+4280	order-12 pairing	covered
+4344	length 1, 7 or 13	covered
+4376	length 1, 7 or 13; order-12 pairing	covered
+4408	Golay-tiled	covered
+4472	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+4568	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+4600	Golay-tiled; length 1, 7 or 13	covered
+4632	length 1, 7 or 13	covered
+4664	order-12 pairing	covered
+4792	length 1, 7 or 13	covered
+4824	length 1, 7 or 13	covered
+4856	order-12 pairing	covered
+4920	length 1, 7 or 13	covered
+4952	length 1, 7 or 13; order-12 pairing	covered
+5016	length 1, 7 or 13	covered
+5048	Golay-tiled; length 1, 7 or 13	covered
+5144	Golay-tiled; length 1, 7 or 13	covered
+5176	Golay-tiled	covered
+5208	Golay-tiled; length 1, 7 or 13	covered
+5240	length 1, 7 or 13; order-12 pairing	covered
+5304	length 1, 7 or 13	covered
+5400	length 1, 7 or 13	covered
+5432	length 1, 7 or 13; order-12 pairing	covered
+5496	length 1, 7 or 13	covered
+5528	Golay-tiled; order-12 pairing	covered
+5624	length 1, 7 or 13; order-12 pairing	covered
+5816	order-12 pairing	covered
+5848	length 1, 7 or 13	covered
+5880	length 1, 7 or 13	covered
+5912	Golay-tiled; order-12 pairing	covered
+6008	Golay-tiled; order-12 pairing	covered
+6072	length 1, 7 or 13	covered
+6200	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+6264	Golay-tiled	covered
+6328	Golay-tiled	covered
+6392	length 1, 7 or 13; order-12 pairing	covered
+6488	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+6584	length 1, 7 or 13; order-12 pairing	covered
+6648	length 1, 7 or 13	covered
+6680	Golay-tiled; order-12 pairing	covered
+6744	length 1, 7 or 13	covered
+6776	order-12 pairing	covered
+6808	Golay-tiled	covered
+6872	Golay-tiled; length 1, 7 or 13	covered
+6968	Golay-tiled; order-12 pairing	covered
+7032	length 1, 7 or 13	covered
+7064	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+7160	order-12 pairing	covered
+7256	order-12 pairing	covered
+7288	Golay-tiled	covered
+7352	Golay-tiled; order-12 pairing	covered
+7544	length 1, 7 or 13; order-12 pairing	covered
+7640	length 1, 7 or 13; order-12 pairing	covered
+7704	length 1, 7 or 13	covered
+7736	Golay-tiled; length 1, 7 or 13	covered
+7768	Golay-tiled	covered
+7832	length 1, 7 or 13	covered
+7928	Golay-tiled	covered
+7992	length 1, 7 or 13	covered
+8088	length 1, 7 or 13	covered
+8120	length 1, 7 or 13; order-12 pairing	covered
+8184	length 1, 7 or 13	covered
+8280	length 1, 7 or 13	covered
+8312	order-12 pairing	covered
+8408	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+8440	Golay-tiled	covered
+8504	length 1, 7 or 13; order-12 pairing	covered
+8536	Golay-tiled; length 1, 7 or 13	covered
+8568	length 1, 7 or 13	covered
+8696	order-12 pairing	covered
+8760	length 1, 7 or 13	covered
+8792	Golay-tiled; length 1, 7 or 13	covered
+8888	length 1, 7 or 13	covered
+8952	length 1, 7 or 13	covered
+8984	order-12 pairing	covered
+9080	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+9208	Golay-tiled	covered
+9272	order-12 pairing	covered
+9368	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+9464	length 1, 7 or 13; order-12 pairing	covered
+9624	length 1, 7 or 13	covered
+9656	order-12 pairing	covered
+9720	length 1, 7 or 13	covered
+9848	Golay-tiled; length 1, 7 or 13; order-12 pairing	covered
+9912	length 1, 7 or 13	covered

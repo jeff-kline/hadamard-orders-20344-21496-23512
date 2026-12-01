@@ -1,0 +1,41 @@
+# Prior-art checks, 27 and 30 November 2026
+
+**We found no earlier construction of the three built orders 20344, 21496 and 23512, or of the Golay-tiled pairing.** Kolpakov's repository lists all three orders as targets without witnesses. Kumar had already observed that Miyamoto's and Seberry and Yamada's quadruples have two equal members; that observation is credited in the paper. These statements are bounded to the sources and queries below. This field changes daily, search indices are incomplete and large numbers are poorly indexed. [Queries, 27 November](queries-2026-11-27.tsv) · [Queries, 30 November](queries-2026-11-30.tsv) · [Rescan, 1 December](queries-2026-12-01.tsv)
+
+## The three built orders
+
+| Order | Odd part | Kumar, commit d885022 | Cati–Pasechnik v2 | Verdict |
+|---:|---:|---|---|---|
+| 20344 | 2543 | least known exponent 4 (FRONTIER.md line 59) | 2543(6) | no earlier construction found |
+| 21496 | 2687 | least known exponent 4 (line 59) | 2687(9) | no earlier construction found |
+| 23512 | 2939 | least known exponent 4 (line 60) | 2939(6) | no earlier construction found |
+
+1. **Kumar.** `git ls-remote` returned `d885022144ba6bf4efa8315e14871a3736947527` on 27 and 30 November; the commit is dated 6 November. Digit-delimited searches of the whole tree found none of the three orders. FRONTIER.md lists the three odd parts in its group "m = 4", whose orders $8n$ it calls open. Sections 7 and 26 of its root `NOTES.md` record that Seberry and Yamada's Corollary 8.8(ii) (with $M_3=M_4$) and their JCMCC Corollaries 27 and 31 (survey Corollaries 8.7 and 8.9) have $X_3=X_4$; the paper credits this. [Pinned frontier](https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/FRONTIER.md#L58-L62) · [Notes](https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/NOTES.md)
+2. **Kolpakov.** `sashakolpakov/butson_towers`, commit `04615906b6ae1f68a52f87201b031b641a0dfcb1` (27 November). Its file `certificates/scalar-lift/high-dyadic-targets.json` lists 20344, 21496 and 23512 as targets copied from Kumar's table, with empty witness lists and `novelty_claimed: false`. [Repository](https://github.com/sashakolpakov/butson_towers)
+3. **Tables.** Egan, Kotsireas, London and Ó Catháin, arXiv:2610.27175v2 (3 November 2026), stops at order 10000; a text search of it found none of the three orders. The Math74 list, version 64, also stops at 10000. Cati and Pasechnik, arXiv:2411.18897v2, Table 4, gives the exponents above.
+4. **Quaternary route.** Miyamoto's Theorem 7 would give each order from a quaternary Hadamard matrix of order 2542, 2686 or 2938. Zaitsev's table, updated 30 November, lists orders up to 1966, so none of these inputs is in it. On 27 November we checked that Zaitsev's $18m$ rule and the quaternary Paley routes miss 2542 and 2686 (5083 = 13·17·23 and 5371 = 41·131 are not prime powers, and the symmetric-conference parameters 2541 and 2685 fail the two-squares condition). [Zaitsev](https://www.cs.uleth.ca/~zaitsevv/quaternary.html) · [Miyamoto](https://doi.org/10.1016/0097-3165(91)90008-5)
+5. **arXiv, Zenodo, GitHub.** `gh search code` and `gh search repos` for each order with "Hadamard", Zenodo searches for each order, and arXiv listings from 20 to 30 November returned nothing that constructs these orders. Items seen and judged unrelated: arXiv 2611.31067, 2611.24322, 2611.20136, and Zenodo record 24686788 (orders $28q^2+3$). The 23512 search also cloned `bbeartheancient/hoa64` (commit d825201), which lists no such order.
+
+## Rescan, 1 December (UTC)
+
+A rescan of GitHub (through the REST API, since the command-line code search returned nothing even for a control query), arXiv submissions from 25 November to 1 December, and every Zenodo Hadamard record in that window found no construction of the three orders, no statement of the pairing of the length-$(4h+1)$ design, and no use of Williamson-type matrices with two equal members in paired designs other than Kumar's credited observation. [Rescan log](queries-2026-12-01.tsv)
+
+## The Golay-tiled pairing
+
+On 27 November we compared the pairing with Cooper and Wallis, Craigen's signed groups and weaving, Craigen–Holzmann–Kharaghani (Theorems 14–15), Kharaghani's amicable-set arrays and Seberry and Yamada's treatments of sequences and products. None states the shifted pairing of the length-$(4h+1)$ design after $x_2=x_3$. Craigen–Holzmann–Kharaghani's complex Goethals–Seidel array gives orders divisible by four, not the orders $2tw\equiv2\pmod4$ here. The order-4792 paper treats a fixed length-13 design with a different equality. Equivalent formulations elsewhere cannot be ruled out. [Cooper–Wallis](https://doi.org/10.1017/S0004972700045019) · [Weaving](https://doi.org/10.1002/jcd.3180030103) · [Craigen–Holzmann–Kharaghani](https://doi.org/10.1016/S0012-365X(01)00162-5)
+
+## The further orders
+
+On November 30 a screen against classical routes removed 173 of 603 candidates and reclassified the rest; the release counts 337 (status "new design, no other route found" in [orders.tsv](orders.tsv)). The routes, each checked against Kumar's table: Paley's constructions; doubling of a known Hadamard matrix of half the order, including Cooper–Wallis with T-matrices of every odd length below 97 (Djoković, arXiv:1008.2043), the lengths listed by Seberry and Yamada (1992, §3) up to 210, and lengths $g+1$ and $2g+1$ for binary Golay $g$; the product $H(4a),H(4b)\to H(8ab)$; Craigen–Holzmann–Kharaghani's complex Golay rule (Discrete Math. 252 (2002)), which reproduces Kumar's seven entries lowered to exponent 3; Miyamoto's Theorem 7 with quaternary inputs from Paley-type conference matrices and Williamson-type matrices; and Kamali–Kharaghani's dihedral Golay construction, which removed no candidate. Together they reach none of Kumar's 28 odd parts with exponent at least 4. Excluded from the count: 27 orders that need only the released order-12 pairing; 62 also reachable through Zaitsev's quaternary matrices of order $18k$ (his rule, page updated 30 November; an asterisk marks inputs found in 2026) or a conference matrix of order 118 found in 2026; and 571832, which needs Verma's conference matrix of order 86, not checked.
+
+Every counted order has odd part above 2999, beyond Kumar's and Cati and Pasechnik's least-power tables, and above $10^4$, beyond Egan et al. and Math74. Djoković's supplements to Handbook Table 1.53 (arXiv:0912.5091 and arXiv:1008.2043) decide none of them through factors of the odd part; the full text of Table 1.53 was not openly accessible. Seberry's list of known orders below 40000, mentioned in the 1992 survey, is not published. We searched individually 15 candidates from Miyamoto widths, 47896, 58456, 72344, 82648, 89912, 94616, 99928, 101912, 105464, 109528, 111256, 117784, 119128, 126872 and 127256; nothing was found, and 47896 was later removed by the screen (Miyamoto's Theorem 7 with $2m-3$ prime). The candidates were all orders $8m<800000$ with $m$ prime and above 2999 given by the designs with Turyn's, Miyamoto's, Seberry–Yamada's and trivial widths and width 23, plus the outputs of the released order-12 pairing. The other orders were compared with the tables and these routes only.
+
+The 30 November query log also contains queries for orders treated outside this paper (2235608 and orders of the power family of the November 24 release); they are kept for completeness.
+
+## The length-7 design
+
+The length-7 pairing was found by an exhaustive search over circulant T-matrices of order 7. We did not search separately for earlier statements of it; the method-level comparison above concerned the Golay-tiled family.
+
+## Williamson-type widths
+
+Seberry and Yamada's 1992 survey states Corollaries 8.7, 8.8 and 8.9 without the $U,V$ data of 8.7 and 8.9; the JCMCC 7 (1990) paper that prints them was not openly accessible, and the data in the paper are reconstructed from Lemma 8.6. Egan et al., Remark 8, notes that Corollary 8.8(i) is invalid as printed; it is not used here. Searches for Williamson-type matrices of orders 263, 395, 445 and 447, and for two equal members at the tabulated small orders 33 to 133, found none; those widths are not used.

@@ -1,0 +1,246 @@
+\documentclass[10pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\pdftrailerid{}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Hadamard matrices of orders 20344, 21496 and 23512 from paired Cooper-Wallis designs},pdfauthor={Jeffery Kline}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\tr}{^{\mathsf T}}
+\emergencystretch=2em
+
+\title{Hadamard matrices of orders 20344, 21496 and 23512\\from paired Cooper--Wallis designs}
+\author{Jeffery Kline}
+\date{November 30, 2026\\[3pt]\small Version 0.1.0, draft (not yet archived)}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A Hadamard matrix of order $8m$ can be built from a conference matrix of order $m+1$ and a Hadamard matrix of order $2(m-1)$ whose rows and columns pair into two-by-two Hadamard blocks. We supply such paired matrices from Cooper--Wallis designs. For every binary Golay number $h$, the design of length $t=4h+1$ built from an interleaved Golay pair (we call these designs Golay-tiled) has one pairing of rows and columns that makes every two-by-two cell Hadamard once two of its four variables are set equal. Substituting a Williamson-type quadruple of odd order $w$ with two equal members gives a paired Hadamard matrix of order $4tw$. The quadruples of Turyn, Miyamoto and Seberry--Yamada can be taken with two equal members. We construct Hadamard matrices of orders $20344=8\cdot2543$ and $21496=8\cdot2687$ from the Golay-tiled designs, and of order $23512=8\cdot2939$ from Miyamoto's quadruple of order 113 in the length-13 design of the order-4792 paper, and we verify every pair of rows. Kumar's 2026 frontier table lists all three orders as open. The same designs give 337 further orders between 26168 and 799768 that none of the published tables we checked covers and no classical construction we tested reaches. Below 10000 they give 174 orders, all previously known.
+\end{abstract}
+
+\section{Introduction}
+
+A Hadamard matrix of order $N$ is an $N\times N$ matrix $H$ with entries $\pm1$ and $HH\tr=NI$. Call a Hadamard matrix \emph{paired-block} if its rows and its columns can each be partitioned into ordered pairs so that every $2\times2$ block on a row pair and a column pair is Hadamard. A conference matrix of order $c$ has zero diagonal, entries $\pm1$ off the diagonal, and $CC\tr=(c-1)I$. A \emph{Williamson-type quadruple} of order $w$ is four $\pm1$ matrices $W_1,\dots,W_4$ of order $w$ with $W_iW_j\tr=W_jW_i\tr$ for all $i,j$ and $\sum_iW_iW_i\tr=4wI$; we call $w$ its \emph{width} when it is fed to a design. A binary Golay number is a length $h$ for which a binary Golay pair (defined in Section~\ref{sec:golay}) exists.
+
+Theorem~1 of the order-4792 paper~\cite{Kl4792} gives a Hadamard matrix of order $8m$ from a symmetric or skew-symmetric conference matrix of order $m+1$ and a paired-block Hadamard matrix of order $2(m-1)$, for odd $m\ge3$. When $m$ is a prime power, Paley's construction~\cite{Pa33} supplies the conference matrix, skew-symmetric for $m\equiv3\pmod4$ and symmetric for $m\equiv1\pmod4$. Everything below therefore turns on paired-block inputs. That paper paired the length-13 Cooper--Wallis design~\cite{CW72} when two of the four Williamson-type members are equal, and the order-15896 paper~\cite{Kl15896} paired the length-3 design, of order 12, for every Williamson-type quadruple; we call this the order-12 pairing.
+
+Section~\ref{sec:golay} pairs a whole family of designs: one pairing works at every length $t=4h+1$ for which a binary Golay pair of length $h$ exists. Section~\ref{sec:widths} shows that several classical families of Williamson-type matrices can be taken with two equal members, which is what the Golay-tiled and length-13 designs need; Kumar~\cite{KuN} had observed the equal members. Section~\ref{sec:three} constructs and verifies Hadamard matrices of orders 20344, 21496 and 23512. Kumar's frontier table~\cite{Ku} lists the odd parts 2543, 2687 and 2939 among the 28 odd $n\le2999$ for which no Hadamard matrix of order $8n$ was known; in the language of that table, the least exponent $k$ with a known Hadamard matrix of order $2^kn$ is 4 for them. Section~\ref{sec:more} describes the 337 further orders, Section~\ref{sec:small} the orders below $10^4$, and Section~\ref{sec:search} the search for earlier constructions.
+
+\section{Golay-tiled designs}\label{sec:golay}
+
+Let $A,B,C,D$ be circulant matrices of order $t$ and let $R$ be the back-diagonal reversal. In the Goethals--Seidel layout~\cite{GS70} put
+\[
+G(A,B,C,D)=
+\begin{pmatrix}
+ A & BR & CR & DR\\
+ -BR & A & -D\tr R & C\tr R\\
+ -CR & D\tr R & A & -B\tr R\\
+ -DR & -C\tr R & B\tr R & A
+\end{pmatrix}.
+\]
+For T-matrices $A,B,C,D$ (circulants with entries $0,\pm1$, disjoint supports covering every position, and $AA\tr+BB\tr+CC\tr+DD\tr=tI$), Cooper and Wallis~\cite{CW72} form
+\[
+E_1=G(A,B,C,D),\quad E_2=G(B,-A,D,-C),\quad E_3=G(C,-D,-A,B),\quad E_4=G(D,C,-B,-A).
+\]
+Then $E_iE_i\tr=tI_{4t}$ and $E_iE_j\tr+E_jE_i\tr=0$ for $i\ne j$, and the supports of the $E_i$ partition the entries. The formal design is $F=\sum_ix_iE_i$. Index its rows and columns by pairs $(i,x)$ with block $i\in\{0,1,2,3\}$ and offset $x\in\mathbb Z_t$.
+
+A binary Golay pair of length $h$ is two $\pm1$ sequences whose aperiodic autocorrelations sum to zero at every nonzero shift. Such pairs exist for every $h=2^a10^b26^c$~\cite{Tu74}. Let $(c,d)$ be one, put $g=2h$ and $t=4h+1$, and form
+\[
+a=(c_1,d_1,c_2,d_2,\dots,c_h,d_h),\qquad b_j=(-1)^ja_{g+1-j}\quad(1\le j\le g).
+\]
+Then $(a,b)$ is a Golay pair of length $g$: the aperiodic autocorrelation $N_a$ satisfies $N_a(2s)=N_c(s)+N_d(s)$ and $N_b(s)=(-1)^sN_a(s)$, so $N_a(s)+N_b(s)=0$ for odd $s$ and $=2(N_c(s/2)+N_d(s/2))=0$ for even $s>0$. Hence the first rows
+\[
+\delta=(1,0,\dots,0),\qquad \beta=(0,a,0_g),\qquad \gamma=(0,0_g,b),\qquad 0
+\]
+define T-matrices of length $t$ (Turyn's construction~\cite{Tu74}). Pair rows and columns, on both axes, by
+\begin{equation}\label{eq:pairing}
+(0,x)\leftrightarrow(3,x),\qquad (1,x)\leftrightarrow(2,x+1).
+\end{equation}
+
+\begin{theorem}\label{thm:golay}
+After the identification $x_2=x_3$, each of the $4t^2$ paired $2\times2$ cells of $F$ is a formal Hadamard matrix: its four entries involve each variable an even number of times and their sign product is $-1$.
+\end{theorem}
+
+\begin{proof}
+Write $x=x_1$, $y=x_2=x_3$ and $z=x_4$. The first rows of the four block columns of the top block row of $F$ are
+\[
+p_1=x\delta+y(\beta+\gamma),\quad p_2=x\beta-y\delta+z\gamma,\quad p_3=x\gamma-y\delta-z\beta,\quad p_4=y(\beta-\gamma)-z\delta .
+\]
+For row offset $r$ and column offset $s$ put $d=s-r$ and $k=1+r+s$, and let $\mathcal A=\{(0,r),(3,r)\}$ and $\mathcal B=\{(1,r),(2,r+1)\}$ be the two kinds of row (or column) pair. Expanding the layout gives the four kinds of cell:
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+rows, columns & upper row & lower row\\
+\midrule
+$\mathcal A,\mathcal A$ & $p_1(d),\ p_4(-k)$ & $-p_4(-k),\ p_1(d)$\\
+$\mathcal B,\mathcal B$ & $p_1(d),\ -p_4(k+1)$ & $p_4(k+1),\ p_1(d)$\\
+$\mathcal A,\mathcal B$ & $p_2(-k),\ p_3(-k-1)$ & $-p_3(k),\ p_2(k+1)$\\
+$\mathcal B,\mathcal A$ & $-p_2(-k),\ p_3(k)$ & $-p_3(-k-1),\ -p_2(k+1)$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first two kinds have the shape $\left(\begin{smallmatrix}u&v\\-v&u\end{smallmatrix}\right)$ and are Hadamard for any T-matrices. A mixed cell is Hadamard exactly when its four monomials pair up in variables and their sign product is $-1$; equivalently, after moving the displayed signs, the four listed factors below have product $+1$. Put $u_j=a_j$ and $v_j=\gamma(-j)=(-1)^{j+1}u_j$. Working modulo $t$, the residue $k$ determines the four factors:
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+$k$ & four factors & why the product is $+1$\\
+\midrule
+$1,\dots,g-1$ & $zv_k,\ xv_{k+1},\ -zu_k,\ xu_{k+1}$ & successive ratios $v/u$ have opposite signs\\
+$g$ & $zv_g,\ -zu_g,\ -zu_g,\ zv_g$ & the terms repeat in pairs\\
+$0$ & $-x_2,\ xv_1,\ -x_3,\ xu_1$ & $v_1=u_1$ and $x_2=x_3$\\
+$-1$ & $xu_1,\ -x_3,\ xv_1,\ -x_2$ & the same two equalities\\
+$-j,\ 2\le j\le g$ & $xu_j,\ -zu_{j-1},\ xv_j,\ zv_{j-1}$ & successive ratios have opposite signs\\
+\bottomrule
+\end{tabular}
+\end{center}
+These rows cover all $2g+1=t$ residues. The alternation $b_j=(-1)^ja_{g+1-j}$ fixes the signs in the mixed cells, and the identification $x_2=x_3$ is used only at $k\in\{0,-1\}$, in exactly $4t$ cells.
+\end{proof}
+
+\begin{corollary}\label{cor:golay}
+Let $h$ be a binary Golay number, $t=4h+1$, and let $W_1,\dots,W_4$ be a Williamson-type quadruple of order $w$ with $W_2=W_3$. Then $\sum_iE_i\otimes W_i$ is a paired-block Hadamard matrix of order $4tw$. If $2tw+1$ is a prime power, or more generally a symmetric or skew-symmetric conference matrix of order $2tw+2$ exists, there is a Hadamard matrix of order $8(2tw+1)$.
+\end{corollary}
+
+\begin{proof}
+For $i\ne j$ the cross terms of the Gram matrix are $(E_iE_j\tr)\otimes(W_iW_j\tr)+(E_jE_i\tr)\otimes(W_jW_i\tr)=(E_iE_j\tr+E_jE_i\tr)\otimes W_iW_j\tr=0$, and the diagonal terms sum to $t I\otimes 4wI$. Pair rows $((i,x),\alpha)$ and $((i',x'),\alpha)$ whenever $(i,x)\leftrightarrow(i',x')$ in~\eqref{eq:pairing}, for each inner index $\alpha$, and columns likewise. At inner position $(\alpha,\beta)$ each $2\times2$ block is the formal cell of Theorem~\ref{thm:golay} evaluated at $x_i=(W_i)_{\alpha\beta}$, which is legitimate because $W_2=W_3$; so every block is Hadamard. Theorem~1 of~\cite{Kl4792} with $m=2tw+1$ gives the last claim.
+\end{proof}
+
+Negating a member or permuting the four members preserves the Williamson-type conditions, so any quadruple with two members equal up to sign can be used. An exact formal check of all $4t^2$ cells passes at $h=1,2,4,8,10,16,20,26,32,40$. As a control, the design built from the plain length-10 Golay pair, without interleaving and alternation, does not tile under the pairing~\eqref{eq:pairing} or its variants with shifts $\pm1$.
+
+\paragraph{Other lengths.} The order-4792 paper~\cite[Cor.~5]{Kl4792} gives a pairing of a length-13 design when two members are equal. At length 1 the design is the Williamson array, which pairs for every quadruple. At length 7 an exact search found the T-matrices with first rows $(+,+,-,0,0,+,0)$, $(0,0,0,+,0,0,0)$, $(0,0,0,0,+,0,0)$, $(0,0,0,0,0,0,+)$, whose design tiles after the identification $x_1=x_2$; the pairing is listed in Appendix~\ref{app:seven} and is checked exactly by the release code. We did not search separately for earlier statements of this length-7 pairing. The released order-12 pairing~\cite{Kl15896} needs no equal members.
+
+\section{Williamson-type matrices with two equal members}\label{sec:widths}
+
+\paragraph{Turyn.} For every prime power $q\equiv1\pmod4$, Turyn~\cite{Tu72} gives a Williamson-type quadruple $(S,S,I+R,R-I)$ of order $(q+1)/2$, where $\left(\begin{smallmatrix}R&S\\S&-R\end{smallmatrix}\right)$ is Paley's symmetric conference matrix of order $q+1$, written with symmetric circulant blocks $R$ and $S$ of order $(q+1)/2$. For Corollary~\ref{cor:golay} put $W_1=I+R$, $W_2=W_3=S$, $W_4=R-I$.
+
+\paragraph{Order one.} The quadruple $(1,1,1,1)$ is Williamson-type of order one, with all members equal. With Corollary~\ref{cor:golay} it gives a Hadamard matrix of order $8(8h+3)$ whenever $8h+3$ is a prime power, for every binary Golay number $h$. We built this matrix and checked every row pair for each $h$ with $8(8h+3)\le25000$ and $8h+3$ prime: orders 88, 152, 536, 664, 1048, 1304, 1688, 3352, 5144, 10264, 13336 and 16664, all previously known; \texttt{make verify} repeats $h=1,2,8$. These orders give nothing new: $8(8h+3)=8(3+8h)$, and Craigen, Holzmann and Kharaghani~\cite{CHK02} give $H(8(x+y))$ from complex Golay pairs of lengths $x$ and $y$, which exist for $x=3$ and $y=8h$. We use the order-one quadruple only as a check of the pipeline.
+
+\paragraph{Miyamoto and Seberry--Yamada.} Seberry and Yamada~\cite[Lemma~8.6]{SY92} restate Miyamoto's construction~\cite{Mi91}; we state the symmetric case. Let $U_1,\dots,U_4$ and $V_1,\dots,V_4$ be symmetric matrices of order $n$ such that the $U_k$ are pairwise amicable, the $V_k$ are pairwise amicable, each $U_k\pm V_k$ is a $\pm1$ matrix, the row sums of $U_1,\dots,U_4$ are $1,0,0,0$, $\sum U_kU_k\tr=(2n+1)I-2J$ and $\sum V_kV_k\tr=(2n+1)I$. Put $S_k=U_k\otimes J_2+V_k\otimes\Pi$ with $\Pi=\left(\begin{smallmatrix}1&-1\\-1&1\end{smallmatrix}\right)$, and
+\[
+X_1=\begin{pmatrix}1&-e\tr\\-e&S_1\end{pmatrix},\qquad X_k=\begin{pmatrix}1&e\tr\\e&S_k\end{pmatrix}\quad(k=2,3,4),
+\]
+with $e$ the all-ones vector. Then $X_1,\dots,X_4$ is a symmetric Williamson-type quadruple of order $2n+1$.
+
+\begin{proposition}\label{prop:equal}
+If $U_3=U_4$ and $V_3=V_4$ in Lemma~8.6 of~\cite{SY92}, then $X_3=X_4$. This holds in the following three applications.
+\begin{enumerate}
+\item (Miyamoto~\cite[Cor.~8.8(ii)]{SY92}.) $q\equiv1\pmod4$ a prime power with a symmetric Hadamard matrix $H$ of order $n=(q-1)/2$. With $\chi$ the quadratic character of $\mathrm{GF}(q)$ and $g$ a primitive element, $(U_1)_{ij}=-\chi(g^{2i}-g^{2j})$, $(U_2)_{ij}=\chi(g^{2i}-g^{1-2j})$, $U_3=U_4=0$, $V_1=I$, $V_2=0$, $V_3=V_4=H$. Order $q$. (We built this case only for prime $q$.)
+\item (Seberry--Yamada~\cite[Cor.~8.7]{SY92}.) $q\equiv1\pmod4$ a prime power, $n=(q+1)/2$, with Yamada's symmetric circulants $M,N$ of order $n$ from $\mathrm{GF}(q^2)$~\cite{SY92} satisfying $M^2+N^2=qI$, $M$ with zero diagonal and $\pm1$ elsewhere, $N$ a $\pm1$ matrix. Either $n$ is a prime power $\equiv3\pmod4$, $U=(I,0,BR,BR)$ and $V=(M,N,R,R)$, where $B$ is Paley's skew core over $\mathrm{GF}(n)$, relabelled on $\mathbb Z_n$ by a bijection $\varphi$ with $\varphi(-i)=-\varphi(i)$, and $R$ is the reversal $i\mapsto-i$; or there is a symmetric conference matrix of order $n+1$, normalised so that its core $Q$ has zero row sums, and $U=(I,0,Q,Q)$, $V=(M,N,I,I)$. Order $q+2$.
+\item (Seberry--Yamada~\cite[Cor.~8.9]{SY92}.) $q'\equiv1\pmod4$ a prime power, or $q'+1$ the order of a symmetric conference matrix, with $2q'-1$ a prime power: the second branch of item~2 with $n=q'$ and $M,N$ from $\mathrm{GF}((2q'-1)^2)$, that is, item~2 with $q=2q'-1$. Order $2q'+1$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+Each $2\times2$ block of $S_k$ is $\left(\begin{smallmatrix}u+v&u-v\\u-v&u+v\end{smallmatrix}\right)$ with $u,v$ the corresponding entries of $U_k,V_k$, so $S_3=S_4$, and $X_3,X_4$ have the same border. In each application the same matrices fill slots 3 and 4; each hypothesis of the lemma holds slot by slot, and a symmetric matrix is amicable with itself, so the choice is admissible.
+\end{proof}
+
+Kumar~\cite[Sections 7 and 26]{KuN} records that these three constructions have $X_3=X_4$ and uses the repeated block to repair Seberry and Yamada's Corollary~8.8(i); the new step here is to feed such quadruples to the paired designs. The equal pair is a choice: $U_4=-U_3$ in items~2 and~3, or $V_4=-V_3$ in item~1, also satisfies the hypotheses, and in items~2 and~3 gives quadruples with no two members equal up to sign. The printed text of~\cite{SY92} does not display the $U,V$ data of Corollaries~8.7 and~8.9; we reconstructed them from the hypotheses of Lemma~8.6, and every instance used is checked directly against the Williamson-type conditions. Exact builds pass at $q=17$, $73$ and $113$ for item~1 and at 22 orders from 7 to 2019 for items~2 and~3, each with $X_3=X_4$; \texttt{make verify} repeats $q=113$ and six cases of items~2 and~3.
+
+\section{Three orders}\label{sec:three}
+
+\begin{theorem}\label{thm:three}
+There are Hadamard matrices of orders $20344$, $21496$ and $23512$.
+\end{theorem}
+
+\begin{proof}
+In each case $m$ below is a prime $\equiv3\pmod4$, so Paley's construction gives a skew-symmetric conference matrix of order $m+1$, and Theorem~1 of~\cite{Kl4792} applies to the paired-block matrix of order $2(m-1)$:
+\begin{center}
+\begin{tabular}{@{}rrllr@{}}
+\toprule
+Order $8m$ & $m$ & design & Williamson-type quadruple & paired order\\
+\midrule
+20344 & 2543 & Golay-tiled, $h=10$, $t=41$ & Turyn, $q=61$, $w=31$ & $5084$\\
+21496 & 2687 & Golay-tiled, $h=4$, $t=17$ & Turyn, $q=157$, $w=79$ & $5372$\\
+23512 & 2939 & length 13~\cite[Cor.~5]{Kl4792} & Miyamoto, $q=113$, $H$ of order 56 & $5876$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The first two rows use Corollary~\ref{cor:golay}: $2543=2\cdot41\cdot31+1$ and $2687=2\cdot17\cdot79+1$. The third uses Proposition~\ref{prop:equal}(1) with $H=H_2\otimes P_{28}$, where $P_{28}$ is the symmetric Hadamard matrix of order 28 from Paley's second construction at $q=13$, and the length-13 design with $(W_1,W_2,W_3,W_4)=(X_3,X_4,X_1,X_2)$, so that $W_1=W_2$: $2939=26\cdot113+1$.
+\end{proof}
+
+The release contains the code that builds each matrix as a packed sign matrix (Appendix~\ref{app:format}) and the SHA-256 hash of the result. A separately written verifier reads the packed bytes and checks that every pair of distinct rows differs in exactly half its positions: $206{,}928{,}996$, $231{,}028{,}260$ and $276{,}395{,}316$ row pairs respectively. Each paired-block input is also checked on its own, and the builder for the length-13 design reproduces the released order-4792 input byte for byte.
+
+\section{Further orders}\label{sec:more}
+
+The Golay-tiled, length-7 and length-13 designs, with Turyn's widths and the widths of Section~\ref{sec:widths} and a Paley conference matrix, give 337 further orders between 26168 and 799768 that none of the routes below reaches. The candidates were all orders $8m<8\cdot10^5$ with $m$ prime and above 2999 that these designs give with the widths of Section~\ref{sec:widths}, Turyn's widths and width 23, together with the outputs of the released order-12 pairing. We removed every candidate reached by one of the following: Paley's constructions; doubling of a Hadamard matrix of half the order known from the table below $10^4$, from Paley's constructions, or from Cooper and Wallis's construction with known T-matrix lengths~\cite{Dj10,SY92} and Williamson-type orders; the product $H(4a),H(4b)\to H(8ab)$~\cite[Lemma~2.4]{SY92}; Craigen, Holzmann and Kharaghani's rule~\cite{CHK02}; and Miyamoto's Theorem~7~\cite{Mi91} with a quaternary Hadamard matrix from a Paley-type conference matrix or a Williamson-type quadruple. Each rule was checked against Kumar's table~\cite{Ku}: together they reach none of its 28 odd parts with exponent at least 4, and the Craigen--Holzmann--Kharaghani rule alone reproduces its seven entries lowered to exponent 3. All 337 orders are 8 times an odd number above 2999, beyond the published tables of least known powers of two~\cite{CP,Ku}.
+
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Width source & orders in $[10^4,10^5)$ & orders in $[10^5,8\cdot10^5)$\\
+\midrule
+Turyn & 33 & 245\\
+Miyamoto (Proposition~\ref{prop:equal}(1)) & 3 & 47\\
+Seberry--Yamada (Proposition~\ref{prop:equal}(2,3)) & 0 & 9\\
+\midrule
+Total & 36 & 301\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The smallest are 26168, 26392, 26968, 28568, 29048, 32152, 34616, 39992, 41368 and 42808; Appendix~\ref{app:list} lists those below $10^5$. The release lists every candidate with its inputs and status. Three further groups are listed there and not counted: 27 orders that follow from the released order-12 pairing alone~\cite{Kl15896} (one of them, 57080, with a skew conference matrix of order 7136 from Wallis's products~\cite{SY92} rather than Paley's); 62 orders that are also reachable through Miyamoto's theorem, 61 with Zaitsev's quaternary matrices of order $18k$~\cite{Zai} and one with Kumar's conference matrix of order 118~\cite{Ku}; and 571832, which needs Verma's conference matrix of order 86~\cite{Ve26}, which we did not check. Each counted order needs $2tw+1$ to be prime; whether infinitely many such orders arise is a question about primes in these sequences and is open. The paired-block matrices of orders $4tw$ form infinite families, since Turyn's widths are unbounded.
+
+\section{Orders below \texorpdfstring{$10^4$}{10\^{}4}}\label{sec:small}
+
+Below $10^4$ the paired designs with documented inputs reach 174 orders: 77 from the Golay-tiled designs, 124 from the lengths 1, 7 and 13, and 79 from the order-12 pairing, with overlaps; the release lists them. All 174 were previously known. The designs give only orders $8\cdot$odd, and of the 79 orders below $10^4$ that the Math74 list~\cite{U64} records as open, only 5752 has that form. It would need $tw=359$. Since 359 is prime, this needs either the length $t=359$, which is not an admissible design length here, or $t=1$ with a Williamson-type quadruple of order 359, which none of our width sources supplies.
+
+\section{Search for earlier constructions}\label{sec:search}
+
+On November 27 and 30, 2026 we compared our orders with the published tables of known orders: Egan, Kotsireas, London and \'O~Cath\'ain~\cite{EKLO} (orders up to $10^4$), the Math74 list~\cite{U64}, Cati and Pasechnik~\cite{CP} and Kumar~\cite{Ku} (least known power of two for odd parts up to 2999), and Djokovi\'c's supplements~\cite{Dj09,Dj10} to Table~1.53 of the Handbook of Combinatorial Designs. None of them records a construction of the three built orders or of the 337 counted orders. The three orders of Theorem~\ref{thm:three} have odd parts 2543, 2687 and 2939, for which the least-power tables give least exponent at least 4; every other order has odd part above 2999. The full text of the Handbook table was not openly accessible to us.
+
+We also searched arXiv, Zenodo and GitHub by order and by method, and read Kumar's and Kolpakov's repositories and Zaitsev's online table, for these orders only: 20344, 21496 and 23512, and 15 candidates from Miyamoto widths, 47896, 58456, 72344, 82648, 89912, 94616, 99928, 101912, 105464, 109528, 111256, 117784, 119128, 126872 and 127256 (47896 was later removed by the screen of Section~\ref{sec:more}). Nothing indexed at the time of writing constructs any of them. Kolpakov's repository~\cite{Ko} lists 20344, 21496 and 23512 as targets, without witnesses. The other orders were compared with the tables and the routes of Section~\ref{sec:more} only. This field changes daily, search indices are incomplete and large numbers are poorly indexed, so these statements describe what we found, not a certainty. The release records each query.
+
+\section*{Role of AI}
+
+AI assisted the derivations, the computer verification, the literature search and the exposition under the author's direction. Process-separated AI reviews checked the proofs and certificates; they are not independent expert peer review, and no independent human expert has examined the proofs. The release repository records the sources, the reviews and their dispositions.
+
+\appendix
+
+\section{The length-7 pairing}\label{app:seven}
+
+Number the 28 rows and columns of the length-7 design consecutively across its four blocks, from 0. With $x_1=x_2$, every cell is Hadamard for the row pairs
+$(0,10)$, $(1,9)$, $(2,8)$, $(3,7)$, $(4,13)$, $(5,12)$, $(6,11)$, $(14,22)$, $(15,21)$, $(16,27)$, $(17,26)$, $(18,25)$, $(24,19)$, $(20,23)$
+and the column pairs
+$(0,11)$, $(1,10)$, $(2,9)$, $(3,8)$, $(4,7)$, $(5,13)$, $(6,12)$, $(14,23)$, $(15,22)$, $(16,21)$, $(17,27)$, $(18,26)$, $(19,25)$, $(20,24)$.
+
+\section{Packed format}\label{app:format}
+
+A packed matrix of order $8m$ has $8m$ rows of $m$ bytes each. Bits are read from the most significant to the least significant, and a set bit means $-1$. This is the format of the order-4792 release. SHA-256 hashes of the three matrices are recorded in the release's verification record. The row-pair verifier does not depend on the bit order; the hashes fix it.
+
+\section{Orders below \texorpdfstring{$10^5$}{10\^{}5}}\label{app:list}
+
+The three orders of Theorem~\ref{thm:three}: 20344, 21496 and 23512. The 36 further orders below $10^5$ counted in Section~\ref{sec:more}:
+26168, 26392, 26968, 28568, 29048, 32152, 34616, 39992, 41368, 42808, 43256, 44728, 50872, 53432, 55288, 58456, 66328, 70232, 75128, 76088, 76376, 80728, 80792, 82168, 82648, 83416, 86168, 90392, 91192, 91288, 91736, 91768, 94616, 94648, 96568 and 99832.
+The orders below $10^5$ that follow from the released order-12 pairing alone: 28376, 34904, 38264, 47384, 50744, 57080, 63416 and 89912.
+
+\begin{thebibliography}{99}
+\bibitem{CHK02} R. Craigen, W. Holzmann and H. Kharaghani, Complex Golay sequences: structure and applications, \emph{Discrete Math.} \textbf{252} (2002), 73--89, \href{https://doi.org/10.1016/S0012-365X(01)00162-5}{doi:10.1016/S0012-365X(01)00162-5}.
+\bibitem{CP} M. Cati and D. V. Pasechnik, A database of constructions of Hadamard matrices, \href{https://arxiv.org/abs/2411.18897v2}{arXiv:2411.18897v2} (2025).
+\bibitem{CW72} Joan Cooper and Jennifer Wallis, A construction for Hadamard arrays, \emph{Bull. Austral. Math. Soc.} \textbf{7} (1972), 269--277, \href{https://doi.org/10.1017/S0004972700045019}{doi:10.1017/S0004972700045019}.
+\bibitem{Dj09} D. \v{Z}. Djokovi\'c, Hadamard matrices of small order and Yang conjecture, \emph{J. Combin. Des.} \textbf{18} (2010), 254--259, \href{https://arxiv.org/abs/0912.5091}{arXiv:0912.5091}.
+\bibitem{Dj10} D. \v{Z}. Djokovi\'c, Small orders of Hadamard matrices and base sequences, \emph{Int. Math. Forum} \textbf{6} (2011), 3061--3067, \href{https://arxiv.org/abs/1008.2043}{arXiv:1008.2043}.
+\bibitem{EKLO} R. Egan, I. S. Kotsireas, S. London and P. \'O~Cath\'ain, Recent progress in the construction of Hadamard matrices, \href{https://arxiv.org/abs/2610.27175v2}{arXiv:2610.27175v2} (2026).
+\bibitem{GS70} J. M. Goethals and J. J. Seidel, A skew Hadamard matrix of order 36, \emph{J. Austral. Math. Soc.} \textbf{11} (1970), 343--344, \href{https://doi.org/10.1017/S144678870000673X}{doi:10.1017/S144678870000673X}.
+\bibitem{Kl4792} J. Kline, A Hadamard matrix of order 4792, version 0.1.0 (2026), \href{https://doi.org/10.5281/zenodo.24597897}{doi:10.5281/zenodo.24597897}.
+\bibitem{Kl15896} J. Kline, An infinite family of paired Hadamard matrices from Williamson-type matrices, version 0.1.0 (2026), \href{https://doi.org/10.5281/zenodo.24615122}{doi:10.5281/zenodo.24615122}.
+\bibitem{Ko} A. Kolpakov, \href{https://github.com/sashakolpakov/butson_towers}{butson\_towers}, GitHub repository, commit \texttt{0461590} (accessed November 30, 2026).
+\bibitem{Ku} K. Kumar, \href{https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/FRONTIER.md\#L58-L62}{Unresolved orders}, Hadamard repository, commit \texttt{d885022} (accessed November 30, 2026).
+\bibitem{KuN} K. Kumar, \href{https://github.com/vatskishan03/Hadamard/blob/d885022144ba6bf4efa8315e14871a3736947527/NOTES.md}{Notes}, Hadamard repository, commit \texttt{d885022}, Sections 7 and 26 (accessed November 30, 2026).
+\bibitem{Mi91} M. Miyamoto, A construction of Hadamard matrices, \emph{J. Combin. Theory Ser. A} \textbf{57} (1991), 86--108, \href{https://doi.org/10.1016/0097-3165(91)90008-5}{doi:10.1016/0097-3165(91)90008-5}.
+\bibitem{Pa33} R. E. A. C. Paley, On orthogonal matrices, \emph{J. Math. Phys.} \textbf{12} (1933), 311--320, \href{https://doi.org/10.1002/sapm1933121311}{doi:10.1002/sapm1933121311}.
+\bibitem{SY92} J. Seberry and M. Yamada, Hadamard matrices, sequences, and block designs, in \emph{Contemporary Design Theory: A Collection of Surveys}, J. H. Dinitz and D. R. Stinson (eds.), Wiley, 1992, 431--560.
+\bibitem{Tu72} R. J. Turyn, An infinite class of Williamson matrices, \emph{J. Combin. Theory Ser. A} \textbf{12} (1972), 319--321, \href{https://doi.org/10.1016/0097-3165(72)90095-7}{doi:10.1016/0097-3165(72)90095-7}.
+\bibitem{Tu74} R. J. Turyn, Hadamard matrices, Baumert--Hall units, four-symbol sequences, pulse compression, and surface wave encodings, \emph{J. Combin. Theory Ser. A} \textbf{16} (1974), 313--333, \href{https://doi.org/10.1016/0097-3165(74)90056-9}{doi:10.1016/0097-3165(74)90056-9}.
+\bibitem{U64} Orders up to 10000 for which no construction of a Hadamard matrix is known, \url{https://www.math74.com/Hadamard/unknown.html}, accompanying version 64 (November 2026) of \url{https://www.math74.com/Hadamard}.
+\bibitem{Ve26} H. Verma, A symmetric conference matrix of order 86, \href{https://arxiv.org/abs/2610.08893}{arXiv:2610.08893} (2026).
+\bibitem{Zai} V. Zaitsev, \href{https://www.cs.uleth.ca/~zaitsevv/quaternary.html}{Quaternary Hadamard matrices}, online table (accessed November 30, 2026).
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,60 @@
+date	source	query	hits	relevant
+2026-11-30	gh search code --limit 30	Hadamard 20344	[]	no
+2026-11-30	gh search repos --limit 30	Hadamard 20344	[]	no
+2026-11-30	gh search code --limit 30	Hadamard 21496	[]	no
+2026-11-30	gh search repos --limit 30	Hadamard 21496	[]	no
+2026-11-30	gh search code --limit 30	Hadamard 2235608	[]	no
+2026-11-30	gh search repos --limit 30	Hadamard 2235608	[]	no
+2026-11-30	gh search code --limit 30	Hadamard 185193004	[]	no
+2026-11-30	gh search repos --limit 30	Hadamard 185193004	[]	no
+2026-11-30	gh search code --limit 30	Hadamard 279451	[]	no
+2026-11-30	gh search repos --limit 30	Hadamard 279451	[]	no
+2026-11-30	gh search code --limit 30	Hadamard 4895680396	[]	no
+2026-11-30	gh search repos --limit 30	Hadamard 4895680396	[]	no
+2026-11-30	gh search code --limit 30	Hadamard 13057926412	HTTP 403 rate limit; query retried later	no
+2026-11-30	gh search repos --limit 30	Hadamard 13057926412	[]	no
+2026-11-30	gh search code --limit 20	"2543" Hadamard	HTTP 403 rate limit; query retried later	?
+2026-11-30	gh search code --limit 20	"2687" Hadamard	HTTP 403 rate limit; query retried later	?
+2026-11-30	gh search code --limit 20	Hadamard "8 x 2543"	HTTP 403 rate limit; query retried later	?
+2026-11-30	gh search code --limit 20	Hadamard "8 * 2543"	HTTP 403 rate limit; query retried later	?
+2026-11-30	gh search repos sorted updated	quaternary hadamard conference matrix	[]	?
+2026-11-30	gh search repos sorted updated	hadamard matrix order construction	[]	?
+2026-11-30	gh search repos sorted updated	butson hadamard	[{"fullName":"omar7550/butson-bh-19-15-nonexistence","updatedAt":"2026-11-30T16:10:30Z"},{"fullName":"yooeonwoo/butson-hadamard-lean","updatedAt":"2026-11-30T04:54:33Z"},{"fullName":"zblore/butson-hadamard-lean","updatedAt":"2026-11-23T19:33:55Z"},{"fullName":"acprk/butson-hadamard-prime-once","updatedAt":"2026-10-10T06:21:58Z"},{"fullName":"chengyiinong/BH-C_5-C_5-12-Classification","updatedAt":"2026-09-01T17:15:48Z"}]	?
+2026-11-30	gh search code (retry after 403 rate limit)	"2543" Hadamard / "2687" Hadamard / Hadamard "8 x 2543"	[] each	no
+2026-11-30	gh search repos	astra hadamard; kirkby hadamard; oneill hadamard (sorted updated)	[] each	no (O'Neill-Kirkby-Astra work not located)
+2026-11-30	git ls-remote vatskishan03/Hadamard HEAD	HEAD	d885022144ba6bf4efa8315e14871a3736947527 (unchanged since Nov 27)	yes
+2026-11-30	Kumar clone --depth 50 git grep digit-delimited	20344|21496|2235608|279451|185193004|4895680396|13057926412|175395842860	0 files for every number	no
+2026-11-30	Kumar clone git grep -*.md	2543|2687	FRONTIER.md:59 (m=4 list), :242 row "10172 | 2543", :253 row "10748 | 2687"; hadamard/10180/README.md:41; search/NOTES.md:7175-7177,7248,7338	yes (listed OPEN, m=4)
+2026-11-30	Kumar clone git grep	Turyn power / perfect power / 2n^r / Yamada 4(q+2)	Turyn (h-1)^u+1 from SKEW matrices (skew/*/README, NOVELTY.md:629); Yamada 4(q+2) via search/yamada_blocks.py, NOTES.md §13/§24; no quaternary-conference power construction	yes (related, different)
+2026-11-30	git ls-remote sashakolpakov/butson_towers HEAD; shallow clone	HEAD	04615906b6ae1f68a52f87201b031b641a0dfcb1 (2026-11-27)	yes
+2026-11-30	butson_towers git grep (excl. MIGRATION.json)	2543|2687|20344|21496|2235608|279451|185193004	20344, 21496, 2543, 2687 in certificates/scalar-lift/{high-dyadic-targets,forward-novelty-frontier-2026-11-22,restricted-tripling-frontier}.json as TARGETS (not constructed); others 0	yes (listed open)
+2026-11-30	web fetch math74.com/Hadamard/unknown.html	unknown list	79 entries; smallest 2396,2676,2876,2956,3004; 4792, 9260 absent; scope <=10000	yes (scope excludes targets)
+2026-11-30	web fetch math74.com/Hadamard/	main page	"Version 64, November 2026"; 2423 known, 79 unknown of 2502; no mention of targets	yes
+2026-11-30	web fetch arxiv.org/abs/2411.18897	Cati-Pasechnik	latest v2, 30 Aug 2025	yes
+2026-11-30	pdftotext of 2411.18897v2 Table 4	2543, 2687	"2543(6)" and "2687(9)" (line 798-799); no 20344/21496	yes (open/high)
+2026-11-30	web fetch arxiv.org/abs/2610.27175 + PDF text	EKLO	v2 (3 Nov 2026) latest; pdftotext grep: no 2543/2687/20344/21496/2235608; only Turyn Williamson (q+1)/2 and Turyn-type seq	yes
+2026-11-30	arXiv API	(ti:hadamard OR abs:"Hadamard matrices/matrix") submitted 2026-11-20..11-30	6 entries (to 11-27): only 2611.31067 k-ary Legendre pairs (Kotsireas-Liu-Winterhof) relevant; no target orders	no
+2026-11-30	arXiv API	abs:conference matrices|Williamson|quaternary|Golay|Butson|Legendre pairs, 11-15..11-30	18 entries; relevant: 2611.31067, 2611.24322 (Bruzda et al., Butson), 2611.20136 (order-13 Butson); none target	no
+2026-11-30	arXiv API	(au:Kirkby OR au:O'Neill) AND abs:Hadamard	0 results	no
+2026-11-30	Zenodo REST	q=hadamard sort=mostrecent size=25 (first 100k chars)	6 visible; 2026-11-30 Kawakami "Sign matrices attaining Ehlich's bound" 10.5281/zenodo.24686788 (orders 28q^2+3); Banica et al. Butson/cocyclic; none target	no
+2026-11-30	Zenodo REST	hadamard AND (20344 OR 21496 OR 2235608 OR 2543 OR 2687)	0 hits	no
+2026-11-30	Zenodo REST	hadamard AND (Kirkby OR O'Neill OR Astra)	8 hits; Astra/Banica 2026-11-23 "Quantum partial permutations in action", 2026-11-14 "Karlsson matrices and the kagome lattice"; no Nov 25 O'Neill-Kirkby-Astra item	no
+2026-11-30	web fetch cs.uleth.ca/~zaitsevv/quaternary.html	Zaitsev	"Last updated: 30 November 2026"; lists to order 1966, unknown even orders to 1990; no power construction; 470, 806, 1142 "found via unpublished approaches"	yes (inputs for power family)
+2026-11-30	web search	O'Neill Kirkby Astra Hadamard matrix November 2026; "Hadamard matrices" "Astra" O'Neill Kirkby	nothing relevant	no
+2026-11-30	web search	Hadamard matrix order 20344 OR 21496 OR 2235608	no source mentions the orders	no
+2026-11-30	web search	Hadamard matrix order 185193004 OR 4895680396 quaternary conference matrix power	no source mentions the orders	no
+2026-11-30	web search extended	quaternary conference matrix power construction Turyn 2n^r-1 Yamada 4(q+2)	found only Glazyrin arXiv:2608.16116 (ETF power construction generalizing Turyn's conference-matrix power), Yamada 4(q+2) surveys; no quaternary Turyn-power + Yamada template statement	partly
+2026-11-30	web fetch arxiv.org/abs/2608.16116	Glazyrin	power construction of ETFs generalizing Turyn for conference matrices; no 2n^r-1 form in abstract; not Hadamard orders	partly
+2026-11-30	git ls-remote vatskishan03/Hadamard HEAD (addendum 23512)	HEAD	d885022144ba6bf4efa8315e14871a3736947527 (unchanged, committed 2026-11-06)	yes
+2026-11-30	Kumar clone git grep digit-delimited (text files)	23512|47896|58456|72344|82648|89912|94616|99928|101912|105464|109528|111256|117784|119128|126872|127256	0 files for every order	no
+2026-11-30	Kumar clone git grep digit-delimited	odd parts 2939,5987,7307,9043,10331,11239,11827,12491,12739,13183,13691,13907,14723,14891,15859,15907	2939: FRONTIER.md:60 (m=4 list), :151 (Belevitch 2n-1=9p, n=2939), :270 row "11756 | 2939 | all empty"; NOTES.md:6782,7249. 11827: hadamard/35484 (Paley 11828, different order). Others: only STAT-line digit noise in search/negaskew/tri/data/*.out	yes (2939 listed OPEN m=4)
+2026-11-30	git ls-remote sashakolpakov/butson_towers HEAD	HEAD	04615906b6ae1f68a52f87201b031b641a0dfcb1 (unchanged)	yes
+2026-11-30	butson_towers git grep digit-delimited (excl MIGRATION.json)	23512 + 15 other orders + odd parts	23512 (2939) in high-dyadic-targets.json:199,372,606,844 (covered_by_published_quadruple_constructions false, direct_S2_witness null, novelty_claimed false), forward-novelty-frontier-2026-11-22.json:200,367,389, restricted-tripling-frontier.json:25 = TARGET only; 105464 hit is a sha256 digit run; other orders 0	yes (listed open)
+2026-11-30	curl arxiv.org/pdf + pdftotext (new folder)	2411.18897 Table 4	line 802 "2939(6)"; abs page: v2 last revised 30 Aug 2025; no odd part >= 5987 in text	yes (open/high)
+2026-11-30	curl arxiv.org/pdf + pdftotext	2610.27175 EKLO	v2 last revised 3 Nov 2026; grep 23512/2939 + other odd parts: 0	no
+2026-11-30	gh search code/repos	Hadamard 23512; Hadamard 2939; Hadamard "8 * 2939"; Williamson 113 Hadamard; Miyamoto Hadamard 13	[] each (10 calls)	no
+2026-11-30	gh search repos	hadamard matrix	new repo bbeartheancient/hoa64 (HEAD d825201, 2026-08-15, "807 verified orders"); shallow clone grep for 23512,2939,47896,5987,58456,7307,72344,9043: 0	no
+2026-11-30	arXiv API https	all:23512 AND all:Hadamard; abs:Hadamard AND abs:Miyamoto; abs:Williamson AND abs:Cooper AND abs:Wallis; abs:Hadamard AND abs:Williamson AND abs:113	0 entries each	no
+2026-11-30	arXiv API https	abs:Williamson AND abs:Hadamard; abs:"Williamson-type matrices" (sorted by date)	2605.08661v2 Kharaghani near-Williamson, existence for all odd orders <=63 (not 113); 2601.22337 quaternionic perfect sequences; older items; none cover 113	partly
+2026-11-30	Zenodo REST	23512; Hadamard Miyamoto; Williamson-type Hadamard 113 (mostrecent)	only unrelated records (Sign matrices/Ehlich 2026-11-30 again, taxonomy, etc.)	no
+2026-11-30	web search standard	Hadamard matrix of order 23512; Williamson-type matrices order 113 Hadamard Miyamoto Cooper-Wallis length 13	no source mentions 23512; no source on Williamson-type 113 (only Seberry-Yamada Miyamoto reformulation 2n+1, 2605.08661 n<=63)	no
