@@ -2,22 +2,22 @@
 
 Jeffery Kline
 
-**Status: version 0.1.0 admitted December 1, 2026 (UTC).** [Tag v0.1.0](https://github.com/jeff-kline/hadamard-orders-20344-21496-23512/tree/v0.1.0) · [Version DOI](https://doi.org/10.5281/zenodo.24704891) · [All versions](https://doi.org/10.5281/zenodo.24704890) · [Release record](ADMISSION.md)
+**Status: version 0.2.0 in preparation (not released); it corrects the list of further orders and completes it. Version 0.1.0 admitted December 1, 2026 (UTC).** [Tag v0.1.0](https://github.com/jeff-kline/hadamard-orders-20344-21496-23512/tree/v0.1.0) · [Version DOI](https://doi.org/10.5281/zenodo.24704891) · [All versions](https://doi.org/10.5281/zenodo.24704890) · [Release record](ADMISSION.md)
 
 Admission records the checks completed under Kline's research standard. Independent expert peer review remains outstanding. [Paper](paper/main.pdf) · [TeX source](paper/main.tex)
 
-A Hadamard matrix of order $8m$ can be built from a conference matrix of order $m+1$ and a Hadamard matrix of order $2(m-1)$ whose rows and columns pair into two-by-two Hadamard blocks. We supply such paired matrices from Cooper–Wallis designs. For every binary Golay number $h$, the design of length $t=4h+1$ built from an interleaved Golay pair (we call these designs Golay-tiled) has one pairing of rows and columns that makes every two-by-two cell Hadamard once two of its four variables are set equal. Substituting a Williamson-type quadruple of odd order $w$ with two equal members gives a paired Hadamard matrix of order $4tw$. The quadruples of Turyn, Miyamoto and Seberry–Yamada can be taken with two equal members. We construct Hadamard matrices of orders $20344=8\cdot2543$ and $21496=8\cdot2687$ from the Golay-tiled designs, and of order $23512=8\cdot2939$ from Miyamoto's quadruple of order 113 in the length-13 design of the order-4792 paper, and we verify every pair of rows. Kumar's 2026 frontier table lists all three among the 28 odd parts below 3000 for which no Hadamard matrix of order $8n$ was known. The same designs give 337 further orders between 26168 and 799768 that none of the published tables we checked covers and no classical construction we tested reaches. Below 10000 they give 174 orders, all previously known.
+A Hadamard matrix of order $8m$ can be built from a conference matrix of order $m+1$ and a Hadamard matrix of order $2(m-1)$ whose rows and columns pair into two-by-two Hadamard blocks. We supply such paired matrices from Cooper–Wallis designs. For every binary Golay number $h$, the design of length $t=4h+1$ built from an interleaved Golay pair (we call these designs Golay-tiled) has one pairing of rows and columns that makes every two-by-two cell Hadamard once two of its four variables are set equal. Substituting a Williamson-type quadruple of odd order $w$ with two equal members gives a paired Hadamard matrix of order $4tw$. The quadruples of Turyn, Miyamoto and Seberry–Yamada can be taken with two equal members. We construct Hadamard matrices of orders $20344=8\cdot2543$ and $21496=8\cdot2687$ from the Golay-tiled designs, and of order $23512=8\cdot2939$ from Miyamoto's quadruple of order 113 in the length-13 design of the order-4792 paper, and we verify every pair of rows. Kumar's 2026 frontier table lists all three among the 28 odd parts below 3000 for which no Hadamard matrix of order $8n$ was known. The same designs give 345 further orders between 26392 and 799768 for which we found no earlier construction. No published table covers orders this large, so that statement rests on a good-faith search of the routes and sources we list, and priority at these orders is early-stage. Below 10000 they give 174 orders, all previously known.
 
 ## What is new
 
 The order-4792 paper turned a conference matrix and a paired Hadamard matrix into a larger Hadamard matrix, and gave a pairing of the length-13 Cooper–Wallis design. The order-15896 paper gave a pairing of the length-3 design that works for every Williamson-type quadruple. [Order-4792 paper](https://doi.org/10.5281/zenodo.24597897) · [Order-15896 paper](https://doi.org/10.5281/zenodo.24615122)
 
 - **Principal result.** Hadamard matrices of orders 20344, 21496 and 23512, each rebuilt from the release code, pinned by its SHA-256 hash, and checked on every pair of rows. Kumar's pinned frontier table lists the odd parts 2543, 2687 and 2939 among those $n$ for which no Hadamard matrix of order $8n$ was known (least known exponent 4 in orders $2^k n$); these matrices lower the exponent to 3. These are three of the 28 odd parts $n\le2999$ that Kumar's table leaves open at order $8n$; Kolpakov's repository lists all three orders as open targets.
-- **Golay-tiled designs.** For every binary Golay number $h$, one fixed pairing tiles the Cooper–Wallis design of length $4h+1$ after the identification $x_2=x_3$. With a Williamson-type quadruple of odd order $w$ having two equal members, it gives a paired Hadamard matrix of order $4(4h+1)w$; with a conference matrix of order $2(4h+1)w+2$, a Hadamard matrix of order $8(2(4h+1)w+1)$.
+- **Golay-tiled designs.** For every binary Golay number $h$, one fixed pairing tiles the Cooper–Wallis design of length $4h+1$ after the identification $x_2=x_3$. Kolpakov had paired the length-5 design ($h=1$) earlier (Hexagon 2611.01070, version 3, 28 November 2026). With a Williamson-type quadruple of odd order $w$ having two equal members, it gives a paired Hadamard matrix of order $4(4h+1)w$; with a conference matrix of order $2(4h+1)w+2$, a Hadamard matrix of order $8(2(4h+1)w+1)$.
 - **New inputs for the paired designs.** Miyamoto's Williamson-type matrices of prime-power order $q\equiv1\pmod4$, when $(q-1)/2$ is the order of a symmetric Hadamard matrix, and Seberry and Yamada's of orders $q+2$ and $2q+1$ can be taken with two equal members, so the Golay-tiled and length-13 designs accept them. Kumar had already observed the equal members in all three families; using them in paired designs is new here.
-- **337 further orders** from these designs, with the Williamson-type quadruple taken from Turyn's, Miyamoto's or Seberry and Yamada's family. None of the published tables we checked covers them, and no classical construction we tested reaches them, including Craigen–Holzmann–Kharaghani's complex Golay rule and Miyamoto's quaternary theorem. They are listed with their inputs; we did not search for each one individually. A further 27 orders follow from the released order-12 pairing of the order-15896 paper and are listed separately. 62 more are also reachable through Miyamoto's theorem, 61 with Zaitsev's quaternary matrices of order $18k$ and one with Kumar's conference matrix of order 118.
+- **345 further orders** from these designs, with the Williamson-type quadruple taken from Turyn's, Miyamoto's or Seberry and Yamada's family. For each we found no earlier construction in the sources listed below, and none of the earlier routes we tested reaches it. We claim no more than that. A further 104 orders follow from the released order-12 pairing of the order-15896 paper and are listed separately. 62 more are also reachable through Miyamoto's theorem, 61 with Zaitsev's quaternary matrices of order $18k$ and one with Kumar's conference matrix of order 118.
 
-Not new: Cooper and Wallis's designs and the length-1 (Williamson) case, the Williamson-type families of Turyn, Miyamoto and Seberry–Yamada and Kumar's observation that the latter two have two equal members, Golay pairs, Paley's conference matrices, and the transfer theorem and the length-3 and length-13 pairings of our earlier papers. The paper also gives a pairing of a length-7 design; we did not search separately for earlier statements of it. Priority is bounded to the dated search. [Prior-art record](audit/PRIOR-ART.md)
+Not new: Cooper and Wallis's designs and the length-1 (Williamson) case, the Williamson-type families of Turyn, Miyamoto and Seberry–Yamada and Kumar's observation that the latter two have two equal members, Golay pairs, Paley's conference matrices, the transfer theorem and the length-3 and length-13 pairings of our earlier papers, and Kolpakov's pairing of the length-5 design. The paper also gives a pairing of a length-7 design; we did not search separately for earlier statements of it. Priority is bounded to the dated search. [Prior-art record](audit/PRIOR-ART.md)
 
 ## Earlier work
 
@@ -37,16 +37,16 @@ Each order is $8m$ with $m$ a prime congruent to 3 modulo 4, so Paley's construc
 
 ## Further orders
 
-The Golay-tiled, length-7 and length-13 designs, with a Paley conference matrix, give 337 further orders between 26168 and 799768. The candidates were all orders $8m$ below 800000 with $m$ prime and above 2999 that these designs give, together with the outputs of the released order-12 pairing. We removed every candidate reached by a classical route: Paley's constructions, doubling of a known Hadamard matrix of half the order (including Cooper and Wallis's construction with known T-matrix lengths), the Agaian product, Craigen, Holzmann and Kharaghani's complex Golay rule, and Miyamoto's Theorem 7 with a classical quaternary input. Together these routes reach none of the 28 odd parts that Kumar's table leaves open at order $8n$. All 337 orders have odd part above 2999, beyond the published tables of least known powers of two. [All candidates with inputs and status](audit/orders.tsv)
+The Golay-tiled, length-7 and length-13 designs, with a Paley conference matrix, give 345 further orders between 26392 and 799768. The candidates are the orders $8m$ below 800000 with $m$ prime and above 2999 that these designs give with Turyn's, Miyamoto's and Seberry and Yamada's widths, together with the outputs of the released order-12 pairing. We removed every candidate that an earlier route reaches. [Routes tested and sources searched](audit/COVERAGE.md) · [All candidates with inputs and status](audit/orders.tsv)
 
 | Width source | Orders from $10^4$ to $10^5$ | Orders from $10^5$ to 800000 |
 |---|---:|---:|
-| Turyn | 33 | 245 |
-| Miyamoto | 3 | 47 |
-| Seberry–Yamada | 0 | 9 |
+| Turyn | 21 | 250 |
+| Miyamoto | 3 | 59 |
+| Seberry–Yamada | 1 | 11 |
 
-The smallest are 26168, 26392, 26968, 28568, 29048, 32152, 34616, 39992, 41368 and 42808. Three groups are listed but not counted:
-- 27 orders that follow from the released order-12 pairing alone, among them 57080, whose skew conference matrix of order 7136 comes from Wallis's products rather than Paley's.
+The smallest are 26392, 28568, 29048, 32152, 34616, 39992, 43256, 50872, 53432 and 58456. Three groups are listed but not counted:
+- 104 orders that follow from the released order-12 pairing alone, among them 57080, whose skew conference matrix of order 7136 comes from Wallis's products rather than Paley's.
 - 62 orders also reachable through Miyamoto's theorem: 61 with Zaitsev's quaternary matrices of order $18k$, one with Kumar's conference matrix of order 118.
 - 571832, which needs Verma's conference matrix of order 86 ([arXiv:2610.08893](https://arxiv.org/abs/2610.08893)), which we did not check.
 
@@ -60,7 +60,22 @@ They give only orders 8·odd, and the only open order of that form below 10000 o
 
 ## Search for earlier constructions
 
-On November 27 and 30, 2026 we compared the orders with the published tables of known orders (Egan et al., Math74, Cati and Pasechnik, Kumar, and Djoković's supplements to Handbook Table 1.53); none of them records a construction of the three built orders or of the 337 counted orders. The full text of the Handbook table was not openly accessible. We also searched arXiv, Zenodo and GitHub, and read Kumar's and Kolpakov's repositories and Zaitsev's online table, for the three built orders and 15 candidates from Miyamoto widths (47896, 58456, 72344, 82648, 89912, 94616, 99928, 101912, 105464, 109528, 111256, 117784, 119128, 126872 and 127256; 47896 was later removed by the classical screen). Nothing indexed at the time of writing constructs any of them. Kolpakov's repository lists 20344, 21496 and 23512 as targets, without witnesses. The other orders were compared with the tables and the classical routes only. This field changes daily and search indices are incomplete, so these statements describe what we found, not a certainty. [Prior-art record](audit/PRIOR-ART.md)
+**What we claim, and why no more.** For the 345 listed orders we claim only that we found no earlier construction in the sources and routes listed in [audit/COVERAGE.md](audit/COVERAGE.md). The published tables of least known orders stop well below these sizes: Cati and Pasechnik at odd part 2999, the 2026 census at order 10000. No list covers odd parts from 3000 to 99999 completely, so priority here is early-stage. Since version 0.1.0 we have found four earlier records that the first search missed:
+- Kolpakov's preprint of 28 November;
+- a 2026 route through Kumar's quaternary theorem;
+- a 2020 thesis that we found only through a citation;
+- gaps in our own enumeration.
+
+We expect more and welcome reports. The rescreen of 9 December 2026:
+- tested every listed order against the routes in [audit/COVERAGE.md](audit/COVERAGE.md), including Kumar's quaternary theorem and the 2026 inputs of Kolpakov and Russo–Vincent;
+- compared the orders with Kumar's, Kolpakov's and Russo and Vincent's repositories, the 2026 census, Cati–Pasechnik and Pender's thesis;
+- searched arXiv, Zenodo and Hexagon by title and abstract, and Zenodo by order number.
+
+It did not cover aiXiv, GitHub code search, the full text of new preprints, theses beyond Pender's, or a general web search.
+
+The version 0.1.0 search, on November 27 and 30, 2026, is described next.
+
+On November 27 and 30, 2026 we compared the orders with the published tables of known orders (Egan et al., Math74, Cati and Pasechnik, Kumar, and Djoković's supplements to Handbook Table 1.53); none of them records a construction of the three built orders or of the 337 orders then counted. (Pender's 2020 thesis, which lists 41368, was not among them.) The full text of the Handbook table was not openly accessible. We also searched arXiv, Zenodo and GitHub, and read Kumar's and Kolpakov's repositories and Zaitsev's online table, for the three built orders and 15 candidates from Miyamoto widths (47896, 58456, 72344, 82648, 89912, 94616, 99928, 101912, 105464, 109528, 111256, 117784, 119128, 126872 and 127256; 47896 was later removed by the classical screen). Nothing indexed at the time of writing constructs any of them. Kolpakov's repository lists 20344, 21496 and 23512 as targets, without witnesses. We read its main branch at commit 0461590. His paired-design construction was in a tagged commit and in his Hexagon preprint of 28 November, which we did not read. The other orders were compared with the tables and the classical routes only. This field changes daily and search indices are incomplete, so these statements describe what we found, not a certainty. [Prior-art record](audit/PRIOR-ART.md)
 
 ## Rebuild and verify
 
@@ -69,5 +84,15 @@ The release ships no matrix files; every matrix is rebuilt from the source. Run 
 ## Role of AI
 
 AI assisted the derivations, the computer verification, the literature search and the exposition under the author's direction. Process-separated AI reviews checked the proofs and certificates; they are not independent expert peer review, and no independent human expert has examined the proofs. The release repository records the sources, the reviews and their dispositions. [Attribution and review ledger](audit/LEDGER.md)
+
+## Correction (December 9, 2026)
+
+Version 0.1.0 stated that the designs give "337 further orders between 26168 and 799768 that none of the published tables we checked covers and no classical construction we tested reaches". It also stated that the candidates were all orders $8m$ below 800000 with $m$ prime and above 2999 that these designs give. Earlier work reaches 19 of those orders, and the enumeration was incomplete. We are correcting the record.
+- **Kolpakov.** Kolpakov paired the length-5 design with two equal members and applied Theorem 1 of the order-4792 paper. His preprint lists 26168, 26968, 42808, 44728, 55288, 66328, 75128, 80728, 82168, 86168, 91288 and 91768 as new. [Hexagon 2611.01070, version 3, 28 November 2026](https://hexagonmath.org/2611.01070)
+- **Kumar and Miyamoto.** Kumar's Theorem 3 of 22 October 2026, applied to a skew Hadamard matrix, gives the quaternary input that Miyamoto's Theorem 7 needs at 102392, 193784, 234488, 303608, 320504 and 591608.
+- **Pender.** Pender's 2020 thesis lists order 41368 (5171(3), p. 79).
+- **Enumeration.** The enumeration never combined the length-13 design with Turyn's widths, or the length-7 design with Miyamoto's or Seberry and Yamada's widths. It stopped the order-12 pairing with Turyn's widths at $m<10000$, and it missed one Golay-tiled order. Version 0.2.0 adds 27 counted orders and 77 orders that follow from the order-12 pairing.
+
+These orders are credited in the [order table](audit/orders.tsv), and the counted list now has 345 orders. The three built matrices, the pairing theorems and their certificates are unchanged. [Details](CORRECTIONS.md)
 
 [Citation](CITATION.cff) · [Corrections](CORRECTIONS.md) · [License](LICENSE)
