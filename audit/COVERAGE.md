@@ -24,6 +24,8 @@ Published tables of least known orders do not reach these sizes:
 - The 2026 census covers orders up to 10000.
 - No list covers odd parts from 3000 to 99999 completely.
 
+The constructive families and lifting methods are not tabulated at these sizes either. These include Paley's constructions, doubling and other recursions, products, and the Miyamoto, Seberry–Yamada and Yamada–Kiyasu families. We checked each listed order against the routes below, which are the ones we could encode. The literature has many more families and recursive constructions, and nobody has run them all to these sizes.
+
 So priority at these orders is early-stage. It rests on the routes we tested and the places we looked, and both are incomplete.
 
 The record since version 0.1.0 shows this. Four kinds of earlier work turned up after release:

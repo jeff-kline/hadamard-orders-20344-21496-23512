@@ -19,7 +19,7 @@
   - The order-12 pairing with Turyn's widths stopped at m < 10000.
   - One Golay-tiled order was missed: h = 2080, width 3.
   
-  Version 0.2.0 adds 104 orders. 27 come from the paper's designs and are counted. 77 follow from the released order-12 pairing and are listed but not counted, as before.
+  Version 0.2.0 adds 104 orders. 27 come from the paper's designs and are counted: 60824, 85496, 109432, 122872, 141656, 144376, 239576, 292216, 297592, 308344, 324472, 364792, 398744, 399416, 423704, 485752, 552952, 593272, 604024, 609656, 642104, 678296, 683288, 710744, 712664, 729464 and 784376. 77 follow from the released order-12 pairing and are listed but not counted, as before.
 
 Affected:
 - The 19 rows above remain in `audit/orders.tsv` with their v0.1.0 status replaced by the earlier work.
