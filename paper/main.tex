@@ -14,6 +14,8 @@
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 \newcommand{\tr}{^{\mathsf T}}
+\newcommand{\Dbar}{\leavevmode\rlap{\kern-0.07em\raise0.62ex\hbox{\vrule height 0.085ex depth 0pt width 0.36em}}D}
+\newcommand{\Djokovic}{\Dbar okovi\'c}
 \emergencystretch=2em
 
 \title{Hadamard matrices of orders 20344, 21496 and 23512\\from paired Cooper--Wallis designs}
@@ -198,7 +200,7 @@ For the 345 counted orders we claim only that we found no earlier construction i
 
 On December 9, 2026 we tested every listed order against the routes of Section~\ref{sec:more}. We compared the orders with Kumar's, Kolpakov's and Russo and Vincent's repositories, Cati and Pasechnik~\cite{CP} and Pender's list~\cite[p.~79]{Pe20}. We also searched arXiv, Zenodo and Hexagon by title and abstract, and Zenodo by order number. We did not search aiXiv, GitHub code, the full text of new preprints, or theses beyond Pender's, and we ran no general web search.
 
-The first version's search, on November 27 and 30, 2026, compared our orders with the published tables of known orders: Egan, Kotsireas, London and \'O~Cath\'ain~\cite{EKLO} (orders up to $10^4$), the Math74 list~\cite{U64}, Cati and Pasechnik~\cite{CP} and Kumar~\cite{Ku} (least known power of two for odd parts up to 2999), and Djokovi\'c's supplements~\cite{Dj09,Dj10} to Table~1.53 of the Handbook of Combinatorial Designs. None of them records a construction of the three built orders or of the 337 orders then counted. The three orders of Theorem~\ref{thm:three} have odd parts 2543, 2687 and 2939, for which the least-power tables give least exponent at least 4; every other order has odd part above 2999. The full text of the Handbook table was not openly accessible to us.
+The first version's search, on November 27 and 30, 2026, compared our orders with the published tables of known orders: Egan, Kotsireas, London and \'O~Cath\'ain~\cite{EKLO} (orders up to $10^4$), the Math74 list~\cite{U64}, Cati and Pasechnik~\cite{CP} and Kumar~\cite{Ku} (least known power of two for odd parts up to 2999), and \Djokovic{}'s supplements~\cite{Dj09,Dj10} to Table~1.53 of the Handbook of Combinatorial Designs. None of them records a construction of the three built orders or of the 337 orders then counted. The three orders of Theorem~\ref{thm:three} have odd parts 2543, 2687 and 2939, for which the least-power tables give least exponent at least 4; every other order has odd part above 2999. The full text of the Handbook table was not openly accessible to us.
 
 We also searched arXiv, Zenodo and GitHub by order and by method, and read Kumar's and Kolpakov's repositories and Zaitsev's online table, for these orders only: 20344, 21496 and 23512, and 15 candidates from Miyamoto widths, 47896, 58456, 72344, 82648, 89912, 94616, 99928, 101912, 105464, 109528, 111256, 117784, 119128, 126872 and 127256 (47896 was later removed by the screen of Section~\ref{sec:more}). Nothing indexed at the time of writing constructs any of them. Kolpakov's repository~\cite{Ko} lists 20344, 21496 and 23512 as targets, without witnesses; we read its main branch, and his paired-design construction was in a tagged commit and in his preprint~\cite{Ko3}, which we did not read then. The other orders were compared with the tables and the routes of Section~\ref{sec:more} only. This field changes daily, search indices are incomplete and large numbers are poorly indexed, so these statements describe what we found, not a certainty. The release records each query.
 
@@ -233,8 +235,8 @@ The orders below $10^5$ that follow from the released order-12 pairing alone: 28
 \bibitem{CHK02} R. Craigen, W. Holzmann and H. Kharaghani, Complex Golay sequences: structure and applications, \emph{Discrete Math.} \textbf{252} (2002), 73--89, \href{https://doi.org/10.1016/S0012-365X(01)00162-5}{doi:10.1016/S0012-365X(01)00162-5}.
 \bibitem{CP} M. Cati and D. V. Pasechnik, A database of constructions of Hadamard matrices, \href{https://arxiv.org/abs/2411.18897v2}{arXiv:2411.18897v2} (2025).
 \bibitem{CW72} Joan Cooper and Jennifer Wallis, A construction for Hadamard arrays, \emph{Bull. Austral. Math. Soc.} \textbf{7} (1972), 269--277, \href{https://doi.org/10.1017/S0004972700045019}{doi:10.1017/S0004972700045019}.
-\bibitem{Dj09} D. \v{Z}. Djokovi\'c, Hadamard matrices of small order and Yang conjecture, \emph{J. Combin. Des.} \textbf{18} (2010), 254--259, \href{https://arxiv.org/abs/0912.5091}{arXiv:0912.5091}.
-\bibitem{Dj10} D. \v{Z}. Djokovi\'c, Small orders of Hadamard matrices and base sequences, \emph{Int. Math. Forum} \textbf{6} (2011), 3061--3067, \href{https://arxiv.org/abs/1008.2043}{arXiv:1008.2043}.
+\bibitem{Dj09} D. \v{Z}. \Djokovic{}, Hadamard matrices of small order and Yang conjecture, \emph{J. Combin. Des.} \textbf{18} (2010), 254--259, \href{https://arxiv.org/abs/0912.5091}{arXiv:0912.5091}.
+\bibitem{Dj10} D. \v{Z}. \Djokovic{}, Small orders of Hadamard matrices and base sequences, \emph{Int. Math. Forum} \textbf{6} (2011), 3061--3067, \href{https://arxiv.org/abs/1008.2043}{arXiv:1008.2043}.
 \bibitem{DJ24} C. Du and Y. Jiang, Golay complementary sequences of arbitrary length and asymptotic existence of Hadamard matrices, \href{https://arxiv.org/abs/2401.15381}{arXiv:2401.15381} (2024).
 \bibitem{EKLO} R. Egan, I. S. Kotsireas, S. London and P. \'O~Cath\'ain, Recent progress in the construction of Hadamard matrices, \href{https://arxiv.org/abs/2610.27175v2}{arXiv:2610.27175v2} (2026).
 \bibitem{GS70} J. M. Goethals and J. J. Seidel, A skew Hadamard matrix of order 36, \emph{J. Austral. Math. Soc.} \textbf{11} (1970), 343--344, \href{https://doi.org/10.1017/S144678870000673X}{doi:10.1017/S144678870000673X}.
