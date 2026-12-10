@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Status: version 0.2.0 in preparation (not released); it corrects the list of further orders and completes it. Version 0.1.0 admitted December 1, 2026 (UTC).** [Tag v0.1.0](https://github.com/jeff-kline/hadamard-orders-20344-21496-23512/tree/v0.1.0) · [Version DOI](https://doi.org/10.5281/zenodo.24704891) · [All versions](https://doi.org/10.5281/zenodo.24704890) · [Release record](ADMISSION.md)
+**Status: version 0.2.0 candidate.** It corrects the list of further orders and completes it. Version 0.1.0 was admitted December 1, 2026 (UTC). [Version 0.1.0 tag](https://github.com/jeff-kline/hadamard-orders-20344-21496-23512/tree/v0.1.0) · [Version 0.1.0 DOI](https://doi.org/10.5281/zenodo.24704891) · [All versions](https://doi.org/10.5281/zenodo.24704890) · [Release record](ADMISSION.md)
 
 Admission records the checks completed under Kline's research standard. Independent expert peer review remains outstanding. [Paper](paper/main.pdf) · [TeX source](paper/main.tex)
 
@@ -60,7 +60,7 @@ They give only orders 8·odd, and the only open order of that form below 10000 o
 
 ## Search for earlier constructions
 
-**What we claim, and why no more.** For the 345 listed orders we claim only that we found no earlier construction in the sources and routes listed in [audit/COVERAGE.md](audit/COVERAGE.md). The published tables of least known orders stop well below these sizes: Cati and Pasechnik at odd part 2999, the 2026 census at order 10000. No list covers odd parts from 3000 to 99999 completely. The known families and lifting methods (Paley, doubling, products, Miyamoto, Seberry–Yamada and the rest listed in the coverage file) are not tabulated at these sizes either; we checked each listed order against the ones we could encode, and the rest remain unchecked. So priority here is early-stage. Since version 0.1.0 we have found four earlier records that the first search missed:
+**What we claim, and why no more.** For the 345 listed orders we claim only that we found no earlier construction in the sources and routes listed in [audit/COVERAGE.md](audit/COVERAGE.md). The published tables of least known orders stop well below these sizes: Cati and Pasechnik at odd part 2999, the 2026 census at order 10000. No list covers odd parts from 3000 to 99999 completely. The known families and lifting methods (Paley, doubling, products, Miyamoto, Seberry–Yamada and the rest listed in the coverage file) are not tabulated at these sizes either; we checked each listed order against the ones we could encode, and the rest remain unchecked. So priority here is early-stage. Since version 0.1.0 we have found four things that the first search missed:
 - Kolpakov's preprint of 28 November;
 - a 2026 route through Kumar's quaternary theorem;
 - a 2020 thesis that we found only through a citation;
@@ -69,13 +69,13 @@ They give only orders 8·odd, and the only open order of that form below 10000 o
 We expect more and welcome reports. The rescreen of 9 December 2026:
 - tested every listed order against the routes in [audit/COVERAGE.md](audit/COVERAGE.md), including Kumar's quaternary theorem and the 2026 inputs of Kolpakov and Russo–Vincent;
 - compared the orders with Kumar's, Kolpakov's and Russo and Vincent's repositories, the 2026 census, Cati–Pasechnik and Pender's thesis;
-- searched arXiv, Zenodo and Hexagon by title and abstract, and Zenodo by order number.
+- searched arXiv, Zenodo and Hexagon by title and abstract, and Zenodo by order number for the added orders.
 
 It did not cover aiXiv, GitHub code search, the full text of new preprints, theses beyond Pender's, or a general web search.
 
 The version 0.1.0 search, on November 27 and 30, 2026, is described next.
 
-On November 27 and 30, 2026 we compared the orders with the published tables of known orders (Egan et al., Math74, Cati and Pasechnik, Kumar, and Đoković's supplements to Handbook Table 1.53); none of them records a construction of the three built orders or of the 337 orders then counted. (Pender's 2020 thesis, which lists 41368, was not among them.) The full text of the Handbook table was not openly accessible. We also searched arXiv, Zenodo and GitHub, and read Kumar's and Kolpakov's repositories and Zaitsev's online table, for the three built orders and 15 candidates from Miyamoto widths (47896, 58456, 72344, 82648, 89912, 94616, 99928, 101912, 105464, 109528, 111256, 117784, 119128, 126872 and 127256; 47896 was later removed by the classical screen). Nothing indexed at the time of writing constructs any of them. Kolpakov's repository lists 20344, 21496 and 23512 as targets, without witnesses. We read its main branch at commit 0461590. His paired-design construction was in a tagged commit and in his Hexagon preprint of 28 November, which we did not read. The other orders were compared with the tables and the classical routes only. This field changes daily and search indices are incomplete, so these statements describe what we found, not a certainty. [Prior-art record](audit/PRIOR-ART.md)
+On November 27 and 30, 2026 we compared the orders with the published tables of known orders (Egan et al., Math74, Cati and Pasechnik, Kumar, and Đoković's supplements to Handbook Table 1.53); none of them records a construction of the three built orders or of the 337 orders then counted. (Pender's 2020 thesis, which lists 41368, was not among them.) The full text of the Handbook table was not openly accessible. We also searched arXiv, Zenodo and GitHub, and read Kumar's and Kolpakov's repositories and Zaitsev's online table, for the three built orders and 15 candidates from Miyamoto widths (47896, 58456, 72344, 82648, 89912, 94616, 99928, 101912, 105464, 109528, 111256, 117784, 119128, 126872 and 127256; 47896, 72344, 99928 and 117784 were later removed by the classical screen, and 89912, 105464 and 109528 are listed but not counted). Nothing indexed at the time of writing constructs any of them. Kolpakov's repository lists 20344, 21496 and 23512 as targets, without witnesses. We read its main branch at commit 0461590. His paired-design construction was in a tagged commit and in his Hexagon preprint of 28 November, which we did not read. The other orders were compared with the tables and the classical routes only. This field changes daily and search indices are incomplete, so these statements describe what we found, not a certainty. [Prior-art record](audit/PRIOR-ART.md)
 
 ## Rebuild and verify
 

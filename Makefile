@@ -4,7 +4,7 @@ CXX ?= c++
 CXXFLAGS ?= -O3 -march=native
 PY ?=
 PDFLATEX ?= pdflatex
-export SOURCE_DATE_EPOCH := 1795996800
+export SOURCE_DATE_EPOCH := 1796774400
 export FORCE_SOURCE_DATE := 1
 export TZ := UTC
 export OMP_NUM_THREADS := 1

@@ -1,0 +1,14 @@
+date	service	query	result	relevant
+2026-12-09	git clone + grep	vatskishan03/Hadamard at d885022, all 4 branches: 110 added orders and odd parts; then all 345 counted orders and odd parts (working tree)	incidental numbers only (search-data logs; Paley prime 11827 used for order 35484); control 14384 found	no
+2026-12-09	git clone + grep	vxvware/goethals-seidel-challenge at ce16c7f, 81 refs: 110 added orders and odd parts; then all 345 counted orders and odd parts (working tree)	one incidental hit (17971, a search counter in a log); control 1416 found	no
+2026-12-09	git clone + grep	sashakolpakov/butson_towers at 6e57f67 and tag hexagon-2611.01070-v4-code (a522fe3)	paired-design table: 15 orders, 12 marked new, all in the v0.1.0 counted list	YES: credited (Kolpakov)
+2026-12-09	Hexagon	2611.01070 v1-v3 record pages; v3 main.tex read (v2 in part)	v3 dated 28 November 2026 contains 'The paired-design construction'	YES: credited (Kolpakov)
+2026-12-09	git log	vatskishan03/Hadamard complex-hadamard/CONFERENCE.md Theorem 3	first committed 3687cf2, 22 October 2026	YES: route for 6 orders (Kumar Thm 3 + Miyamoto Thm 7)
+2026-12-09	thesis PDF	Pender, Balanced Group Matrices (Lethbridge 2020), p. 79, found via Kolpakov's citation	93 orders n(3), n from 933 to 9989; 5171(3) = 41368	YES: credited (Pender)
+2026-12-09	arXiv API	Hadamard, 200 newest; Williamson+Hadamard; skew-Hadamard; conference matrices; Hadamard+order; Goethals-Seidel (2026-11-20..2026-12-08, abstracts)	no abstract names these orders	no
+2026-12-09	Zenodo API	Hadamard (75 newest), Hadamard matrix (25), 8 keyword queries; 220 exact-number queries for the added orders and odd parts	only controls 8332 and 5164 and an unrelated exponent in the author's own record	no
+2026-12-09	Hexagon API	Hadamard, 100 newest (abstracts)	none names these orders	no
+2026-12-09	GitHub repo search	repos created or pushed since 2026-11-15: hadamard williamson / paired / conference matrix / order	names and descriptions only; none concerns these orders	no
+2026-12-09	GitHub code search	hadamard N for 22 numbers	NOT PERFORMED: controls 14384 and 1416 also returned 0	-
+2026-12-09	aiXiv	site search	NOT PERFORMED: site not queryable	-
+2026-12-09	arXiv local text	2612.12658 (Dec 8 census) and Cati-Pasechnik 2411.18897	no hits; Cati-Pasechnik covers odd parts up to 2999 only	no

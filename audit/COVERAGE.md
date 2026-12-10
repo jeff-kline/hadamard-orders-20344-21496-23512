@@ -28,7 +28,7 @@ The constructive families and lifting methods are not tabulated at these sizes e
 
 So priority at these orders is early-stage. It rests on the routes we tested and the places we looked, and both are incomplete.
 
-The record since version 0.1.0 shows this. Four kinds of earlier work turned up after release:
+The record since version 0.1.0 shows this. The first search missed four things:
 - a 2026 route through Kumar's quaternary theorem;
 - a construction posted by Kolpakov three days before our release;
 - a 2020 thesis table that we found only because Kolpakov cites it;
@@ -64,7 +64,7 @@ A listed order is removed from the count if any route below reaches it.
   - Kolpakov's T-matrices of lengths 127 and 631 with the Cooper–Wallis rule.
   - Kolpakov's negacyclic Paley construction.
 
-**Calibration.** The screen re-finds every one of the 172 orders that version 0.1.0 marked "earlier route".
+**Calibration.** The screen re-finds all 173 orders that version 0.1.0 marked "earlier route".
 
 Several of these rules are applied as stated in secondary sources, not re-derived from the primary paper:
 - Seberry–Yamada Corollaries 8.14 and 8.15;
@@ -80,7 +80,7 @@ A misstatement in one of them could hide an earlier route. The code and per-orde
 - Russo and Vincent's repository vxvware/goethals-seidel-challenge at ce16c7f, and hadamards.com.
 - The census arXiv:2612.12658 (orders up to 10000), Cati–Pasechnik arXiv:2411.18897 (odd parts up to 2999), Egan et al. 2026, and the Math74 list version 64.
 - Pender's thesis, University of Lethbridge 2020, p. 79: 93 orders n(3) with n up to 9989.
-- arXiv, Zenodo and Hexagon, titles and abstracts from 20 November to 9 December 2026. Zenodo was also queried for each order and odd part.
+- arXiv, Zenodo and Hexagon, titles and abstracts from 20 November to 9 December 2026. Zenodo was also queried for each of the 104 orders added in version 0.2.0 and their odd parts. Kumar's and Russo and Vincent's repositories were searched for every counted order and odd part (working tree; all branches for the added orders); the only hits were incidental numbers in search logs and a Paley prime used for another order.
 - GitHub repositories created or pushed since 15 November 2026 that match Hadamard, Williamson, Goethals–Seidel or conference matrix, judged by name and description.
 
 Each repository search was controlled with a known order: 14384 in Kumar's repository and 1416 in Russo and Vincent's. Both were found.
@@ -93,3 +93,5 @@ Each repository search was controlled with a known order: 14384 in Kumar's repos
 - Theses, dissertations and conference proceedings. They were not searched systematically; Pender's thesis was found through a citation.
 - The Handbook's Table 1.53, whose full text was not accessible.
 - A general web search.
+
+Query log of the 9 December searches: [audit/queries-2026-12-09.tsv](queries-2026-12-09.tsv).

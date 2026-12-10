@@ -1,9 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite the paper and identify the version used."
 title: "Hadamard matrices of orders 20344, 21496 and 23512 from paired Cooper–Wallis designs"
-version: "0.1.0"
-date-released: 2026-12-01
-doi: "10.5281/zenodo.24704891"
+version: "0.2.0"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24704890"
@@ -19,5 +17,5 @@ keywords:
   - Williamson-type matrices
   - Golay pairs
 abstract: >-
-  A Hadamard matrix of order 8m can be built from a conference matrix of order m+1 and a Hadamard matrix of order 2(m−1) whose rows and columns pair into two-by-two Hadamard blocks. We supply such paired matrices from Cooper–Wallis designs. For every binary Golay number h, the design of length t=4h+1 built from an interleaved Golay pair has one pairing of rows and columns that makes every two-by-two cell Hadamard once two of its four variables are set equal. Substituting a Williamson-type quadruple of odd order w with two equal members gives a paired Hadamard matrix of order 4tw. The quadruples of Turyn, Miyamoto and Seberry–Yamada can be taken with two equal members. We construct Hadamard matrices of orders 20344 = 8·2543 and 21496 = 8·2687 from the Golay-tiled designs, and of order 23512 = 8·2939 from Miyamoto's quadruple of order 113 in the length-13 design of the order-4792 paper, and we verify every pair of rows. Kumar's 2026 frontier table lists all three among the 28 odd parts below 3000 for which no Hadamard matrix of order 8n was known. The same designs give 337 further orders between 26168 and 799768 that none of the published tables we checked covers and no classical construction we tested reaches. Below 10000 they give 174 orders, all previously known.
+  A Hadamard matrix of order 8m can be built from a conference matrix of order m+1 and a Hadamard matrix of order 2(m−1) whose rows and columns pair into two-by-two Hadamard blocks. We supply such paired matrices from Cooper–Wallis designs. For every binary Golay number h, the design of length t=4h+1 built from an interleaved Golay pair has one pairing of rows and columns that makes every two-by-two cell Hadamard once two of its four variables are set equal. Substituting a Williamson-type quadruple of odd order w with two equal members gives a paired Hadamard matrix of order 4tw. The quadruples of Turyn, Miyamoto and Seberry–Yamada can be taken with two equal members. We construct Hadamard matrices of orders 20344 = 8·2543 and 21496 = 8·2687 from the Golay-tiled designs, and of order 23512 = 8·2939 from Miyamoto's quadruple of order 113 in the length-13 design of the order-4792 paper, and we verify every pair of rows. Kumar's 2026 frontier table lists all three among the 28 odd parts below 3000 for which no Hadamard matrix of order 8n was known. The same designs give 345 further orders between 26392 and 799768 for which we found no earlier construction. No published table reaches these sizes, and none of the families or lifting methods we tested reaches these orders, so priority there is early-stage. Kolpakov paired the length-5 design (h=1) earlier. Below 10000 they give 174 orders, all previously known.
 repository-code: "https://github.com/jeff-kline/hadamard-orders-20344-21496-23512"

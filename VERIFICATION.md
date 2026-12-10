@@ -125,6 +125,10 @@ The full `make verify` passed on November 30, 2026, from the text sources alone,
 
 `make verify-quick` also passed (235.4 CPU seconds over 43 processes).
 
+## Version 0.2.0 candidate
+
+Version 0.2.0 corrects the list of further orders and completes it; no matrix, certificate, design or proof changed. On 2026-12-09 `make verify` (full) rebuilt the three matrices, matched every pinned SHA-256 digest, checked every row pair and printed "ALL CHECKS PASSED (full)" (456.7 CPU seconds over 62 timed processes). `make paper` builds the eight-page reading copy deterministically with SHA-256 `40e433bc38b21c0943b3a86695c34b9720d17f71a924dc02ce8315a6c4ac5eda`; all fonts are Type 1. The order table and the search record are `audit/orders.tsv`, `audit/COVERAGE.md` and `audit/queries-2026-12-09.tsv`. The sections below record version 0.1.0.
+
 ## Reading copy
 
 `make paper` with pdfTeX 3.141592653-2.6-1.40.22 (TeX Live 2021) builds `paper/main.pdf` twice with identical bytes: 7 pages, all fonts Type 1, text layer checked, pages inspected. SHA-256 of `paper/main.pdf`: `708ba3cd7102e7a6ce91dfbc43494654e94fc7ee9bcc48be674d294d88616f19`. The Makefile sets `SOURCE_DATE_EPOCH` to 2026-11-30 00:00 UTC.
