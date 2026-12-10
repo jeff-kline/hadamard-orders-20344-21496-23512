@@ -2,7 +2,7 @@
 
 Jeffery Kline
 
-**Status: version 0.2.0 candidate.** It corrects the list of further orders and completes it. Version 0.1.0 was admitted December 1, 2026 (UTC). [Version 0.1.0 tag](https://github.com/jeff-kline/hadamard-orders-20344-21496-23512/tree/v0.1.0) · [Version 0.1.0 DOI](https://doi.org/10.5281/zenodo.24704891) · [All versions](https://doi.org/10.5281/zenodo.24704890) · [Release record](ADMISSION.md)
+**Status: version 0.2.0 admitted December 10, 2026 (UTC).** It corrects the list of further orders and completes it. [Tag v0.2.0](https://github.com/jeff-kline/hadamard-orders-20344-21496-23512/tree/v0.2.0) · [Version DOI](https://doi.org/10.5281/zenodo.25030329) · [All versions](https://doi.org/10.5281/zenodo.24704890) · [Release record](ADMISSION.md)
 
 Admission records the checks completed under Kline's research standard. Independent expert peer review remains outstanding. [Paper](paper/main.pdf) · [TeX source](paper/main.tex)
 
@@ -84,6 +84,12 @@ The release ships no matrix files; every matrix is rebuilt from the source. Run 
 ## Role of AI
 
 AI assisted the derivations, the computer verification, the literature search and the exposition under the author's direction. Process-separated AI reviews checked the proofs and certificates; they are not independent expert peer review, and no independent human expert has examined the proofs. The release repository records the sources, the reviews and their dispositions. [Attribution and review ledger](audit/LEDGER.md)
+
+## Citation
+
+Jeffery Kline. *Hadamard matrices of orders 20344, 21496 and 23512 from paired Cooper–Wallis designs*. Version 0.2.0, 9 December 2026. [DOI 10.5281/zenodo.25030329](https://doi.org/10.5281/zenodo.25030329)
+
+[Citation metadata](CITATION.cff) · [Corrections and version history](CORRECTIONS.md)
 
 ## Correction (December 9, 2026)
 

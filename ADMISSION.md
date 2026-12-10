@@ -1,8 +1,10 @@
 # Release record
 
-Current verdict: ADMITTED for version 0.1.0. Version 0.2.0 is a release candidate and is not yet admitted.
+Current verdict: ADMITTED
 
-## Version 0.2.0 candidate (2026-12-09)
+## Version 0.2.0 (admitted December 10, 2026 UTC)
+
+Version 0.2.0 was archived and admitted on December 10, 2026 (UTC). Admission records the project's release decision. Independent expert peer review and external correctness certification remain outstanding. [Version DOI](https://doi.org/10.5281/zenodo.25030329) · [All versions](https://doi.org/10.5281/zenodo.24704890)
 
 Version 0.2.0 corrects the list of further orders and completes it. Earlier work reaches 19 of the 337 orders that version 0.1.0 counted:
 - 12 from Kolpakov's paired length-5 design (Hexagon 2611.01070, version 3, 28 November 2026);
@@ -14,8 +16,10 @@ The enumeration also missed 27 counted orders and 77 orders that follow from the
 | Gate | Status | Evidence |
 |---|---|---|
 | P1 · Attribution and priority | PASS for the corrected statements, with the scope stated | On 9 December 2026 every listed order was rescreened against the routes in [audit/COVERAGE.md](audit/COVERAGE.md). The orders were compared with Kumar's, Kolpakov's and Russo and Vincent's repositories (controls found), Cati–Pasechnik and Pender's list, and arXiv, Zenodo and Hexagon were searched by title and abstract. NOT PERFORMED: aiXiv (site not queryable); GitHub code search (failed on its controls); full texts of new preprints; theses beyond Pender's; a general web search. The claim for the 345 orders is limited to "no earlier construction found" in those sources. |
-| A1 · Claims and verification | PASS, pending the candidate audit | The abstract, introduction, *Further orders*, the search section, the end-of-paper correction, the README, CORRECTIONS.md, CITATION.cff and audit/orders.tsv give the same counts (345 counted, 19 credited, 104 in the order-12 group) and the same credits. |
-| R1 · Reproduction | PASS, pending tag and archive | `make verify` rebuilds the three matrices and checks every row pair; the PDF hash is in [VERIFICATION.md](VERIFICATION.md). |
+| A1 · Claims and verification | PASS | The abstract, introduction, *Further orders*, the search section, the end-of-paper correction, the README, CORRECTIONS.md, CITATION.cff and audit/orders.tsv give the same counts (345 counted, 19 credited, 104 in the order-12 group) and the same credits. A process-separated claims audit recomputed every count from audit/orders.tsv and found no blocking discrepancy; its corrections were applied. The release audit passed in the candidate, archived and admitted states. |
+| R1 · Reproduction and archive | PASS | `make verify` rebuilt the three matrices and checked every row pair. The annotated tag `v0.2.0` (object `910dbdface1a3502e593ad890cbbdbad2cf515fe`) fixes commit `5a504a64611da561f8e459a2260f8f66646d6edc`. Zenodo's archive (record 25030329, 403274 bytes, SHA-256 `d146e001f1310e12e58b7ec753626c25e2e0f9e287194aa8f00203c18ea068ad`) is byte-identical to both pre-release GitHub downloads of the tag, with all 30 manifest entries verified. [GitHub Release](https://github.com/jeff-kline/hadamard-orders-20344-21496-23512/releases/tag/v0.2.0) · [Archive verification](VERIFICATION.md#archive-verification) |
+
+The permanent archive preserves the candidate wording as tagged; the repository's reading copy adds the version DOI to the title page. The 345 counted orders rest on the theorems and on the searches listed in audit/COVERAGE.md; aiXiv and GitHub code search were not performed, and an earlier construction in an unexamined source could change the priority assessment. The title page is dated December 9, 2026 (local time); Zenodo dates the record December 10, 2026 (UTC). Site entry update deferred by the author.
 
 ## Version 0.1.0
 

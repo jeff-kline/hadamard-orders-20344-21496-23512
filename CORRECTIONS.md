@@ -1,6 +1,8 @@
 # Corrections and versions
 
-## Version 0.2.0 (in preparation, 9 December 2026)
+## Version 0.2.0 (December 10, 2026 UTC)
+
+Zenodo published version 0.2.0 on December 10, 2026 (UTC); the deposited archive matched the verified GitHub tag. [Version DOI](https://doi.org/10.5281/zenodo.25030329) · [Admission record](ADMISSION.md)
 
 **Correcting the record.** Version 0.1.0 stated that the designs give "337 further orders between 26168 and 799768 that none of the published tables we checked covers and no classical construction we tested reaches". It marked each of them "new design, no other route found". It also stated that "the candidates were all orders 8m below 800000 with m prime and above 2999 that these designs give". Earlier work reaches 19 of the 337 orders, and the enumeration was incomplete. We found both during our own review on 9 December 2026; neither was reported to us. We are correcting the record.
 
