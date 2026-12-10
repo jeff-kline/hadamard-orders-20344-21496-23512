@@ -2,7 +2,7 @@
 
 ## Version 0.2.0 (in preparation, 9 December 2026)
 
-**Correcting the record.** Version 0.1.0 stated that the designs give "337 further orders between 26168 and 799768 that none of the published tables we checked covers and no classical construction we tested reaches". It marked each of them "new design, no other route found". It also stated that "the candidates were all orders 8m below 800000 with m prime and above 2999 that these designs give". Earlier work reaches 19 of the 337 orders, and the enumeration was incomplete. We are correcting the record.
+**Correcting the record.** Version 0.1.0 stated that the designs give "337 further orders between 26168 and 799768 that none of the published tables we checked covers and no classical construction we tested reaches". It marked each of them "new design, no other route found". It also stated that "the candidates were all orders 8m below 800000 with m prime and above 2999 that these designs give". Earlier work reaches 19 of the 337 orders, and the enumeration was incomplete. We found both during our own review on 9 December 2026; neither was reported to us. We are correcting the record.
 
 - **Kolpakov.** Kolpakov posted a pairing of the length-5 Cooper–Wallis design with two equal members, which is our Golay-tiled design with h = 1. He applied it with Theorem 1 of the order-4792 paper. His paper "Butson towers and high-rank Hadamard matrices" (Hexagon 2611.01070, version 3, dated 28 November 2026; section "The paired-design construction") lists 12 of our orders as new:
   - 26168, 26968, 42808, 44728, 55288, 66328, 75128, 80728, 82168, 86168, 91288 and 91768.

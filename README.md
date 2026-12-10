@@ -87,7 +87,7 @@ AI assisted the derivations, the computer verification, the literature search an
 
 ## Correction (December 9, 2026)
 
-Version 0.1.0 stated that the designs give "337 further orders between 26168 and 799768 that none of the published tables we checked covers and no classical construction we tested reaches". It also stated that the candidates were all orders $8m$ below 800000 with $m$ prime and above 2999 that these designs give. Earlier work reaches 19 of those orders, and the enumeration was incomplete. We are correcting the record.
+Version 0.1.0 stated that the designs give "337 further orders between 26168 and 799768 that none of the published tables we checked covers and no classical construction we tested reaches". It also stated that the candidates were all orders $8m$ below 800000 with $m$ prime and above 2999 that these designs give. Earlier work reaches 19 of those orders, and the enumeration was incomplete. We found both during our own review on 9 December 2026; neither was reported to us. We are correcting the record.
 - **Kolpakov.** Kolpakov paired the length-5 design with two equal members and applied Theorem 1 of the order-4792 paper. His preprint lists 26168, 26968, 42808, 44728, 55288, 66328, 75128, 80728, 82168, 86168, 91288 and 91768 as new. [Hexagon 2611.01070, version 3, 28 November 2026](https://hexagonmath.org/2611.01070)
 - **Kumar and Miyamoto.** Kumar's Theorem 3 of 22 October 2026, applied to a skew Hadamard matrix, gives the quaternary input that Miyamoto's Theorem 7 needs at 102392, 193784, 234488, 303608, 320504 and 591608.
 - **Pender.** Pender's 2020 thesis lists order 41368 (5171(3), p. 79).
